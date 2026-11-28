@@ -10,12 +10,22 @@
   "articles": [
     "strangford-tekzip.md",
     "azmaran-dovmesi.md",
-    "okur-mektubu-fener-sonukken.md",
     "bir-sisenin-itibari.md",
     "kulaktan-kulaga-005.md",
     "bir-civi-iki-komsu.md"
   ],
   "chapters": [
     "bos-bedenler-05.md"
+  ],
+  "letters": [
+    {
+      "body": "Bay Prichard,\n\nKuzey Burnu Feneri hakkında yazdıklarınızı okudum. Güzel anlatmışsınız. Ben de o sularda uzun yıllar kürek çektim. Aktaç'a erzak, hizmetkâr, bazen de sahibinden önce yetişmesi gereken eşyalar taşıdım. Artık kayığa çıkmıyorum.\n\nFenerin yüzlerce mil öteden göründüğünü yazmışsınız. Doğrudur herhalde. Ben köprünün öbür ayağından öteye pek gitmedim. O kadar uzağı bilmem.\n\nAma fenerin sönük kaldığı geceleri bilirim.\n\nBu yıl kıyıdan gördüğüm kadarıyla üç gece yanmadı. Bakım için kapattılar dediler. Her yıl olur. Biz kürek çekerken böyle gecelerde Bowmore Köprüsü'nün pencerelerine bakardık. Billurtaş tarafındaki büyük dairelerin ışıkları geç saate kadar yanardı. Hangisinin nerede olduğunu ezberlemiştik. Sis azsa dönüş yolunu bulmak kolaylaşırdı. Beyler geç yatarsa biz eve erken varırdık.\n\nBazen pencereler de kararırdı. O zaman kıyıya yakın gider, bildiğimiz yerlerden ayrılmazdık. Görüş iyice kapanırsa beklerdik. Kayıkta acele etmek iyi değildir. Hele karanlık suda.\n\nSiz ışığı gördünüz, Bay Prichard. Biz ışık görünmeyince ne yapacağımızı öğrendik. Bir de denizin altındaki yıldızlardan söz etmişsiniz. Onları ben de bilirim. Biz aşağı bakmayız.\n\nFenerin nasıl çalıştığını öğrenmek hoşuma gitti. O ustanın anlattıklarını da dikkatle okudum. Kırk yıl aynı yerde çalışmak kolay değildir. Bizim işte kırk yıl kürek çeken pek az adam tanıdım.\n\nYalnız bir ricam var.\n\nGelecek yıl bakım için feneri hangi gece söndürecekler, onu da yazın. Biz hep başkasından duyuyoruz. Ben artık denize çıkmasam da iskelede hâlâ çalışan tanıdıklarım var. İşlerine yarar.\n\n",
+      "signature": "Aktaç iskelesinden eski bir kayıkçı",
+      "imperialDate": {
+        "day": 16,
+        "month": "Kalivet",
+        "year": 847
+      }
+    }
   ]
 }
