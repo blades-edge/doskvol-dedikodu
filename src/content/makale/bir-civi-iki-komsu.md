@@ -6,6 +6,9 @@ author:
   - pell-ashby.json
 section: Haberler
 district: Nizamhane
+cover: ../../assets/images/bir-civi-iki-komsu.avif
+coverAlt: Davalı bir çiviyi havaya kaldırırken yargıç ve avukat ona bakıyor.
+coverCaption: Nizamhane’deki duruşmada gösterilen çivi, bilirkişi incelemesine kadar mahkemede kalacak.
 ---
 
 Nizamhane mahkemelerinden birinde, Kalivet'in 19'unda iki komşu arasındaki ortak duvar davası görüldü. Davacı, komşusunun duvara çaktığı çivinin sıvayı çatlattığını ve duvarın zarar gördüğünü ileri sürdü. Davalı ise çiviyi yalnızca bir resim asmak için kullandığını, çatlağın çividen önce de duvarda bulunduğunu söyledi.
