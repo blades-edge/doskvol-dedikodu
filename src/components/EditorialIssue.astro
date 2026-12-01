@@ -27,6 +27,7 @@ const {
   imperialDate,
   price,
   leadRows,
+  rumors,
   letters,
   cover,
   coverAlt,
@@ -238,12 +239,34 @@ const older = publication.issues[position + 1];
           ))
         }
         {
+          rumors.length > 0 && (
+            <section
+              class="issue-text-section"
+              aria-labelledby="kulaktan-kulaga"
+            >
+              <h2 id="kulaktan-kulaga">Kulaktan kulağa</h2>
+              <div class="issue-text-columns">
+                {rumors.map(({ district, body }) => (
+                  <article class="issue-text-entry">
+                    <p>
+                      <strong>{district}.</strong> {body}
+                    </p>
+                  </article>
+                ))}
+              </div>
+            </section>
+          )
+        }
+        {
           letters.length > 0 && (
-            <section class="issue-letters" aria-labelledby="okur-mektuplari">
+            <section
+              class="issue-text-section"
+              aria-labelledby="okur-mektuplari"
+            >
               <h2 id="okur-mektuplari">Okur mektupları</h2>
-              <div class="issue-letter-columns">
+              <div class="issue-text-columns">
                 {letters.map(letter => (
-                  <article class="issue-letter">
+                  <article class="issue-text-entry">
                     {letter.body
                       .split(/\r?\n(?:[^\S\r\n]*\r?\n)+/)
                       .map(paragraph => (

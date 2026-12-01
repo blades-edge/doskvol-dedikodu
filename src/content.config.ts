@@ -62,6 +62,24 @@ const issues = defineCollection({
         emptyToUndefined,
         z.array(cmsReference("bolum")).default([])
       ),
+      rumors: z.preprocess(
+        emptyToUndefined,
+        z
+          .array(
+            z.object({
+              district: z.string().trim().min(1),
+              body: z
+                .string()
+                .trim()
+                .min(1)
+                .regex(
+                  /^(?![\s\S]*\r?\n[^\S\r\n]*\r?\n)[\s\S]+$/,
+                  "Dedikodu metni tek paragraf olmalı."
+                ),
+            })
+          )
+          .default([])
+      ),
       letters: z.preprocess(
         emptyToUndefined,
         z
