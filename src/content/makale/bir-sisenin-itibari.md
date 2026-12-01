@@ -7,6 +7,9 @@ author:
   - gaspar-merrow.json
 section: Dedikodular
 district: Altıkule
+cover: ../../assets/images/bir-sisenin-itibari.avif
+coverAlt: Tüccar mühürlü şişeye doğru eğilirken ev sahibi koltuğuna yaslanıyor. Önlerinde bir mum ve kenarının yaldızı aşınmış boş bir tabak var.
+coverCaption: Tüccar teklifini artırabileceğini söyledi. Aile yadigârı şişe satılık değildi.
 ---
 
 Altıkule'ye akşam yemeğine çağrılmak, insanın aklına ilk olarak iyi bir sofra getirmez. Hele davet, bir zamanlar şehrin soylularına ait olan eski kulelerden birindeyse. Bu binaların çoğunda artık soylulardan çok kiracılar oturuyor. Yine de davetiyeyi gönderen ailenin adını duyunca kabul ettim. Bir süredir haklarında pek az şey işitiyordum. Üstelik davetiyede akşam yemeği yazıyordu.
