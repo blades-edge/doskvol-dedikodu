@@ -7,6 +7,9 @@ author:
   - aldo-brogan.json
 section: Dedikodular
 district: Rıhtım
+cover: ../../assets/images/azmaran-dovmesi.avif
+coverAlt: Meyhane masasında gencin azmarân dövmeli kolu ile yaşlı denizcinin yara izli bileği yan yana. Üç kişi kollarına bakıyor.
+coverCaption: Mürekkep Sokağı’ndaki meyhanede yaşlı denizci yenini sıvadı. Bileğinde eski bir yara izi vardı.
 ---
 
 Mürekkep Sokağı'nda dövmecilerle gazeteciler komşudur. Aynı sokakta birileri deriye, birileri kâğıda mürekkep işler. Dövmelerin çıkarılması zordur; gazetelerinse ertesi hafta yenisi basılır. Gazetemizin kapısından çıkınca birkaç adımda meyhanelere ulaşırsınız. Ben de çoğu akşam öyle yaparım.
