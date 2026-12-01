@@ -59,10 +59,10 @@ content:
     label: Sayı
     type: collection
     path: src/content/sayi
-    format: json
+    format: yaml
     subfolders: false
     filename:
-      template: "{number}.json"
+      template: "{number}.yml"
       field: create
     operations:
       rename: false

@@ -41,7 +41,7 @@ const imperialDate = z.object({
 });
 
 const issues = defineCollection({
-  loader: glob({ pattern: "*.json", base: "./src/content/sayi" }),
+  loader: glob({ pattern: "*.yml", base: "./src/content/sayi" }),
   schema: ({ image }) =>
     z.object({
       number: z.number().int().positive(),

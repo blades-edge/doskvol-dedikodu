@@ -44,7 +44,7 @@
     }
   },
   "lint-staged": {
-    "*.{js,jsx,ts,tsx,md,mdx,json,astro}": [
+    "*.{js,jsx,ts,tsx,md,mdx,json,yml,astro}": [
       "prettier --write --plugin=prettier-plugin-astro"
     ]
   },
