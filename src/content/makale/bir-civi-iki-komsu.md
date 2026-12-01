@@ -7,7 +7,6 @@ author:
 section: Haberler
 district: Nizamhane
 ---
-*Gazetemize stajyer olarak katılan Pell Ashby'nin ilk haberi.*
 
 Nizamhane mahkemelerinden birinde, Kalivet'in 19'unda iki komşu arasındaki ortak duvar davası görüldü. Davacı, komşusunun duvara çaktığı çivinin sıvayı çatlattığını ve duvarın zarar gördüğünü ileri sürdü. Davalı ise çiviyi yalnızca bir resim asmak için kullandığını, çatlağın çividen önce de duvarda bulunduğunu söyledi.
 

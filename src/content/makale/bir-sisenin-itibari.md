@@ -8,6 +8,7 @@ author:
 section: Dedikodular
 district: Altıkule
 ---
+
 Altıkule'ye akşam yemeğine çağrılmak, insanın aklına ilk olarak iyi bir sofra getirmez. Hele davet, bir zamanlar şehrin soylularına ait olan eski kulelerden birindeyse. Bu binaların çoğunda artık soylulardan çok kiracılar oturuyor. Yine de davetiyeyi gönderen ailenin adını duyunca kabul ettim. Bir süredir haklarında pek az şey işitiyordum. Üstelik davetiyede akşam yemeği yazıyordu.
 
 Sokaklar karanlıktı. Kepenkler rüzgârla çarpıyor, boş binaların kapıları içeride biri varmış gibi gıcırdıyordu. Yanımdan geçen iki kadın göğüslerindeki ruhkıran muskalarını avuçlarına almıştı. Birinin bakışlarını takip edince karşı kaldırımdaki penceresiz binayı gördüm. Ben yürümeye devam ettim. Kulenin üst katlarında tek bir pencere yanıyordu.
@@ -18,29 +19,19 @@ Kuleye eski bir yan kapıdan girdim. Bir zamanların geniş merdiveni ahşap bö
 
 Ev sahibi beni ayakta bekliyordu. Yaşını söylemek güçtü; sesi genç kalmış, elleri yaşlanmıştı. Masada bir başka konuk, Gecepazarı'ndan geldiğini öğrendiğim bir tüccar oturuyordu. Adamın ceketi yeniydi. Gümüş saat zinciri yeleğinin üstünde, mumların ışığında parlıyordu.
 
-Sofraya baktım.
-
-Gümüş çatal ve kaşıklar gerçekti. Bıçaklardan ikisinin sapı fildişi, üçüncüsününki koyu renkli ahşaptı. Porselen tabakların kenarında aynı arma vardı; fakat birinin altın yaldızı neredeyse silinmişti. Mumlar yeniydi. Hiçbiri aynı boyda değildi.
+Sofraya baktım. Gümüş çatal ve kaşıklar gerçekti. Bıçaklardan ikisinin sapı fildişi, üçüncüsününki koyu renkli ahşaptı. Porselen tabakların kenarında aynı arma vardı; fakat birinin altın yaldızı neredeyse silinmişti. Mumlar yeniydi. Hiçbiri aynı boyda değildi.
 
 İlk olarak çorba geldi. Tadı yerindeydi. Biraz sulu olmakla birlikte terbiyesi iyi yapılmıştı. Ardından küçük porsiyonlar halinde Yarıktepe'nin nurlu tarlalarından gelme kızarmış kök sebzeler ve mantar soslu keçi eti sunuldu. Sostaki mantarlar taze değildi; kurutulup yeniden suya yatırılmışlardı. Kim yaptıysa iyi yatırmıştı. Hizmetkâr tabağımı değiştirmek için yanıma geldiğinde elindeki porseleni iki eliyle tutuyordu. Masaya bıraktığı tabak hafifçe sallandı. Altına katlanmış küçük bir bez yerleştirdi.
 
 Ev sahibi akşam boyunca kibarca konuştu. Bir zamanlar bu odada verilen davetlerden söz ederken neşeleniyor, konu bugünkü Altıkule'ye geldiğinde sözcüklerini daha dikkatli seçiyordu. Gecepazarlı konuğumuz ise dinlemeyi biliyordu. Özellikle mülklerden, eski mobilyalardan veya aile yadigârlarından söz açıldığında.
 
-Yemek bitince hizmetkâr sofrayı topladı.
-
-Ev sahibi ona başıyla işaret etti.
-
-Biraz sonra yaşlı adam elinde koyu renkli bir şişeyle döndü.
+Yemek bitince hizmetkâr sofrayı topladı. Ev sahibi ona başıyla işaret etti. Biraz sonra yaşlı adam elinde koyu renkli bir şişeyle döndü.
 
 Şişe uzunca, kalın camlı ve dar boyunluydu. Ağzında eski bir mühür bulunuyordu. Camın üzerinde toz vardı, fakat boynuna sarılmış ince bez temizdi. Hizmetkâr onu masaya koyarken altına yumuşak bir kumaş serdi.
 
 Üzerindeki etikette tanımadığım harfler vardı. Bazıları silinmiş, bazıları mürekkebin yayıldığı koyu lekelere dönüşmüştü.
 
-Ev sahibi arkasına yaslandı.
-
-“Büyükbabamın babasından kaldı,” dedi. “Ona da kendi babasından.”
-
-Tüccar öne eğildi.
+Ev sahibi arkasına yaslandı. “Büyükbabamın babasından kaldı,” dedi. “Ona da kendi babasından.” Tüccar öne eğildi.
 
 “Ne kadar eski?”
 
@@ -94,9 +85,7 @@ Bunu gerçekten anlamış gibi söylemedi. Fakat bir daha teklif etmedi.
 
 Ev sahibi şişeyi ailesinin koruyabildiği en eski eşyalardan biri olarak anlattı. Başka evlerden, başka odalardan ve artık kendilerinde bulunmayan bazı mobilyalardan söz etti. Hepsinin nerede olduğunu biliyordu. Bazılarını kimlerin satın aldığını da hatırlıyordu. Şişe ise hiçbir yere gitmemişti.
 
-Bu sırada hizmetkâr kapının yanında bekliyordu.
-
-Ev sahibi sözünü bitirince ona döndü.
+Bu sırada hizmetkâr kapının yanında bekliyordu. Ev sahibi sözünü bitirince ona döndü.
 
 “Yerine kaldırabilirsiniz.”
 
@@ -106,9 +95,7 @@ Yaşlı adam yaklaştı. Şişeyi iki eliyle kavradı. Kaldırmadan önce altın
 
 Niş, yemek odasının bitişiğindeki dar bir bölümdeydi. Çevresindeki duvar taşları soğuktu. Evin geri kalanında mum kullanılırken burada tek bir elektroplazmik lamba yanıyordu. Altında koyu ahşaptan yapılmış küçük bir raf, üzerinde şişenin bıraktığı yuvarlak iz bulunuyordu.
 
-Hizmetkâr şişeyi rafa yerleştirdi.
-
-“Uzun zamandır siz mi bakıyorsunuz?” diye sordum.
+Hizmetkâr şişeyi rafa yerleştirdi. “Uzun zamandır siz mi bakıyorsunuz?” diye sordum.
 
 “Evet, efendim.”
 
@@ -120,21 +107,15 @@ Bana bakmadı. Şişeye bakmaya devam etti.
 
 Ardından nişin önündeki küçük kapağı kapattı.
 
-Yemek odasına döndüğümde tüccar ayrılmaya hazırlanıyordu. Ev sahibi onu kapıya kadar geçirdi. Birkaç nazik söz söylendi. Yeniden görüşmekten bahsedildi. Tüccarın bir daha aynı teklifi yapıp yapmayacağını bilmiyorum.
-
-Ben de paltomu istedim.
+Yemek odasına döndüğümde tüccar ayrılmaya hazırlanıyordu. Ev sahibi onu kapıya kadar geçirdi. Birkaç nazik söz söylendi. Yeniden görüşmekten bahsedildi. Tüccarın bir daha aynı teklifi yapıp yapmayacağını bilmiyorum. Ben de paltomu istedim.
 
 Yıllarca muhasebe tutarken malların saklanması için neler gerektiğini öğrendim. Depo tutulur, yer ayrılır, bekçi çalıştırılır.
 
-Yemek odasının kullanılmayan tarafında üstleri örtülü sandalyeler vardı. Koridorda iki kapının önüne ağır mobilyalar çekilmişti. Merdivenin başındaki duvar lambası yanmıyordu. Hizmetkâr paltomu getirirken başka bir odadan küçük bir mum almış, onu elinde taşıyordu.
-
-Aşağı inmeye başladım.
+Yemek odasının kullanılmayan tarafında üstleri örtülü sandalyeler vardı. Koridorda iki kapının önüne ağır mobilyalar çekilmişti. Merdivenin başındaki duvar lambası yanmıyordu. Hizmetkâr paltomu getirirken başka bir odadan küçük bir mum almış, onu elinde taşıyordu. Aşağı inmeye başladım.
 
 Üçüncü katta taş basamaklar bitti. İkinci kattaki çamaşırlar hâlâ korkuluğa asılıydı. İlk kata indiğimde soğan kokusu yeniden geldi. Bu kez daha kuvvetliydi. Biraz da kızarmış ekmek kokusu karışmıştı.
 
-Kapı açıktı.
-
-İçeride, ocağın başında duran bir kadın tahta kaşıkla tavayı karıştırıyordu. Masanın çevresinde iki çocuk oturmuş, ekmek dilimlerini ellerinde tutuyordu. Kadın beni fark edince kaşığı bıraktı.
+Kapı açıktı. İçeride, ocağın başında duran bir kadın tahta kaşıkla tavayı karıştırıyordu. Masanın çevresinde iki çocuk oturmuş, ekmek dilimlerini ellerinde tutuyordu. Kadın beni fark edince kaşığı bıraktı.
 
 “Yukarıdan mı geliyorsunuz?”
 
@@ -154,10 +135,6 @@ Kadın tavaya baktı.
 
 İçeri girdim.
 
-Kadın ocaktan tavayı aldı, çocuklardan biri masada yer açtı. Bana bir dilim ekmek uzattılar. Üzerine sıcak soğan koydum.
-
-Kadın yeniden ocağa döndü.
-
-“Biraz daha var,” dedi.
+Kadın ocaktan tavayı aldı, çocuklardan biri masada yer açtı. Bana bir dilim ekmek uzattılar. Üzerine sıcak soğan koydum. Kadın yeniden ocağa döndü. “Biraz daha var,” dedi.
 
 İkinci dilimi de istedim.

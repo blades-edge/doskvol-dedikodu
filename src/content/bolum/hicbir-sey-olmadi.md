@@ -7,7 +7,8 @@ episode: 5
 author:
   - dr-a-sorel.json
 ---
-**Üçüncü saat**
+
+#### Üçüncü saat
 
 Profesör Halbrecht'in çalışma odasına randevu almadan gittim. Beni kapıda karşıladı. Üzerinde koyu renk bir yelek vardı. Gömleğinin kollarını dirseklerine kadar sıvamıştı. Çalışma masasının yanında iki fincan duruyordu.
 
@@ -73,7 +74,7 @@ Bunu açmasını istedim. Açmadı. Ayağa kalktığımda bir davetten söz etti
 
 “Hasta olarak değil, misafir olarak görmek istiyor.” Fincanını yeniden eline aldı. “Gitmeni öneririm.”
 
-**Nağme vakti**
+#### Nağme vakti
 
 Lord Rell beni giriş salonunda karşıladı. Yüzündeki kızarıklık geçmiş, gözlerinin çevresindeki şişlik inmişti. Nabzını ölçmemi istemedi.
 
@@ -145,7 +146,7 @@ Müzik devam etti. Lord Rell ayağa kalktı. Hizmetkârlar kadehleri doldurdu. H
 
 Kadehler kalktı. Ben de ayağa kalktım. Rell içti. Konuklar yerlerine oturdu. Tatlı servis edildi. Konuşmalar kaldığı yerden devam etti.
 
-**Mercan vakti**
+#### Mercan vakti
 
 Muayenehaneme döndüğümde Müfettiş Voss kapının önünde bekliyordu. Paltosu ıslaktı. Saçlarından yakasına su damlıyordu. Ellerinde eldiven yoktu. Kapıyı açmamı bekledi.
 
@@ -217,6 +218,6 @@ Voss cevap vermedi. Bakışını masamın üzerindeki deftere çevirdi. “Bir s
 
 “İki,” dedim.
 
-* * *
+---
 
-*Beşinci bölümün sonu. Dr. Sorel'in vaka defteri bir sonraki sayıda devam edecek.*
+_Beşinci bölümün sonu. Dr. Sorel'in vaka defteri bir sonraki sayıda devam edecek._

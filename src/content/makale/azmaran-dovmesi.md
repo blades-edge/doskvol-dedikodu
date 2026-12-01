@@ -8,6 +8,7 @@ author:
 section: Dedikodular
 district: Rıhtım
 ---
+
 Mürekkep Sokağı'nda dövmecilerle gazeteciler komşudur. Aynı sokakta birileri deriye, birileri kâğıda mürekkep işler. Dövmelerin çıkarılması zordur; gazetelerinse ertesi hafta yenisi basılır. Gazetemizin kapısından çıkınca birkaç adımda meyhanelere ulaşırsınız. Ben de çoğu akşam öyle yaparım.
 
 Geçen hafta bunlardan birinde, genç bir adam masanın üzerine kolunu uzatmıştı.
@@ -122,9 +123,7 @@ Az önce gülenler sustu. Yaşlı denizci kimseye bakmadan kapıya yürüdü.
 
 Genç de fazla kalmadı. Gömleğinin yenini indirdi, ceketini aldı. Çıkarken kolunu yeniden açmasını isteyen biri oldu. Duymamış gibi yaptı.
 
-Ertesi gün onu rıhtımda buldum.
-
-Bir yük iskelesinin yakınında, sırtını taş duvara vermiş oturuyordu. Yanında kimse yoktu. Beni tanıdı; meyhanede masanın yakınında durmuş, not almıştım.
+Ertesi gün onu rıhtımda buldum. Bir yük iskelesinin yakınında, sırtını taş duvara vermiş oturuyordu. Yanında kimse yoktu. Beni tanıdı; meyhanede masanın yakınında durmuş, not almıştım.
 
 “Gazeteci sensin,” dedi.
 
@@ -150,20 +149,12 @@ Başını salladı.
 
 “Gördüm. Ama kimse ne gördüğümü sormadı.”
 
-Bir süre bekledim.
+Bir süre bekledim. O da bekledi. Sonra ayağa kalktı. Ceketini düzeltti, iskelenin öteki ucuna doğru yürüdü. Giderken kolunu yine göstermedi.
 
-O da bekledi.
-
-Sonra ayağa kalktı. Ceketini düzeltti, iskelenin öteki ucuna doğru yürüdü. Giderken kolunu yine göstermedi.
-
-Ertesi akşam aynı meyhaneye uğradım.
-
-Üç adam bir masanın başında oturuyordu. Üçünün de kolunda mürekkeple çizilmiş azmarânlar vardı. Biri avucunun içine kadar uzanıyordu. Bir başkasınınkinin kuyruğu ters tarafa kıvrılmıştı.
+Ertesi akşam aynı meyhaneye uğradım. Üç adam bir masanın başında oturuyordu. Üçünün de kolunda mürekkeple çizilmiş azmarânlar vardı. Biri avucunun içine kadar uzanıyordu. Bir başkasınınkinin kuyruğu ters tarafa kıvrılmıştı.
 
 Kollarını sırayla masaya koyup gösteriyor, gülüyorlardı. İçlerinden biri yaşlı denizcinin sesini taklit ederek gemisinin adını soruyordu. Öteki her defasında başka bir isim söylüyordu.
 
-Masadakiler kahkahaya boğuldu.
-
-Bir adam yan masadan kalkıp kendi koluna da bir azmarân çizdirmeye gitti. Meyhaneci, tezgâhın üzerine mürekkep damlatmamalarını söyledi.
+Masadakiler kahkahaya boğuldu. Bir adam yan masadan kalkıp kendi koluna da bir azmarân çizdirmeye gitti. Meyhaneci, tezgâhın üzerine mürekkep damlatmamalarını söyledi.
 
 Genç adam o akşam gelmedi.

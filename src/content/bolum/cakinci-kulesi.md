@@ -10,6 +10,7 @@ episode: 1
 author:
   - altinci-sandalye.json
 ---
+
 ## Önsöz — Yedi Sandalye
 
 Babam sandalyelerin ayaklarını tamir etmekten nefret ederdi. Meyhanede yapılacak işler arasında bundan daha fazla nefret ettiği bir şey varsa o da bir müşterinin, ayağı kırık sandalyeye oturduktan sonra bir bardak daha içkiyi bedavaya getirmeye çalışmasıydı. Bunun için bir keresinde adamın biriyle neredeyse kavga etmişti. Adam haklıydı, gerçi. Sandalyenin kırık olduğunu ikimiz de biliyorduk.
@@ -158,7 +159,7 @@ Sabaha karşı meyhaneye döndüğümde İğne masada uyuyordu. Yanağının alt
 
 Karga'nın sandalyesinin üzerinde katlanmış küçük bir not vardı. Açtım.
 
-*Ironhook tarafındayım. Sormayın. — Karga*
+_Ironhook tarafındayım. Sormayın. — Karga_
 
 Kâğıdı tekrar katlayıp yerine bıraktım. Masanın üzerindeki yapışmış kâğıtlardan birini kaldırmaya çalışırken İğne uyandı.
 
@@ -285,7 +286,3 @@ Ona teşekkür ettim. Bu, hayatım boyunca bir askerden aldığım en faydalı t
 Rüzgâr beni duvara doğru savurdu. İpi kavrayan avuçlarım yanmaya başladı. Ayaklarım çatının taşlarına değdiğinde dizlerim istemsizce büküldü. Yukarı baktım. İpler çekiliyordu. Hava gemisi fırtınanın içinde ağır ağır uzaklaştı ve bir süre sonra gözden kayboldu.
 
 Ancak kulenin çıkardığı sesi duyabiliyordum. Dişlerimin arasından geliyormuş gibi hissettiğim, ince ve kesintisiz bir vızıltıydı.
-
----
-
-*Devam edecek.*
