@@ -5,6 +5,9 @@ description: Strangford dosyasına ilişkin yazılarımız hakkında bir hukuk
 author:
   - yazi-isleri.json
 section: Haberler
+cover: ../../assets/images/strangford-tekzip.avif
+coverAlt: Elinde gazete provası tutan redaktör, masanın üzerinden uzatılan zarfa elini uzatıyor.
+coverCaption: Strangford Evi’nin tekzip mektubu Kalivet’in 18’inde Yazı İşleri’ne elden teslim edildi.
 ---
 *Aşağıdaki mektup Yazı İşleri'ne Kalivet'in 18'inde elden teslim edilmiştir. Gönderenin talebi üzerine olduğu gibi yayımlıyoruz.*
 
