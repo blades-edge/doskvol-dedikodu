@@ -40,6 +40,8 @@ Halbrecht fincanını bıraktı. “Hatırlamak dediğimiz şeyin ne olduğuna b
 
 Defterimi açtım. Önceki akşam tuttuğum notların bulunduğu sayfaya geldim. Bir sayfayı çevirirken katlanmış bir kâğıt aradan kayıp masaya düştü. Voss'un pusulasıydı. Katı açılmıştı. Onu kaldırmadan kitaplığa yöneldim. Halbrecht'in yıllar önce bana önerdiği bir kitabı hatırlamıştım.
 
+![Halbrecht koltuğunda otururken Sorel kitaplığa bakıyor. Masada iki fincan, açık bir defter ve bir kâğıt pusula duruyor.](../../assets/images/hicbir-sey-olmadi-ucuncu-saat.avif)
+
 “Bununla ilgili bir inceleme okumuştum,” dedim.
 
 “Üçüncü raf. Soldaki ciltler.”
@@ -127,6 +129,8 @@ Müzisyenler çaldıkları parçayı bitirdi. Başlangıcını duymamıştım. K
 Kimse müziğe dönüp bakmadı.
 
 Leydi Vaust bana doğru eğildi. “Bu parçayı bilir misiniz, doktor?”
+
+![Leydi Vaust öne eğilirken Sorel kadehini tutuyor. Sofranın ötesinde dört müzisyen oturuyor.](../../assets/images/hicbir-sey-olmadi-nagme-vakti.avif)
 
 “Daha önce duydum.”
 
