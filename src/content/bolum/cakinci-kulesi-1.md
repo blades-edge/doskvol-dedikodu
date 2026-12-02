@@ -22,6 +22,8 @@ Pençe genellikle duvara sırtını verebileceği yere otururdu. Çakmak'ın yer
 
 Yedinci sandalyeyi kaldırmayı hiç düşünmedik. Bunun sebebi hakkında sana güzel bir hikâye anlatabilirdim ama doğrusu, o zamanlar üzerinde durduğumuz bir mesele değildi. Düşeş'e yeterince uzun süre devam eden herkes, er ya da geç masamıza oturmak isteyen birilerini bulabileceğimizi düşünürdü. Talitha bazı geceler yedinci sandalyenin önüne de bir fincan bırakırdı. Fincanı toplarken içindekini öteki bardakların artıklarıyla karıştırmaz, ayrı dökerdi.
 
+![Talitha, Düşeş’te is halkası bırakmış bir yağ lambasının altında boş sandalyenin önüne fincan koyuyor.](../../assets/images/cakinci-kulesi-1-yedi-sandalye.avif)
+
 Yedi Gölgeler adında bir tayfaydık ve hiçbir zaman yedi kişi olamadık. Bunu komik bulan tek kişinin Pençe olduğunu sanıyorum.
 
 Bir süredir geceleri burada, Düşeş'in üst katında yazıyorum. Aşağıda sandalyeler masaların üzerine ters çevrilmiş duruyor. Islak tahtanın ve dökülmüş içkinin kokusu merdiven boşluğundan yukarıya kadar geliyor. Yağmur yağdığında duvarın içinden su sesi duyuluyor; buraya yerleştiğimizden beri böyledir.
@@ -39,6 +41,8 @@ Her şey ölü bir askerle başladı.
 ## I. Askerî Hayalet
 
 Ona Apolet adını Pençe takmıştı.
+
+![Carissa’nın karşısında duran hayalet subayın solgun üniformasından duvar çizgileri görünüyor. Pirinç düğmeleri ışığı yakalıyor.](../../assets/images/cakinci-kulesi-1-askeri-hayalet.avif)
 
 Gerçek adını bilmiyorduk. Hangi alayda görev yaptığını, ne zaman öldüğünü veya hayattayken nasıl bir adam olduğunu da bilmiyorduk. Üzerinde bir subay üniforması vardı. Üniformanın omuzlarındaki işaretleri tanıyabilecek kadar askerî eğitim görmemiştim ama düğmeleri dikkatimi çekmişti. Pirinçten yapılmışlardı ve üzerlerindeki kabartmaları, bulunduğumuz yerin kötü aydınlatmasına rağmen seçebiliyordum.
 
@@ -89,6 +93,8 @@ Talitha başını kaldırmadan yanındaki boş fincanı ters çevirdi.
 Kapıya baktım. Kapalıydı.
 
 Apolet pencerenin yanında duruyordu. Üniforması bıraktığım zamanki kadar temizdi.
+
+![Apolet buz tutmuş pencerenin ötesinde beliriyor. Talitha fincanı ters çevirirken İğne yüzünü başlığıyla gizleyip lokmasını ağzına götürüyor. Maskesi masada.](../../assets/images/cakinci-kulesi-1-teklif.avif)
 
 Beni selamladıktan sonra doğrudan konuya girdi. Askeriye bizimle çalışmak istiyordu.
 
@@ -155,6 +161,8 @@ Soruyu ilettim. Apolet bilmediğini söyledi.
 Nerede olduğumu söylemek bu hikâyenin anlaşılması için gerekli değil. Bir zamanlar gerekli olduğunu düşünürdüm. Hatta yazmaya başladığımda o gece yaptıklarımı ayrıntılarıyla anlatan iki sayfa yazmıştım. Sonra onları yaktım.
 
 Sabaha karşı meyhaneye döndüğümde İğne masada uyuyordu. Maskesinin kenarı kâğıtların üzerine dayanmıştı. Her nefes verişinde maskenin altından çıkan hava kâğıtlardan birinin köşesini havalandırıyordu. Çakmak'ın önünde bakır borular, iki küçük hazne, yaylar ve bir türlü anlam veremediğim birtakım metal parçalar duruyordu. Parmaklarından birinin etrafına kirli bir bez sarmıştı. Elindeki, üzerinde birbirine geçmeli üç halka bulunan garip nesneyi Ojak'tan aldığını söyledi. Gecepazarı'ndan gelmişti. Ne işe yaradığını henüz çözememişti ama onu hazırladığı düzeneğin bir tarafına takmak için epeyce uğraşmış görünüyordu. Pençe, iki sandalyeyi birleştirip üzerine uzanmıştı. Masadaki mumların hepsi diplerine kadar yanmış, birinden akan mum İğne'nin kâğıtlarına yapışmıştı.
+
+![İğne maskesiyle kule planlarına yaslanıp uyuyor. Yanında Çakmak üç halkalı bir parçayı tutuyor. Arkada Pençe iki sandalyeye uzanmış.](../../assets/images/cakinci-kulesi-1-sabahlamalar.avif)
 
 — Günaydın, dedim.
 
@@ -251,6 +259,8 @@ Askeriye bizim için bir hava gemisi ayarlamıştı.
 O güne kadar Doskvol semalarında uçmuş bir araç yoktu. Bize ayrılan gemiyi gördüğümüzde önce bunun nasıl havalanacağını, ardından da havalanırsa nasıl geri ineceğimizi sorduk. İkinci soruya cevap veren asker birincisine cevap veren kadar istekli değildi. İçerideki ahşap döşemeler henüz aşınmamıştı. Bazı metal yüzeyler, üzerlerindeki koruyucu yağ tabakası yüzünden dokunduğunuzda parmaklarınızı kirletiyordu. Bir asker bir kolu çevirmeye başladı; yanındaki adam aceleyle elini tuttu ve subayın duymayacağı bir sesle bir şey söyledi. Çakmak o ikisini bir süre izledi.
 
 Yerden kesildiğimizde önce geminin değil, döşemenin aşağı doğru hareket ettiğini sandım. Midem göğsüme doğru çıktı; pencerenin alt kenarından görünen bir baca yavaşça aşağı kaydı, ardından bacanın ait olduğu çatının tamamı ortaya çıktı. Bir süre boyunca gözümü o çatıdan ayıramadım. Böyle bir çatıya aşağıdan binlerce kez bakmıştım ama üzerinde birikmiş suyun, kırılmış kiremitlerin arasından nasıl aktığını hiç görmemiştim. Sokaklar inceldikçe evlerin birbirlerine ne kadar yakın olduğunu fark ettim. Bir kanalı izleyerek Kardera evinin çatısını bulmaya çalıştım. Bildiğim sokakların hiçbirini tanıyamadım. İğne maskesini pencereye dayamıştı; avuçları camın üzerindeydi. Pençe ise sanki her gün havalanıyormuş gibi karşımızda oturuyor, dizinin yanındaki metal tutamağı ceketinin altında sımsıkı kavrıyordu.
+
+![İğne maskesini ve avuçlarını hava gemisinin camına dayıyor. Aşağıda yağmurlu çatılar görünürken Pençe koltuğunun yanındaki metal tutamağı kavrıyor.](../../assets/images/cakinci-kulesi-1-gemi.avif)
 
 Çakmak gemiyi pek beğenmişti ama bunu kabul etmek yerine bağlantı noktalarındaki kusurları göstermeye başladı.
 
