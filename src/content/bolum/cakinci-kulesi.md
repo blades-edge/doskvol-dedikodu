@@ -1,10 +1,9 @@
 ---
 title: Çakıncı Kulesi I — Yedi Sandalye
 description: >-
-  Babasının meyhanesinin üst katında Carissa Kardera, Yedi Gölgeler'in ölü bir
-  askerle başlayan işini yazmaya oturuyor: Askeriye'nin istediği bir numune,
-  Çakıncılar Loncası'nın eski gözcü kulesi ve fırtınalı bir öğleden sonra kalkan
-  bir hava gemisi.
+  Düşeş'in üst katında Carissa Kardera, Yedi Gölgeler'in ölü bir askerle
+  başlayan işini yazmaya oturuyor: Askeriye'nin istediği bir numune, Çakıncılar
+  Loncası'nın eski gözcü kulesi ve Doskvol semalarındaki ilk uçan araç.
 series: yedi-golgeler.json
 episode: 1
 author:
@@ -13,17 +12,19 @@ author:
 
 ## Önsöz — Yedi Sandalye
 
-Babam sandalyelerin ayaklarını tamir etmekten nefret ederdi. Meyhanede yapılacak işler arasında bundan daha fazla nefret ettiği bir şey varsa o da bir müşterinin, ayağı kırık sandalyeye oturduktan sonra bir bardak daha içkiyi bedavaya getirmeye çalışmasıydı. Bunun için bir keresinde adamın biriyle neredeyse kavga etmişti. Adam haklıydı, gerçi. Sandalyenin kırık olduğunu ikimiz de biliyorduk.
+Talitha sandalyelerin ayaklarını tamir etmekten nefret ederdi. Meyhanede yapılacak işler arasında bundan daha fazla nefret ettiği bir şey varsa o da bir müşterinin, ayağı kırık sandalyeye oturduktan sonra bir bardak daha içkiyi bedavaya getirmeye çalışmasıydı. Bunun için bir keresinde adamın biriyle neredeyse kavga etmişti. Adam haklıydı, gerçi. Sandalyenin kırık olduğunu ikimiz de biliyorduk. Düşeş'in şefiydi Talitha Esrad; Severos'tan gelmişti. Babam Carro Kardera, çalışmayan, yatırım yapan küçük bir asilzade. Düşeş'i birkaç yıl önce almış, işletmesini de bize vermişti; daha düzenli bir hayata alışırız diye. Tayfayı tasvip etmediğini belli etmek için adımızı hiç kullanmaz, arkadaşların derdi.
+
+Önceki inimiz ifşa olduktan sonra Düşeş'in ofisine yerleştik. Babam ofisin anahtarını geri istemedi.
 
 Bizim masamızın etrafında yedi sandalye vardı.
 
-Pençe genellikle duvara sırtını verebileceği yere otururdu. Çakmak'ın yeri sobaya yakındı; ceplerinden çıkardığı birtakım şeyleri masanın üzerine dizmesine babamın itiraz etmediği tek yer orasıydı. İğne'nin sandalyesini diğerlerinden ayırmak kolaydı. Oturağında, nereden geldiğini hiçbir zaman öğrenemediğimiz, başparmak büyüklüğünde yeşil bir leke vardı. Karga, kapıyı görebileceği bir yere oturmayı tercih ederdi. Yakut'la ben kalan yerleri paylaşırdık. Masanın üzerindeki leviathan yağı lambasının isi tavanda geniş, kahverengi bir halka bırakmıştı. Babam her temizlikte sandalyeleri kaldırır, masayı siler, lambanın camını değiştirir ama tavandaki o lekeye hiç dokunmazdı. Kış aylarında masanın tahtası nemden kabarır, bardakların altına katlanmış kâğıtlar koymak gerekirdi. Pençe'nin babama verdiği sözlerin çoğu da o kâğıt parçalarına yazılabilecek cinsten şeylerdi; veresiye defterine geçmeye değmezlerdi.
+Pençe genellikle duvara sırtını verebileceği yere otururdu. Çakmak'ın yeri sobaya yakındı; ceplerinden çıkardığı birtakım şeyleri masanın üzerine dizmesine Talitha'nın itiraz etmediği tek yer orasıydı. İğne'nin sandalyesini diğerlerinden ayırmak kolaydı. Oturağında, nereden geldiğini hiçbir zaman öğrenemediğimiz, başparmak büyüklüğünde yeşil bir leke vardı. İğne sofrada da bütün yüzünü örten maskesini çıkarmazdı. Yemek yiyeceği zaman sandalyesini duvara çevirirdi. Talitha onun için lokmaları küçük keser, yemeğin suyunu ayrı bir kâseye koyardı. Bir keresinde Çakmak onun kâsesine uzandı. Talitha kaşığının sapıyla Çakmak'ın eline vurdu. Bir daha uzanmadı. Karga, kapıyı görebileceği bir yere oturmayı tercih ederdi. Yakut'la ben kalan yerleri paylaşırdık. Masanın üzerindeki leviathan yağı lambasının isi tavanda geniş, kahverengi bir halka bırakmıştı. Talitha lambanın camını temizletir ama tavandaki o lekeye kimseyi dokundurmazdı. Kış aylarında masanın tahtası nemden kabarır, bardakların altına katlanmış kâğıtlar koymak gerekirdi. Pençe'nin Talitha'ya verdiği sözlerin çoğu da o kâğıt parçalarına yazılabilecek cinsten şeylerdi; veresiye defterine geçmeye değmezlerdi.
 
-Yedinci sandalyeyi kaldırmayı hiç düşünmedik. Bunun sebebi hakkında sana güzel bir hikâye anlatabilirdim ama doğrusu, o zamanlar üzerinde durduğumuz bir mesele değildi. Babamın meyhanesine yeterince uzun süre devam eden herkes, er ya da geç masamıza oturmak isteyen birilerini bulabileceğimizi düşünürdü.
+Yedinci sandalyeyi kaldırmayı hiç düşünmedik. Bunun sebebi hakkında sana güzel bir hikâye anlatabilirdim ama doğrusu, o zamanlar üzerinde durduğumuz bir mesele değildi. Düşeş'e yeterince uzun süre devam eden herkes, er ya da geç masamıza oturmak isteyen birilerini bulabileceğimizi düşünürdü. Talitha bazı geceler yedinci sandalyenin önüne de bir fincan bırakırdı. Fincanı toplarken içindekini öteki bardakların artıklarıyla karıştırmaz, ayrı dökerdi.
 
 Yedi Gölgeler adında bir tayfaydık ve hiçbir zaman yedi kişi olamadık. Bunu komik bulan tek kişinin Pençe olduğunu sanıyorum.
 
-Bir süredir geceleri burada, meyhanenin üst katında yazıyorum. Aşağıda sandalyeler masaların üzerine ters çevrilmiş duruyor. Islak tahtanın ve dökülmüş içkinin kokusu merdiven boşluğundan yukarıya kadar geliyor. Yağmur yağdığında duvarın içinden su sesi duyuluyor; çocukluğumdan beri böyledir. Babam defalarca tamir ettirdi.
+Bir süredir geceleri burada, Düşeş'in üst katında yazıyorum. Aşağıda sandalyeler masaların üzerine ters çevrilmiş duruyor. Islak tahtanın ve dökülmüş içkinin kokusu merdiven boşluğundan yukarıya kadar geliyor. Yağmur yağdığında duvarın içinden su sesi duyuluyor; buraya yerleştiğimizden beri böyledir.
 
 Sana Çakıncı Kulesi'ne girdiğimiz geceyi anlatacağım.
 
@@ -53,7 +54,7 @@ Bunun karşılığında Mavi Urbalılar bize bir süre eskisinden daha az kötü
 
 Apolet bunlardan hiçbirine benzemiyordu. Ölü olduğunu biliyordu. Nerede bulunduğunu biliyordu. Kendisine verilmiş bir görevi vardı ve bunu yerine getiriyordu. Bir sonraki görevinin ne olacağını da muhtemelen biliyordu.
 
-Onunla konuşurken gözlerim sürekli ellerine kayıyordu. Sol elini arkasında tutuyor, sağ elinin başparmağını kemerine geçiriyordu. Bir subayın, karşısındaki insanı dinlerken yaptığı sıradan bir hareketti bu. Bana bir an için babamı hatırlattı.
+Onunla konuşurken gözlerim sürekli ellerine kayıyordu. Sol elini arkasında tutuyor, sağ elinin başparmağını kemerine geçiriyordu. Bir subayın, karşısındaki insanı dinlerken yaptığı sıradan bir hareketti bu. Bana bir an için babamı hatırlattı. Evimize gelen konukları salonda böyle, ayakta ve sabırsızlıkla dinlerdi.
 
 Sonra adamın artık elleri olmadığını düşündüm.
 
@@ -71,13 +72,17 @@ O sıralar gençtim. Bunun iyi bir şey olabileceğini düşünmüştüm.
 
 ## II. Teklif
 
-Apolet'i tekrar gördüğüm gece babam bardak kuruluyordu.
+Apolet'i tekrar gördüğüm gece Talitha tezgâhın üstünde ertesi günün hamurunu yoğuruyordu.
 
-Meyhaneyi kapatmıştık. Son müşteri, parasını ertesi gün getireceğine dair hepimizin daha önce duyduğu birtakım güvenceler vererek çıkmıştı. Çakmak masanın altında kaybettiği bir vidayı arıyor, İğne ise tabağındaki son ekmek parçasıyla yağlı bir sosun kalıntılarını sıyırıyordu. Sokağa bakan pencerenin önündeki lambayı henüz söndürmemiştik. Camın öteki tarafından, gece vardiyasından çıkan işçilerin çivili ayakkabılarının taşlara vurduğunu duyabiliyorduk. İğne, her seferinde bir şekilde masada bırakmayı başardığı küçük şişelerinden birini ekmek tabağının yanına koymuştu. Babam gelip şişeyi iki parmağıyla kaldırdı, İğne'nin önüne bıraktı ve hiçbir şey söylemeden tezgâhın arkasına döndü.
+Düşeş'i kapatmış, salonda oturuyorduk. Son müşteri, parasını ertesi gün getireceğine dair hepimizin daha önce duyduğu birtakım güvenceler vererek çıkmıştı. Çakmak masanın altında kaybettiği bir vidayı arıyor, İğne ise tabağındaki son ekmek parçasıyla yağlı bir sosun kalıntılarını sıyırıyordu. Sandalyesini duvara çevirmiş, maskesinin alt kenarını bir parmağıyla kaldırmıştı. Talitha o akşam sosa ne kattıysa Çakmak iki lokmadan sonra su istemişti. İğne'nin tabağında ise sostan iz kalmamıştı. Sokağa bakan pencerenin önündeki lambayı henüz söndürmemiştik. Camın öteki tarafından, gece vardiyasından çıkan işçilerin çivili ayakkabılarının taşlara vurduğunu duyabiliyorduk. İğne, her seferinde bir şekilde masada bırakmayı başardığı küçük şişelerinden birini ekmek tabağının yanına koymuştu. Talitha gelip şişeyi iki parmağıyla kaldırdı, İğne'nin önüne bıraktı.
+
+— Masada istemiyorum.
+
+Sonra hamurunun başına döndü.
 
 Lambaların alevleri aynı anda yana eğildi.
 
-Babam omuzlarını kaldırıp ensesini ovuşturdu.
+Talitha başını kaldırmadan yanındaki boş fincanı ters çevirdi.
 
 — Şu kapıyı düzgün kapatmayı bir türlü öğrenemediniz.
 
@@ -95,7 +100,7 @@ Bunu Pençe'ye söylediğimde önce güldü. Sonra yüzüme baktı.
 
 — Güzel. Çünkü pek komik değildi.
 
-Çakıncılar Loncası'nın, Nizamhane Üniversitesi kampüsündeki tesislerinde yeni bir madde üzerinde çalıştığı söyleniyordu. Üçlü rafine elektroplazm. İsmini ilk duyduğumda İğne'ye baktım. Ekmeğini çiğnemeyi bırakmıştı.
+Çakıncılar Loncası'nın, Nizamhane Üniversitesi kampüsündeki tesislerinde yeni bir madde üzerinde çalıştığı söyleniyordu. Üçlü rafine elektroplazm. İsmini ilk duyduğumda İğne'ye baktım. Ekmeğini çiğnemeyi bırakmıştı. Maskesinin alt kenarını indirip sandalyesini bize doğru çevirdi.
 
 Apolet, Askeriye'nin bu maddenin bir numunesini istediğini söyledi. Maddenin silah olarak kullanılma ihtimalini araştıracaklardı. Lonca ise başka bir amaç güdüyordu. Daha verimli, daha güçlü bir enerji kaynağı geliştirmek istiyorlardı.
 
@@ -141,7 +146,7 @@ Apolet gitmeden önce İğne uzun zamandır sormak istediği bir soruyu nihayet 
 
 Soruyu ilettim. Apolet bilmediğini söyledi.
 
-İğne'nin yüzündeki ifadeyi gördüğümde, bize hiç para teklif edilmemiş olsaydı bile onu o laboratuvara girmekten alıkoyamayacağımızı düşündüm.
+İğne'nin iki elini masanın üzerine koyuşunu gördüğümde, bize hiç para teklif edilmemiş olsaydı bile onu o laboratuvara girmekten alıkoyamayacağımızı düşündüm. Parmaklarından biri, masada olmayan bir şeyi ölçer gibi başparmağından uzaklaşıp tekrar yaklaştı.
 
 ## III. Sabahlamalar
 
@@ -149,7 +154,7 @@ Soruyu ilettim. Apolet bilmediğini söyledi.
 
 Nerede olduğumu söylemek bu hikâyenin anlaşılması için gerekli değil. Bir zamanlar gerekli olduğunu düşünürdüm. Hatta yazmaya başladığımda o gece yaptıklarımı ayrıntılarıyla anlatan iki sayfa yazmıştım. Sonra onları yaktım.
 
-Sabaha karşı meyhaneye döndüğümde İğne masada uyuyordu. Yanağının altında kâğıtlar vardı. Ağzı hafifçe açıktı ve her nefes verişinde kâğıtlardan birinin köşesi havalanıyordu. Çakmak'ın önünde bakır borular, iki küçük hazne, yaylar ve bir türlü anlam veremediğim birtakım metal parçalar duruyordu. Parmaklarından birinin etrafına kirli bir bez sarmıştı. Elindeki, üzerinde birbirine geçmeli üç halka bulunan garip nesneyi Ojak'tan aldığını söyledi. Gecepazarı'ndan gelmişti. Ne işe yaradığını henüz çözememişti ama onu hazırladığı düzeneğin bir tarafına takmak için epeyce uğraşmış görünüyordu. Pençe, iki sandalyeyi birleştirip üzerine uzanmıştı. Masadaki mumların hepsi diplerine kadar yanmış, birinden akan mum İğne'nin kâğıtlarına yapışmıştı.
+Sabaha karşı meyhaneye döndüğümde İğne masada uyuyordu. Maskesinin kenarı kâğıtların üzerine dayanmıştı. Her nefes verişinde maskenin altından çıkan hava kâğıtlardan birinin köşesini havalandırıyordu. Çakmak'ın önünde bakır borular, iki küçük hazne, yaylar ve bir türlü anlam veremediğim birtakım metal parçalar duruyordu. Parmaklarından birinin etrafına kirli bir bez sarmıştı. Elindeki, üzerinde birbirine geçmeli üç halka bulunan garip nesneyi Ojak'tan aldığını söyledi. Gecepazarı'ndan gelmişti. Ne işe yaradığını henüz çözememişti ama onu hazırladığı düzeneğin bir tarafına takmak için epeyce uğraşmış görünüyordu. Pençe, iki sandalyeyi birleştirip üzerine uzanmıştı. Masadaki mumların hepsi diplerine kadar yanmış, birinden akan mum İğne'nin kâğıtlarına yapışmıştı.
 
 — Günaydın, dedim.
 
@@ -175,13 +180,13 @@ Kâğıdı bana doğru çevirdi. Bunlar Çakıncılar Loncası'nın binasına ai
 
 — Umarım beni giyinik görüyordur.
 
-Güldü. Ardından esnedi ve başını tekrar masaya koydu.
+Omuzları sarsıldı; maskenin arkasından boğuk bir gülüş geldi. Ardından esnedi ve başını tekrar masaya koydu.
 
 Pençe'yle birlikte bütün gece planları incelemişlerdi. Birkaç farklı güzergâh ezberlemeyi ummuşlar ama ancak birini akıllarında tutabilmişlerdi. Her katta bir nöbetçi odası bulunuyor, odalar binanın içinde dolaşan ses borularıyla birbirlerine ve bir nöbet merkezine bağlanıyordu. Muhafızların belli aralıklarla asayiş raporu verdiğini öğrenmişlerdi ancak bunun ne zaman yapıldığını gösteren bir kayıt bulamamışlardı. Pençe, bir nöbetçi odasını etkisiz hâle getirmemiz durumunda diğerlerinin bir süre sonra bir terslik olduğunu anlayacağını söyledi.
 
 — Raporu biz veririz.
 
-— Saatini bilmiyoruz, dedi İğne, gözlerini açmadan.
+— Saatini bilmiyoruz, dedi İğne, başını kaldırmadan.
 
 — Öğreniriz.
 
@@ -223,7 +228,7 @@ Yakut'un Ironhook'ta ne aradığını merak ediyorsan şimdilik merak etmeye dev
 
 — Carissa, gerçekten uyumam gerekiyor.
 
-Kendi şişesinin dibinde kalan sıvıyı da içti.
+Kendi şişesinin dibinde kalan sıvıyı da içti. Bize sırtını dönüp maskesinin çenesini kaldırmıştı; şişeyi indirdiğinde maske yeniden yerindeydi.
 
 Masaya oturup parmak uçlarımdaki hissin geçmesini bekledim. Sağ elimin küçük parmağı istemsizce seğirdi.
 
@@ -231,15 +236,11 @@ Tanıdık.
 
 Başımı kaldırdım. İğne yeniden uyumuştu. Pençe'nin burnundan hafif bir ıslık sesi geliyordu. Çakmak, eğri bir metal parçasını penseyle düzeltmeye çalışıyordu.
 
-Babam mutfaktan çıkıp masaya baktı.
+Talitha mutfaktan çıkıp masaya baktı. Masadaki kâğıtları kaldırmamız için parmağıyla boş bir köşeyi gösterdi.
 
-— Bunların hepsi gece burada mı kaldı?
+— Yiyin.
 
-— Evet.
-
-— Sen neredeydin?
-
-Cevap vermedim. Babam bir süre bekledi. Ardından mutfağa dönüp hepimize yiyecek bir şeyler hazırlamaya başladı.
+Geceyi nerede geçirdiğimi sormadı. Annem Wylma olsaydı daha ilk sorusuna cevap veremeden başıma geldiğini düşündüğü şeyleri dinlemeye başlardım; abim Wylard ise önce bağırır, sonra beni eve götürmenin bir yolunu bulurdu. Babam sormazdı; soru sormak yerine çözüm verirdi. Düşeş de onlardan biriydi. Talitha tabağımı önüme koyup soğumadan yemem için masaya iki kez vurdu, ardından İğne'nin kâsesinin yanına kısa bir kamış bıraktı.
 
 ## IV. Gemi
 
@@ -247,7 +248,11 @@ Cevap vermedim. Babam bir süre bekledi. Ardından mutfağa dönüp hepimize yiy
 
 Askeriye bizim için bir hava gemisi ayarlamıştı.
 
-Geminin hizmete yeni girdiğini söylediler. İçerideki ahşap döşemeler henüz aşınmamıştı. Bazı metal yüzeyler, üzerlerindeki koruyucu yağ tabakası yüzünden dokunduğunuzda parmaklarınızı kirletiyordu. İğne gemiyi pek beğendi. Çakmak da beğenmişti ama bunu kabul etmek yerine bağlantı noktalarındaki kusurları göstermeye başladı.
+O güne kadar Doskvol semalarında uçmuş bir araç yoktu. Bize ayrılan gemiyi gördüğümüzde önce bunun nasıl havalanacağını, ardından da havalanırsa nasıl geri ineceğimizi sorduk. İkinci soruya cevap veren asker birincisine cevap veren kadar istekli değildi. İçerideki ahşap döşemeler henüz aşınmamıştı. Bazı metal yüzeyler, üzerlerindeki koruyucu yağ tabakası yüzünden dokunduğunuzda parmaklarınızı kirletiyordu. Bir asker bir kolu çevirmeye başladı; yanındaki adam aceleyle elini tuttu ve subayın duymayacağı bir sesle bir şey söyledi. Çakmak o ikisini bir süre izledi.
+
+Yerden kesildiğimizde önce geminin değil, döşemenin aşağı doğru hareket ettiğini sandım. Midem göğsüme doğru çıktı; pencerenin alt kenarından görünen bir baca yavaşça aşağı kaydı, ardından bacanın ait olduğu çatının tamamı ortaya çıktı. Bir süre boyunca gözümü o çatıdan ayıramadım. Böyle bir çatıya aşağıdan binlerce kez bakmıştım ama üzerinde birikmiş suyun, kırılmış kiremitlerin arasından nasıl aktığını hiç görmemiştim. Sokaklar inceldikçe evlerin birbirlerine ne kadar yakın olduğunu fark ettim. Bir kanalı izleyerek Kardera evinin çatısını bulmaya çalıştım. Bildiğim sokakların hiçbirini tanıyamadım. İğne maskesini pencereye dayamıştı; avuçları camın üzerindeydi. Pençe ise sanki her gün havalanıyormuş gibi karşımızda oturuyor, dizinin yanındaki metal tutamağı ceketinin altında sımsıkı kavrıyordu.
+
+Çakmak gemiyi pek beğenmişti ama bunu kabul etmek yerine bağlantı noktalarındaki kusurları göstermeye başladı.
 
 — Şu parçayı görüyor musun?
 
@@ -257,7 +262,7 @@ Geminin hizmete yeni girdiğini söylediler. İçerideki ahşap döşemeler hen�
 
 Bunu yolculuk boyunca birkaç defa daha söyledi.
 
-Bizi kuleye bırakacak askerlerden biri oldukça gençti. Yağmurdan ıslanmış saçları alnına yapışmıştı. Bizimle göz göze gelmekten kaçınıyordu. Bir ip yumağını toplarken ellerinin titrediğini fark ettim. Arada geminin öbür ucundaki subaya bakıyor, sonra yaptığı işe dönüyordu.
+Bizi kuleye bırakacak askerlerden biri oldukça gençti. Yağmurdan ıslanmış saçları alnına yapışmıştı. Bizimle göz göze gelmekten kaçınıyordu. Bir ip yumağını toplarken ellerinin titrediğini fark ettim. Arada geminin öbür ucundaki subaya bakıyor, sonra yaptığı işe dönüyordu. İğne'ye ipi uzatırken maskesinin göz deliklerine baktı; göz akı olmayan kapkara gözlerle karşılaşınca ip yumağını yere düşürdü.
 
 O subayın yakınında Apolet'in varlığını hissettim. Onu görmedim. Yine de oradaydı. Geminin o bölümüne yaklaştığımda göğsümde, nefes alırken bile geçmeyen küçük bir ağırlık oluşuyordu. Subayın ceketindeki düğmeleri incelemeye çalıştım. Gemi sallandıkça üzerlerine düşen ışık değişiyordu. Birinin kenarında küçük, koyu renkli bir leke gördüm. Adam döndüğünde leke ortadan kayboldu.
 
@@ -284,5 +289,7 @@ Pençe önce indi. Ardından İğne ve Çakmak. Benim sıram geldiğinde genç a
 Ona teşekkür ettim. Bu, hayatım boyunca bir askerden aldığım en faydalı tavsiye olabilir.
 
 Rüzgâr beni duvara doğru savurdu. İpi kavrayan avuçlarım yanmaya başladı. Ayaklarım çatının taşlarına değdiğinde dizlerim istemsizce büküldü. Yukarı baktım. İpler çekiliyordu. Hava gemisi fırtınanın içinde ağır ağır uzaklaştı ve bir süre sonra gözden kayboldu.
+
+Aşağıdaki sokaklarda yağmurdan korunmak için başlarını eğmiş insanları düşündüm. Doskvol'ün ilk uçan aracı üzerlerinden geçerken bizim görebildiğimiz hiç kimse başını kaldırmamıştı.
 
 Ancak kulenin çıkardığı sesi duyabiliyordum. Dişlerimin arasından geliyormuş gibi hissettiğim, ince ve kesintisiz bir vızıltıydı.
