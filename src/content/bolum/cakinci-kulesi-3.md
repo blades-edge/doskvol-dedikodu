@@ -10,9 +10,13 @@ author:
   - altinci-sandalye.json
 ---
 
-_Önceki bölümde: Çatı çöktü. Tilki yukarıda yalnız kaldı, ötekiler bir nöbetçi odasının ortasına düştü. Muhafız kılığına giren tayfa, Pençe'nin ses borularından uydurduğu bir evrak işiyle dört kat aşağıdaki laboratuvar katına indi. Laboratuvarın kapısı kilitliydi._
+_Önceki bölümde: Çatı çöktü. Tilki yukarıda yalnız kaldı, ötekiler bir nöbetçi odasının ortasına düştü. Muhafız kılığına giren tayfa, Pençe'nin ses borularından uydurduğu bir evrak işiyle dört kat aşağıdaki laboratuvar katına indi._
 
-## IX. Kulpsuz Kapı (devam)
+## IX. Kulpsuz Kapı
+
+Laboratuvarın servis koridoruna açılan kapısı kilitliydi. İğne kapıyı bir kez itti, sonra Çakmak'a baktı. Çakmak dizlerinin üzerine eğilip kilidi inceledi. Pençe ise etrafta bizi izleyen biri olup olmadığına bakıyordu.
+
+Anahtarı bulmamız gerekiyordu.
 
 Katın nöbetçi odası koridorun ilerisindeydi. Oraya vardığımızda ikinci bir sorunla karşılaştık. Kapının bizim bulunduğumuz tarafında ne kulp vardı ne de anahtar deliği.
 
@@ -58,53 +62,49 @@ Birlikte birkaç adım uzaklaştık.
 
 Çocukken Kardera evinde saklambaç oynardık. Wylard sayarken hile yapardı; altıdan sonra doğrudan ona geçer, saklanacak vakit bulamadığım için de benimle alay ederdi. Yemek masasının altına girmek yasaktı. Anneme göre ölüler, sofranın altındaki çocukları sofrada oturanlardan sayardı. Ben yine de oraya saklanırdım. Bir keresinde Wylard örtüyü kaldırmış, beni görmüş ve tek kelime etmeden örtüyü geri bırakmıştı. Dizlerimi göğsüme çekip ağzımı kapatmış, onun öteki odada beni arıyormuş gibi çıkardığı sesleri dinlemiştim.
 
-Bir.
+_Bir._
 
 Çakmak ellerini cebine soktu.
 
-İki.
+_İki._
 
 İğne incinen kolunu tuttu.
 
-Üç.
+_Üç._
 
 Pençe koridorun iki ucuna baktı.
 
-Dört.
+_Dört._
 
 Masa örtüsünün saçakları yere değerdi.
 
-Beş.
+_Beş._
 
 Nöbetçi odasından bir sandalyenin devrildiğini duydum.
 
-Altı.
+_Altı._
 
 Ardından bir şey metal zemine düştü.
 
-Yedi.
+_Yedi._
 
 Bir adam bağırmaya başladı.
 
-Sekiz.
+_Sekiz._
 
 Bağırış yarıda kesildi.
 
-Dokuz.
+_Dokuz._
 
 İğne levyesini kavradı.
 
-On.
+_On._
 
 Kapıyı açtık.
 
 İçerideki adamlar körgözü kokteylinin etkisiyle gözlerini tutuyorlardı. Bir tanesi masanın üzerinde devrilmiş, diğer eliyle yüzüne ulaşmaya çalışıyordu. Bir başkası duvarın dibine çökmüştü.
 
-Ağızları açıktı.
-
-Bağırıyorlardı.
-
-Hiçbir şey duymuyorduk.
+Ağızları açıktı. Bağırıyorlardı ama hiçbir şey duymuyorduk.
 
 O ana kadar sessizlik iksirinin ne kadar işe yarayabileceğini düşünmüştüm. Birkaç adım ötemde duran adamın yüzündeki damarları, boynundaki kasların hareketini, bağırırken ağzının içinde biriken tükürüğü görebiliyordum. Bir eliyle masanın kenarını öyle sert kavramıştı ki parmaklarının eklem yerleri beyazlamıştı. Sesini duymayı bekledim. Bir öksürük, bir soluk, herhangi bir şey. Kendi ağzımı açtım. Boğazımda titreşimi hissettim ama kulaklarıma hiçbir şey ulaşmadı. Ağzımı kapattım. O anda Çakmak'ın düzeneğinin daha az iyi çalışmasını diledim.
 
@@ -126,9 +126,7 @@ Ayağa kalktım.
 
 Hiç ses yoktu.
 
-Çakmak bir süre yaptığı işe baktı. Sonra bize döndü ve gülümsedi. Biz de güldük.
-
-Sanırım güldük.
+Çakmak bir süre yaptığı işe baktı. Sonra bize döndü ve gülümsedi. Biz de güldük… Sanırım güldük.
 
 Anahtarları aldık. Odadan çıktık. İğne levyesini çekti ve kapının kapanmasına izin verdi. Koridora adım attığımda ayakkabılarımın sesini yeniden duydum. Birkaç defa, gerekenden biraz daha sert basarak yürüdüm.
 
@@ -392,17 +390,9 @@ Biraz daha oturduk.
 
 Ona o laboratuvardaki adamın bahsettiği lambaları hatırlayıp hatırlamadığını sormak istedim. Gecepazarı'nın bir gün nasıl aydınlanacağını anlatmıştı. İğne onu dinlerken gerçekten ilgili görünüyordu.
 
-Bunun yerine mutfaktan bir bardak su aldım, İğne'ye de getirdim.
+Bunun yerine mutfaktan bir bardak su aldım, İğne'ye de getirdim. Teşekkür etti. O gece hakkında konuşmadık.
 
-Teşekkür etti.
-
-O gece hakkında konuşmadık.
-
-Bazen kulağımda ince bir vızıltıyla uyanıyorum.
-
-İğne'nin duyduğu şeye benziyor mu, ona hiç sormadım. Çakıncı Kulesi'nin çatısında yıldırım düştüğünde kulaklarımda kalan bir şey olabilir.
-
-Ya da değildir.
+Bazen kulağımda ince bir vızıltıyla uyanıyorum. İğne'nin duyduğu şeye benziyor mu, ona hiç sormadım. Çakıncı Kulesi'nin çatısında yıldırım düştüğünde kulaklarımda kalan bir şey olabilir. Ya da değildir.
 
 Düşeş'in üst katındaki odamda yazarken aşağıdan gelen sesleri dinliyorum. Bina eskidi. Tahtalar, havanın nemine ve sıcaklığına göre genişleyip daralıyor. Gece boyunca kapılar hafifçe oynuyor, duvarlardan küçük çıtırtılar geliyor. Talitha seslerin her birine bir ad takmıştı; bunları bana söylemezdi. Bir defasında merdivenlerin altından gelen bir çıtırtıyı duyup elindeki işi bıraktığını, bir süre dinledikten sonra yeniden işine döndüğünü görmüştüm.
 
@@ -416,22 +406,6 @@ Sırtlığındaki tahtanın kenarı omzuma battı. Bacaklarından biri diğerler
 
 _Burası benim yerim değil._
 
-Bir süre bekledim.
+Bir süre bekledim. Sonra sandalyeden kalktım. Şimdi yukarıdayım. Yağmur yeniden başladı. Pencerenin altındaki duvar ıslanıyor. Masamın üzerinde bitmek üzere olan bir mum, birkaç boş kâğıt ve bu gece yazdıklarım duruyor.
 
-Sonra sandalyeden kalktım.
-
-Şimdi yukarıdayım. Yağmur yeniden başladı. Pencerenin altındaki duvar ıslanıyor. Masamın üzerinde bitmek üzere olan bir mum, birkaç boş kâğıt ve bu gece yazdıklarım duruyor.
-
-Aşağıdan bir gıcırtı geldi.
-
-Bir sandalyenin, üzerinde oturan biri ağırlığını değiştirince çıkardığı sese benziyordu.
-
-Dinledim.
-
-Bir daha duymadım.
-
-Eski bina, diye düşündüm.
-
-Kalemi bıraktım.
-
-_Çakıncı Kulesi — Son_
+Aşağıdan bir gıcırtı geldi. Bir sandalyenin, üzerinde oturan biri ağırlığını değiştirince çıkardığı sese benziyordu. Dinledim. Bir daha duymadım. Eski bina, diye düşündüm. Kalemi bıraktım.

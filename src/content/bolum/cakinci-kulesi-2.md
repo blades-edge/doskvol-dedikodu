@@ -1,5 +1,5 @@
 ---
-title: Çakıncı Kulesi II — Yapma Karanlık
+title: Çakıncı Kulesi II — Suni Karanlık
 description: >-
   Kulenin çatısı çöküyor. Tilki yukarıda yalnız kalırken ötekiler kendilerini
   kapkaranlık bir nöbetçi odasının ortasında buluyor. Sonra sıra, kimsenin
@@ -10,7 +10,7 @@ author:
   - altinci-sandalye.json
 ---
 
-_Önceki bölümde: Ölü bir askerin aracılığıyla Askeriye'den bir iş kabul eden Yedi Gölgeler, Çakıncılar Loncası'nın geliştirdiği üçlü rafine elektroplazmın peşine düştü. Fırtınalı bir öğleden sonra Doskvol semalarındaki ilk uçan araç onları Nizamhane Üniversitesi'ndeki eski gözcü kulesinin çatısına bıraktı. Çatıdaki yıldırım düzeneği vızıldıyordu._
+_Önceki bölümde: Ölü bir askerin aracılığıyla Askeriye'den bir iş kabul eden Yedi Gölgeler, Çakıncılar Loncası'nın geliştirdiği üçlü rafine elektroplazmın peşine düştü. Fırtınalı bir öğleden sonra Doskvol semalarındaki ilk uçan vasıta onları Nizamhane Üniversitesi'ndeki eski gözcü kulesinin çatısına bıraktı. Çatıdaki yıldırım düzeneği vızıldıyordu._
 
 ## V. Çatı
 
@@ -315,13 +315,3 @@ Adam uzaklaştı. Biz de yürümeye devam ettik. Sonunda laboratuvar katına ula
 Onun o gece kendi yalanlarına güvenmediğini düşünmüştüm. Sonradan bunun doğru olmadığını anladım. Pençe kendi söyleyeceği şeylerden korkmuyordu. Bizim söyleyeceklerimizden korkuyordu.
 
 Haksız da sayılmazdı.
-
-## IX. Kulpsuz Kapı
-
-Laboratuvarın servis koridoruna açılan kapısı kilitliydi. İğne kapıyı bir kez itti, sonra Çakmak'a baktı. Çakmak dizlerinin üzerine eğilip kilidi inceledi. Pençe ise etrafta bizi izleyen biri olup olmadığına bakıyordu.
-
-Anahtarı bulmamız gerekiyordu.
-
----
-
-_Devam edecek._
