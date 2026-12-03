@@ -32,11 +32,7 @@ Sana Çakıncı Kulesi'ne girdiğimiz geceyi anlatacağım.
 
 O gecenin bazı kısımlarında ben yoktum. Çakmak'ın anlattıklarına güvenmek zorundasın. Biraz da Pençe'ninkilere, ki bunun pek iyi bir fikir olmadığını onu tanıdıkça sen de anlayacaksın. İğne'nin hatırladıklarıysa kullandığı maddelerin miktarını göz önünde bulundurunca şaşırtıcı derecede ayrıntılıydı.
 
-Kendi hatırladıklarıma gelince, onların da tamamının bana ait olduğundan emin değilim.
-
-Neyse.
-
-Her şey ölü bir askerle başladı.
+Kendi hatırladıklarıma gelince, onların da tamamının bana ait olduğundan emin değilim. Neyse… Her şey ölü bir askerle başladı.
 
 ## I. Askerî Hayalet
 
@@ -66,13 +62,13 @@ Askeriye'nin ölüleri kullandığını o gün öğrendim. Birtakım karanlık i
 
 Apolet'e bunu kendi isteğiyle yapıp yapmadığını sordum. Sorumu duymamış gibi davrandı. Tekrar sormadım. Ceketinin en üstteki düğmesine baktım. Üzerinde tek bir kararma yoktu.
 
-Ölü bir askerin düğmelerini kim parlatır?
+> Ölü bir askerin düğmelerini kim parlatır?
 
 Ayrılmadan önce bana uzun uzun baktı.
 
 — Sizi unutmayacağım, dedi.
 
-O sıralar gençtim. Bunun iyi bir şey olabileceğini düşünmüştüm.
+O sıralar gençtim. Bunun iyi bir şey olabileceğini düşünmüştüm. Hala gencim.
 
 ## II. Teklif
 
@@ -122,9 +118,7 @@ Pençe elini kaldırdı.
 
 Apolet'in söylediği miktarı aktardığımda Çakmak masanın altından çıktı, İğne tabağını bıraktı ve Pençe oturduğu yerde doğruldu.
 
-İyi paraydı.
-
-Üstelik iş başarıyla tamamlanırsa Askeriye'yle aramızdaki husumetin giderilmesi için bir fırsat doğacaktı. Apolet bunu kesin bir söz olarak vermedi. Pençe ise kesin bir söz almak konusunda ısrarcıydı.
+İyi paraydı. Üstelik iş başarıyla tamamlanırsa Askeriye'yle aramızdaki husumetin giderilmesi için bir fırsat doğacaktı. Apolet bunu kesin bir söz olarak vermedi. Pençe ise kesin bir söz almak konusunda ısrarcıydı.
 
 Onların arasında gidip gelen bir konuşmayı aktarmak zorunda kaldım. Pençe'nin her cümlesini Apolet'e, Apolet'in her cevabını Pençe'ye. Bir noktada Pençe şöyle dedi:
 
