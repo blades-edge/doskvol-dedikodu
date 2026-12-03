@@ -28,6 +28,13 @@ const base = import.meta.env.BASE_URL;
   image={shareImage ?? latestIssue.data.cover}
   imageAlt={shareImage ? (shareImageAlt ?? "") : latestIssue.data.coverAlt}
 >
+  <link
+    slot="head"
+    rel="alternate"
+    type="application/rss+xml"
+    title={series.data.title}
+    href={`${base}tefrika/${series.id}/rss.xml`}
+  />
   <ol class="issue-archive">
     {
       chapters.map(chapter => {
