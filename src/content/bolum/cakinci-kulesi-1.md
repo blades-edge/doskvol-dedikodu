@@ -6,6 +6,8 @@ description: >-
   Loncası'nın eski gözcü kulesi ve Doskvol semalarındaki ilk uçan araç.
 series: yedi-golgeler.json
 episode: 1
+shareImage: ../../assets/images/cakinci-kulesi-1-askeri-hayalet.avif
+shareImageAlt: Carissa’nın karşısında duran hayalet subayın solgun üniformasından duvar çizgileri görünüyor. Pirinç düğmeleri ışığı yakalıyor.
 author:
   - altinci-sandalye.json
 ---

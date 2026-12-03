@@ -4,6 +4,8 @@ description: Hocama bir soru sordum. Akşam bir hastam bana teşekkür etti. Gec
   Müfettiş kapımdaydı.
 series: bos-bedenler.json
 episode: 5
+shareImage: ../../assets/images/hicbir-sey-olmadi-nagme-vakti.avif
+shareImageAlt: Leydi Vaust öne eğilirken Sorel kadehini tutuyor. Sofranın ötesinde dört müzisyen oturuyor.
 author:
   - dr-a-sorel.json
 ---
