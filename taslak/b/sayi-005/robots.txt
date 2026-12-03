@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://doskvol.ink/taslak/b/sayi-005/sitemap-index.xml
