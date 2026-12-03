@@ -41,7 +41,7 @@ const imperialDate = z.object({
 });
 
 const issues = defineCollection({
-  loader: glob({ pattern: "*.json", base: "./src/content/sayi" }),
+  loader: glob({ pattern: "*.yml", base: "./src/content/sayi" }),
   schema: ({ image }) =>
     z.object({
       number: z.number().int().positive(),
@@ -61,6 +61,24 @@ const issues = defineCollection({
       chapters: z.preprocess(
         emptyToUndefined,
         z.array(cmsReference("bolum")).default([])
+      ),
+      rumors: z.preprocess(
+        emptyToUndefined,
+        z
+          .array(
+            z.object({
+              district: z.string().trim().min(1),
+              body: z
+                .string()
+                .trim()
+                .min(1)
+                .regex(
+                  /^(?![\s\S]*\r?\n[^\S\r\n]*\r?\n)[\s\S]+$/,
+                  "Dedikodu metni tek paragraf olmalı."
+                ),
+            })
+          )
+          .default([])
       ),
       letters: z.preprocess(
         emptyToUndefined,

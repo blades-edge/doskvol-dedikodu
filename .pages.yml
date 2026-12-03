@@ -29,6 +29,24 @@ components:
         type: number
         required: true
         options: { min: 800, max: 1200 }
+  district-picker:
+    type: select
+    options:
+      values:
+        - Aktaç
+        - Altıkule
+        - Billurtaş
+        - Bozçamur
+        - İpekyalı
+        - Kargaayağı
+        - Kömürsırtı
+        - Gecepazarı
+        - Nizamhane
+        - Rıhtım
+        - Yanıkçukur
+        - Yarıktepe
+        - Yitik Mahalle
+        - Ölümdiyarı
   author-picker:
     label: Yazarlar
     type: reference
@@ -59,10 +77,10 @@ content:
     label: Sayı
     type: collection
     path: src/content/sayi
-    format: json
+    format: yaml
     subfolders: false
     filename:
-      template: "{number}.json"
+      template: "{number}.yml"
       field: create
     operations:
       rename: false
@@ -141,6 +159,22 @@ content:
           value: "{name}"
           label: "Bölüm {fields.episode} · {fields.title}"
           search: "name,fields.title,fields.episode"
+      - name: rumors
+        label: Kulaktan kulağa
+        type: object
+        list:
+          collapsible:
+            summary: "{district}"
+        fields:
+          - name: district
+            label: Semt
+            component: district-picker
+            required: true
+          - name: body
+            label: Metin
+            type: text
+            required: true
+            description: "Dedikoduyu tek paragraf olarak yazın."
       - name: letters
         label: Okur mektupları
         type: object
@@ -219,23 +253,7 @@ content:
         description: "Tefrika metinlerini ayrı Tefrika bölümleri menüsünden ekleyin."
       - name: district
         label: Mahalle (isteğe bağlı)
-        type: select
-        options:
-          values:
-            - Aktaç
-            - Altıkule
-            - Billurtaş
-            - Bozçamur
-            - İpekyalı
-            - Kargaayağı
-            - Kömürsırtı
-            - Gecepazarı
-            - Nizamhane
-            - Rıhtım
-            - Yanıkçukur
-            - Yarıktepe
-            - Yitik Mahalle
-            - Ölümdiyarı
+        component: district-picker
         description: "Gazetede kullanılan mahallelerden seçin. Listede olmayan mahalle veya ayrıntılı mekân adını aşağıya yazabilirsiniz."
       - { name: location, label: Ek yer / serbest mekân adı, type: string }
       - { name: spoiler, label: Spoiler uyarısı, type: text }

@@ -11,6 +11,10 @@ export default defineConfig({
   site: SITE.website,
   base: process.env.PREVIEW_BASE || "/",
   trailingSlash: "always",
+  redirects: {
+    "/makale/kulaktan-kulaga-004/": "/sayi/004/#kulaktan-kulaga",
+    "/makale/kulaktan-kulaga-005/": "/sayi/005/#kulaktan-kulaga",
+  },
   integrations: [
     sitemap({
       filter: page =>

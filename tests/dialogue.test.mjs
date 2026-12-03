@@ -30,9 +30,25 @@ test("narration, multiple quote pairs, blockquotes and italic messages break cha
 
 test("articles and Markdown without a chapter path remain unchanged", async () => {
   for (const fileURL of [undefined, new URL('../src/content/makale/test.md', import.meta.url)]) {
-    const { code } = await processor.render('“Bir.”\n\n“İki.”', { fileURL });
+    const { code } = await processor.render('“Bir.”\n\n— İki.', { fileURL });
     assert.doesNotMatch(code, /class=/);
   }
+});
+
+test("em dash dialogue shares quote chains and resets after narration", async () => {
+  const { code } = await processor.render(
+    '— Şaka yapmıyorsun.\n\n— Hayır.\n\n“Güzel.”\n\nAnlatı.\n\n— Yani hırsızlık, dedi Çakmak.',
+    { fileURL: chapter }
+  );
+  assert.equal(code, '<p class="dialogue">— Şaka yapmıyorsun.</p>\n<p class="dialogue dialogue-even">— Hayır.</p>\n<p class="dialogue">“Güzel.”</p>\n<p>Anlatı.</p>\n<p class="dialogue">— Yani hırsızlık, dedi Çakmak.</p>');
+});
+
+test("embedded dashes, empty markers and blockquotes are not dialogue", async () => {
+  const { code } = await processor.render(
+    'Anlatı — devam.\n\n—\n\n—Sözcük\n\n> — Alıntı.',
+    { fileURL: chapter }
+  );
+  assert.doesNotMatch(code, /class="dialogue/);
 });
 
 test("inline quotes preserve punctuation, Markdown and narrator text", async () => {
