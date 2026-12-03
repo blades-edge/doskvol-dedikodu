@@ -8,7 +8,7 @@ export function remarkDialogue() {
       const text = node.children?.every(child => child.type === "text")
         ? node.children.map(child => child.value).join("")
         : "";
-      if (node.type !== "paragraph" || !/^“[^“”]+”$/u.test(text)) {
+      if (node.type !== "paragraph" || !/^(?:“[^“”]+”$|—\s+\S)/u.test(text)) {
         position = 0;
         continue;
       }
