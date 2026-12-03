@@ -22,13 +22,13 @@ Astro’nun `base` ayarı `/doskvol-dedikodu` olduğundan iç bağlantılar ve d
 
 İçerik türleri ve dosya konumları:
 
-| CMS            | Klasör                     | İşlev                                                    |
-| -------------- | -------------------------- | -------------------------------------------------------- |
-| Sayı           | `src/content/sayi/`        | Tarih, manşet, kapak, makale ve tefrika bölümü seçimleri |
-| Makale         | `src/content/makale/`      | Haber veya dedikodu metni                                |
-| Tefrika        | `src/content/tefrika/`     | Serinin adı ve tanıtımı                                  |
-| Tefrika bölümü | `src/content/bolum/`       | Seriye bağlı bölüm, bölüm numarası ve metin              |
-| Yazarlar       | `src/content/yazar/`        | Ortak imza, tanıtım ve isteğe bağlı unvan                |
+| CMS            | Klasör                 | İşlev                                                    |
+| -------------- | ---------------------- | -------------------------------------------------------- |
+| Sayı           | `src/content/sayi/`    | Tarih, manşet, kapak, makale ve tefrika bölümü seçimleri |
+| Makale         | `src/content/makale/`  | Haber veya dedikodu metni                                |
+| Tefrika        | `src/content/tefrika/` | Serinin adı ve tanıtımı                                  |
+| Tefrika bölümü | `src/content/bolum/`   | Seriye bağlı bölüm, bölüm numarası ve metin              |
+| Yazarlar       | `src/content/yazar/`   | Ortak imza, tanıtım ve isteğe bağlı unvan                |
 
 [Pages CMS](https://app.pagescms.org/) içinde `blades-edge/doskvol-dedikodu` deposunda sayıya ait çalışma dalını kullanın. Kaydetmek bu dala commit oluşturur; açık PR’ın önizlemesi güncellenir. `main` dalına birleştirmek ana yayını tetikler.
 
@@ -54,16 +54,17 @@ CMS’de **Gravür ayarları → Gece görünümü uygulanacak gravürler** alan
 
 Aşağıdaki yollar `/doskvol-dedikodu/` kökü altındadır:
 
-| İçerik                   | Yol                      |
-| ------------------------ | ------------------------ |
-| Son yayımlanan sayı      | `/`                      |
-| Sayı arşivi              | `/sayi/`                 |
-| Sayı                     | `/sayi/001/`             |
-| Makale                   | `/makale/dosya-kimligi/` |
-| Tefrika listesi          | `/tefrika/`              |
-| Tefrika ve bölüm listesi | `/tefrika/kor-nokta/`    |
-| Tefrika bölümü           | `/tefrika/kor-nokta/2/`  |
-| RSS                      | `/rss.xml`               |
+| İçerik                   | Yol                          |
+| ------------------------ | ---------------------------- |
+| Son yayımlanan sayı      | `/`                          |
+| Sayı arşivi              | `/sayi/`                     |
+| Sayı                     | `/sayi/001/`                 |
+| Makale                   | `/makale/dosya-kimligi/`     |
+| Tefrika listesi          | `/tefrika/`                  |
+| Tefrika ve bölüm listesi | `/tefrika/kor-nokta/`        |
+| Tefrika bölümü           | `/tefrika/kor-nokta/2/`      |
+| Sayı RSS akışı           | `/rss.xml`                   |
+| Tefrika RSS akışı        | `/tefrika/<tefrika>/rss.xml` |
 
 Tefrika adresi serinin JSON dosyasının kalıcı kimliğini kullanır. Bölüm adresi seri kimliği ve bölüm numarasından oluşur. Eski `/editorial-preview/` adresleri yeni karşılıklarına yönlendirilir; bağlantıdaki `#manset` gibi bölüm işaretleri korunur. GitHub Pages statik olduğu için bu geçiş HTML/JavaScript yönlendirmesidir; sunucudan HTTP 301 yanıtı değildir. Eski adresler site haritasına eklenmez.
 
