@@ -1,0 +1,151 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script data-goatcounter="https://doskvol.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script><script>
+  (() => {
+    const key = "doskvol-appearance";
+    const valid = value => ["day", "night", "device"].includes(value);
+    const media = window.matchMedia("(prefers-color-scheme: dark)");
+    let preference = "device";
+    try {
+      const saved = localStorage.getItem(key);
+      if (valid(saved)) preference = saved;
+    } catch {
+      // Private browsing may deny storage; the current page still works.
+    }
+    const paint = () => {
+      const dark =
+        preference === "night" || (preference === "device" && media.matches);
+      document.documentElement.dataset.theme = dark ? "dark" : "light";
+      document.querySelectorAll("[data-theme-choice]").forEach(button => {
+        button.setAttribute(
+          "aria-pressed",
+          String(button.dataset.themeChoice === preference)
+        );
+      });
+    };
+    paint();
+    document.addEventListener("DOMContentLoaded", paint, { once: true });
+    media.addEventListener("change", paint);
+    document.addEventListener("doskvol:theme", event => {
+      if (!valid(event.detail)) return;
+      preference = event.detail;
+      try {
+        localStorage.setItem(key, preference);
+      } catch {
+        // Private browsing may deny storage; the current page still works.
+      }
+      paint();
+    });
+    window.addEventListener("storage", event => {
+      if (event.key !== key && event.key !== null) return;
+      preference = valid(event.newValue) ? event.newValue : "device";
+      paint();
+    });
+  })();
+</script><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="canonical" href="https://doskvol.ink/tefrika/bos-bedenler/5/"><meta name="description" content="Hocama bir soru sordum. Akşam bir hastam bana teşekkür etti. Gece Müfettiş kapımdaydı."><meta property="og:site_name" content="Doskvol Dedikoduları"><meta property="og:locale" content="tr_TR"><meta property="og:type" content="article"><meta property="og:title" content="Hiçbir Şey Olmadı | Doskvol Dedikoduları"><meta property="og:description" content="Hocama bir soru sordum. Akşam bir hastam bana teşekkür etti. Gece Müfettiş kapımdaydı."><meta property="og:url" content="https://doskvol.ink/tefrika/bos-bedenler/5/"><meta property="og:image" content="https://doskvol.ink/_astro/strangford-tekzip.DjfXXe7Z_ZVdzVS.jpeg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content="Elinde gazete provası tutan redaktör, masanın üzerinden uzatılan zarfa elini uzatıyor."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Hiçbir Şey Olmadı | Doskvol Dedikoduları"><meta name="twitter:description" content="Hocama bir soru sordum. Akşam bir hastam bana teşekkür etti. Gece Müfettiş kapımdaydı."><meta name="twitter:image" content="https://doskvol.ink/_astro/strangford-tekzip.DjfXXe7Z_ZVdzVS.jpeg"><meta name="twitter:image:alt" content="Elinde gazete provası tutan redaktör, masanın üzerinden uzatılan zarfa elini uzatıyor."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet"><title>Hiçbir Şey Olmadı | Doskvol Dedikoduları</title><link rel="stylesheet" href="/_astro/EditorialHead.BNlYm59f.css"></head><body><a class="reading-skip" href="#reading-content">Makaleye geç</a><div class="paper reading-paper"><script type="module">document.querySelectorAll(`[data-theme-choice]`).forEach(e=>{e.addEventListener(`click`,()=>{document.dispatchEvent(new CustomEvent(`doskvol:theme`,{detail:e.dataset.themeChoice}))})});</script><header class="masthead"><aside class="weather-theme" aria-label="Gazetenin hava durumu ve görünümü"><div class="weather-caption">Doskvol’da hava</div><div class="weather-choices" role="group" aria-label="Görünüm tercihi"><button type="button" data-theme-choice="day" aria-pressed="false" title="Kırık güneş — açık görünüm"><img src="/weather-day.png" alt="" width="56" height="56" loading="eager"><span>Gündüz</span></button><button type="button" data-theme-choice="night" aria-pressed="false" title="Ay ve loş bacıları — koyu görünüm"><img src="/weather-night.png" alt="" width="56" height="56" loading="eager"><span>Gece</span></button><button type="button" data-theme-choice="device" aria-pressed="true" title="Hayaletli hava — cihazın tercihini izle"><img src="/weather-device.png" alt="" width="56" height="56" loading="eager"><span>Cihaz</span></button></div></aside><div class="masthead-title"><div class="eyebrow">Akoros’un bağımsız sesi · Doskvol</div><a class="masthead-name" href="/sayi/005/">Doskvol Dedikoduları</a><div class="tagline">Duyduğunuza inanmayın. Duymadıklarınızdan korkun.</div></div></header><main id="reading-content"><header class="reading-heading"><div class="eyebrow">Boş Bedenler · Bölüm 5</div><h1>Hiçbir Şey Olmadı</h1><p class="reading-deck">Hocama bir soru sordum. Akşam bir hastam bana teşekkür etti. Gece Müfettiş kapımdaydı.</p><div class="reading-meta"><span>Dr. A. Sorel</span><a href="/takvim/">21 Kalivet 847</a><a href="/sayi/">Sayı 005</a></div></header><article class="reading-copy" aria-label="Hiçbir Şey Olmadı"><h4 id="üçüncü-saat">Üçüncü saat</h4>
+<p>Profesör Halbrecht’in çalışma odasına randevu almadan gittim. Beni kapıda karşıladı. Üzerinde koyu renk bir yelek vardı. Gömleğinin kollarını dirseklerine kadar sıvamıştı. Çalışma masasının yanında iki fincan duruyordu.</p>
+<p class="dialogue">“Adrian. Gel bakalım.”</p>
+<p>Karşısına oturdum. <q>“Size bir soru sormak istiyorum.”</q></p>
+<p class="dialogue">“Dinliyorum.”</p>
+<p class="dialogue dialogue-even">“Bir insanın başka birine ait bir anıyı kendi anısı gibi hatırlaması mümkün müdür?”</p>
+<p>Halbrecht fincanını bıraktı. <q>“Hatırlamak dediğimiz şeyin ne olduğuna bağlı.”</q></p>
+<p class="dialogue">“Yaşanmamış bir olaydan söz ediyorum.”</p>
+<p class="dialogue dialogue-even">“Hatırlayan kişi için yaşanmıştır.”</p>
+<p class="dialogue">“Fakat olay ona ait değildir.”</p>
+<p class="dialogue dialogue-even">“Bunu nasıl belirledin?”</p>
+<p class="dialogue">“Başka birinin aynı olayı anlattığını öğrendiğini düşünün. Ayrıntılar da aynı. Sözcükler bile.”</p>
+<p class="dialogue dialogue-even">“Çocukluk anıları güvenilmezdir, Adrian. Bir olayı hatırlamaz, her hatırlayışımızda yeniden kurarız. Bize anlatılanları kendi geçmişimizin içine yerleştirebiliriz. Bir süre sonra hikâyeyi nereden öğrendiğimizi değil, yalnızca hikâyeyi hatırlarız.”</p>
+<p class="dialogue">“Bu ne kadar ileri gidebilir?”</p>
+<p class="dialogue dialogue-even">“Bir insanın çocukluğunu değiştirecek kadar.”</p>
+<p>Defterimi açtım. Önceki akşam tuttuğum notların bulunduğu sayfaya geldim. Bir sayfayı çevirirken katlanmış bir kâğıt aradan kayıp masaya düştü. Voss’un pusulasıydı. Katı açılmıştı. Onu kaldırmadan kitaplığa yöneldim. Halbrecht’in yıllar önce bana önerdiği bir kitabı hatırlamıştım.</p>
+<p><img class="engraving-dark" alt="Halbrecht koltuğunda otururken Sorel kitaplığa bakıyor. Masada iki fincan, açık bir defter ve bir kâğıt pusula duruyor." loading="lazy" decoding="async" width="1774" height="887" src="/_astro/hicbir-sey-olmadi-ucuncu-saat.CQw2kg_l_1bCuy3.webp"></p>
+<p><q>“Bununla ilgili bir inceleme okumuştum,”</q> dedim.</p>
+<p class="dialogue">“Üçüncü raf. Soldaki ciltler.”</p>
+<p>Kitabı ararken Halbrecht konuşmasını sürdürdü. <q>“Çocukluğumuzdan kalan pek çok şey bize sonradan anlatılmıştır. Bir yüzü, bir sesi, bir odanın biçimini başkasının tarifinden öğrenmiş olabiliriz. Sonra bunları kendi gözlerimizle görmüş gibi hatırlarız.”</q></p>
+<p class="dialogue">“Peki iki insan aynı anıyı anlatıyorsa?”</p>
+<p class="dialogue dialogue-even">“İkisinden biri diğerinden öğrenmiş olabilir. İkisi de üçüncü birinden öğrenmiş olabilir.”</p>
+<p class="dialogue">“Hangisinin gerçekten yaşadığını belirlemenin bir yolu var mı?”</p>
+<p class="dialogue dialogue-even">“Yalnızca anlatılanlara bakarak yok.”</p>
+<p>Kitabı bulup masaya döndüm. Pusula yerindeydi. Defterin arasına geri koydum.</p>
+<p>Halbrecht kapağına baktığım kitabı tanıdı. <q>“Bunu öğrenciyken de okumuştun.”</q></p>
+<p class="dialogue">“Hatırlıyorum.”</p>
+<p class="dialogue dialogue-even">“Seni öğrenciliğinden beri tanırım, Adrian. Her sorunun kesin bir cevabı olmasını istersin.”</p>
+<p>Kitabı masaya bıraktım. <q>“Bu sorunun cevabını bulamadım.”</q></p>
+<p class="dialogue">“Bazen soruyu değiştirmek gerekir.”</p>
+<p>Bunu açmasını istedim. Açmadı. Ayağa kalktığımda bir davetten söz etti.</p>
+<p class="dialogue">“Rell iyileşti. Sana teşekkür etmek istiyor. Bu akşam.”</p>
+<p class="dialogue dialogue-even">“Muayeneye gelebilir.”</p>
+<p><q>“Hasta olarak değil, misafir olarak görmek istiyor.”</q> Fincanını yeniden eline aldı. <q>“Gitmeni öneririm.”</q></p>
+<h4 id="nağme-vakti">Nağme vakti</h4>
+<p>Lord Rell beni giriş salonunda karşıladı. Yüzündeki kızarıklık geçmiş, gözlerinin çevresindeki şişlik inmişti. Nabzını ölçmemi istemedi.</p>
+<p class="dialogue">“Geçen gece için size teşekkür borçluyum, doktor.”</p>
+<p class="dialogue dialogue-even">“Görevimi yaptım.”</p>
+<p><q>“Elbette. Yine de bazı görevler diğerlerinden zahmetlidir.”</q> Gülümsedi. Koluma dokunarak yemek salonuna götürdü.</p>
+<p>Uzun masanın iki yanında on iki sandalye vardı. Beyaz örtünün üzerinde şamdanlar, gümüş servis takımları ve birbirine eşit uzaklıkta yerleştirilmiş kadehler bulunuyordu. Hizmetkârlar konukların oturacağı yerleri gösteriyordu.</p>
+<p>Profesör Halbrecht masadaydı. Beni başıyla selamladı. Sağında Lord Orlan Tervik, karşısında Leydi Celandine Vaust oturuyordu. Diğer konukların çoğunu Billurtaş’taki davetlerden tanıyordum. Tervik’in sol eli masanın üzerindeydi. Küçük parmağının tabanındaki ameliyat izini ve kalınlaşmış eklemin üzerinde taşıdığı yüzüğü görebiliyordum. Yerime oturdum.</p>
+<p>İlk yemek sırasında konuşma Rell’in hastalığına döndü. Konuklardan biri mevsim geçişlerinde görülen ateşli hastalıkları sordu. Bir başkası, evinin çatısını onaran ustaların üç haftadır işi bitiremediğinden yakındı. Lord Tervik, iyi bir çatı ustası bulmanın iyi bir hekim bulmaktan daha zor olduğunu söyledi. Rell buna itiraz etti. Halbrecht güldü.</p>
+<p>Salonun uzak ucunda dört müzisyen oturuyordu. Çalgılarını akort ediyorlardı. Birini tanıdım. Katedraldeki törende müzik kesildiğinde yayını havada tutan adamdı. O gece kolu yorulana kadar aynı konumda kalmıştı. Şimdi yayının kıllarını kontrol ediyor, çalgısının tellerini sıkıyordu. Başını kaldırmadı.</p>
+<p>Müzisyenler hafif bir parça çalmaya başladılar. Masadaki konuşmaları bastırmıyordu. Bir konuk, katedral çevresinde yapılması düşünülen yeni düzenlemelerden söz etti.</p>
+<p><q>“Geçen gece doğu kapısında oldukça kalabalıktı,”</q> dedim. <q>“Katedralin doğu kapısında.”</q></p>
+<p>Rell tabağındaki eti kesmeye devam etti. Leydi Vaust yanındaki kadına bir şey söyledi. Tervik kadehini kaldırdı.</p>
+<p><q>“Kapılardan söz etmişken,”</q> dedi Halbrecht, <q>“bu Çan Günü duyurulacak yeni eseri işittiniz mi?”</q></p>
+<p>Rell başını kaldırdı. <q>“Henüz değil.”</q></p>
+<p class="dialogue">“Duyuru için hazırlanan çan melodisi oldukça başarılıymış. Besteci son vuruşu alışılmış yerinden çıkarmış.”</p>
+<p class="dialogue dialogue-even">“Nereye koymuş?”</p>
+<p><q>“Bir ölçü sonrasına.”</q> Halbrecht çatalını tabağın kenarına bıraktı. <q>“Dinleyen herkes çanın durduğunu sanıyormuş. Sonra bir vuruş daha geliyor.”</q></p>
+<p>Konuklar bunun iyi bir buluş olup olmadığını tartıştılar. Leydi Vaust, seyircinin şaşırmak için para ödediğini söyledi. Tervik, müzikte şaşırtıcı olanın çoğu zaman bestecinin neyi çalmadığı olduğunu öne sürdü. Rell yeni eseri görmek istediğini söyledi.</p>
+<p>Hizmetkârlar tabakları değiştirdi. Tervik, önündeki yeni tabağa bakarken ceketinin cebinden bir çift ince eldiven çıkardı. Önce sağ, sonra sol eline geçirdi. Parmak uçlarını düzeltti. Ameliyat izini artık göremiyordum.</p>
+<p>Sohbet, konuklardan birinin önceki hafta katıldığı şarap tadımına döndü. Kendisine yirmiden fazla kadeh sunulduğunu, sonuncusunda ne içtiğini hatırlamadığını anlattı.</p>
+<p><q>“Bu durumda tadımın bir anlamı kalmıyor,”</q> dedi Rell.</p>
+<p>Leydi Vaust güldü. <q>“Yedinci kadehten sonra kimse saymaz.”</q></p>
+<p>Masadakiler ona katıldı. Rell, yediden önce saymayı bırakanlar tanıdığını söyledi. Bir konuk, hizmetkârların içilen kadehleri mutlaka saydığını ekledi. Ben gülmedim. Leydi Vaust benden cevap beklemiyordu. Başını diğer yana çevirmiş, konuşmayı sürdürüyordu.</p>
+<p>Müzisyenler çaldıkları parçayı bitirdi. Başlangıcını duymamıştım. Kısa bir aradan sonra yeni bir parça başladı. İlk ölçüyü tanıdım. Katedralde çalınan parçaydı.</p>
+<p>İkinci ölçüye geçildiğinde Rell karşısındaki konuğa konağının yeni mutfağını anlatıyordu. Tervik eldivenli parmaklarıyla kadehinin ayağını tutmuştu. Halbrecht, yanındaki kadının söylediği bir şeye gülümsedi. Üçüncü ölçüde müzisyenlerden birinin yayı kısa bir an havada kaldı. Ardından parça devam etti.</p>
+<p>Kimse müziğe dönüp bakmadı.</p>
+<p>Leydi Vaust bana doğru eğildi. <q>“Bu parçayı bilir misiniz, doktor?”</q></p>
+<p><img class="engraving-dark" alt="Leydi Vaust öne eğilirken Sorel kadehini tutuyor. Sofranın ötesinde dört müzisyen oturuyor." loading="lazy" decoding="async" width="1774" height="887" src="/_astro/hicbir-sey-olmadi-nagme-vakti.DpOdvVoZ_ZPAIyT.webp"></p>
+<p class="dialogue">“Daha önce duydum.”</p>
+<p class="dialogue dialogue-even">“Dudaklarınız kıpırdıyor.”</p>
+<p>Kadehime uzandım. İçindeki şarabın seviyesi henüz yarıya inmemişti.</p>
+<p>Bildiğim kadarıyla parçanın sözü yoktu.</p>
+<p><q>“Yanılmış olmalısınız,”</q> dedim.</p>
+<p><q>“Olabilir.”</q> Gülümsedi. Sonra Rell’e dönerek tatlının hangi mutfaktan geldiğini sordu.</p>
+<p>Müzik devam etti. Lord Rell ayağa kalktı. Hizmetkârlar kadehleri doldurdu. Halbrecht de diğer konuklarla birlikte yerinden doğruldu.</p>
+<p><q>“Dostlarım,”</q> dedi Rell, <q>“bu akşam burada bulunabilmemi sağlayan herkese teşekkür ederim.”</q> Kadehini kaldırdı. <q>“Sağlığa.”</q></p>
+<p>Kadehler kalktı. Ben de ayağa kalktım. Rell içti. Konuklar yerlerine oturdu. Tatlı servis edildi. Konuşmalar kaldığı yerden devam etti.</p>
+<h4 id="mercan-vakti">Mercan vakti</h4>
+<p>Muayenehaneme döndüğümde Müfettiş Voss kapının önünde bekliyordu. Paltosu ıslaktı. Saçlarından yakasına su damlıyordu. Ellerinde eldiven yoktu. Kapıyı açmamı bekledi.</p>
+<p class="dialogue">“Bir şey mi oldu?”</p>
+<p class="dialogue dialogue-even">“Kömürsırtı’na gittim.”</p>
+<p>İçeri girdik. Lambayı yaktım. Voss paltosunu çıkarmadı. Muayene masasının yanına kadar yürüdü, fakat oturmadı.</p>
+<p><q>“Ne zaman?”</q> diye sordum.</p>
+<p class="dialogue">“Bir saat önce.”</p>
+<p class="dialogue dialogue-even">“Elara’yla görüştünüz mü?”</p>
+<p class="dialogue">“Kapı açıktı.”</p>
+<p class="dialogue dialogue-even">“Nasıl açık?”</p>
+<p class="dialogue">“Aralıktı. Vurduğumda biraz daha açıldı.”</p>
+<p class="dialogue dialogue-even">“Elara?”</p>
+<p class="dialogue">“Yoktu.”</p>
+<p class="dialogue dialogue-even">“Komşular?”</p>
+<p class="dialogue">“Kimse bir şey görmemiş.”</p>
+<p>Voss’un sağ elinin üzerinde ince, kırmızı bir çizik vardı. Parmak ekleminden bileğine doğru uzanıyordu. Henüz kabuk bağlamamıştı.</p>
+<p class="dialogue">“Bir kavga izi?”</p>
+<p class="dialogue dialogue-even">“Sandalyesi devrilmiş. Battaniye yerde.”</p>
+<p>Elara’nın odasında yatak bulunmadığını hatırladım. Sandalyenin üzerindeki yastığı yere koyuşunu da.</p>
+<p class="dialogue">“Kan var mıydı?”</p>
+<p class="dialogue dialogue-even">“Görmedim.”</p>
+<p class="dialogue">“Eşyaları?”</p>
+<p class="dialogue dialogue-even">“Dolap kapalıydı. Masanın üzerindekiler yerindeydi.”</p>
+<p class="dialogue">“Zorla girilmiş olabilir.”</p>
+<p class="dialogue dialogue-even">“Olabilir.”</p>
+<p>Voss pencereye yürüdü. Perdeyi aralamadı. Camdaki yansımasına baktı. <q>“Dün akşam onunla ne konuştunuz, doktor?”</q></p>
+<p class="dialogue">“Yanınızdaydım.”</p>
+<p class="dialogue dialogue-even">“Ben çıktıktan sonra?”</p>
+<p class="dialogue">“Birlikte çıktık.”</p>
+<p>Bana döndü. <q>“Bu sabah kime gittiniz?”</q></p>
+<p>Sorunun Elara’nın odasıyla ilgisini açıklamadı.</p>
+<p class="dialogue">“Muayenelerime başladım.”</p>
+<p>Voss cevap vermedi. Bakışını masamın üzerindeki deftere çevirdi. <q>“Bir süredir bazı şeyleri bana söylemediğinizi düşünüyorum.”</q></p>
+<p class="dialogue">“Size bildiklerimi anlattım.”</p>
+<p><q>“Hepsini değil.”</q> Paltosunun cebine elini soktu. Metal bir şey kumaşa çarptı. <q>“Yerini kaç kişi biliyordu?”</q></p>
+<p><q>“İki,”</q> dedim.</p>
+<hr>
+<p><em>Beşinci bölümün sonu. Dr. Sorel’in vaka defteri bir sonraki sayıda devam edecek.</em></p><footer class="byline">— Dr. A. Sorel</footer></article><nav class="reading-ending reading-chapters" aria-label="Tefrika bölümleri"><div><span class="eyebrow">Önceki bölüm</span><p><a href="/tefrika/bos-bedenler/4/">Bölüm 4: Taburcu</a></p></div><div><span class="eyebrow">Sonraki bölüm</span><p>Sonraki bölüm henüz yayımlanmadı.</p></div></nav><div class="reading-return"><a href="/sayi/005/">← Sayı 005</a><a href="#reading-content">Makalenin başına ↑</a></div></main><footer>Doskvol Dedikoduları · Duyduğunuza inanmayın. Duymadıklarınızdan korkun.</footer></div></body></html>
