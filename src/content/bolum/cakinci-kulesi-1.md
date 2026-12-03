@@ -1,5 +1,5 @@
 ---
-title: Çakıncı Kulesi I — Yedi Sandalye
+title: Çakıncı Kulesi I · Yedi Sandalye
 description: >-
   Düşeş'in üst katında Carissa Kardera, Yedi Gölgeler'in ölü bir askerle
   başlayan işini yazmaya oturuyor: Askeriye'nin istediği bir numune, Çakıncılar
@@ -68,7 +68,7 @@ Ayrılmadan önce bana uzun uzun baktı.
 
 — Sizi unutmayacağım, dedi.
 
-O sıralar gençtim. Bunun iyi bir şey olabileceğini düşünmüştüm. Hala gencim.
+O sıralar gençtim. Bunun iyi bir şey olabileceğini düşünmüştüm. Hâlâ gencim.
 
 ## II. Teklif
 

@@ -9,11 +9,12 @@ cover: ../../assets/images/strangford-tekzip.avif
 coverAlt: Elinde gazete provası tutan redaktör, masanın üzerinden uzatılan zarfa elini uzatıyor.
 coverCaption: Strangford Evi’nin tekzip mektubu Kalivet’in 18’inde Yazı İşleri’ne elden teslim edildi.
 ---
-*Aşağıdaki mektup Yazı İşleri'ne Kalivet'in 18'inde elden teslim edilmiştir. Gönderenin talebi üzerine olduğu gibi yayımlıyoruz.*
+
+_Aşağıdaki mektup Yazı İşleri'ne Kalivet'in 18'inde elden teslim edilmiştir. Gönderenin talebi üzerine olduğu gibi yayımlıyoruz._
 
 ---
 
-**Doskvol Dedikoduları Yazı İşleri Müdürlüğü'ne**
+**Doskvol Dedikoduları Yazı İşleri Müdürlüğüne**
 
 Müvekkilim Strangford Evi adına yazıyorum.
 
@@ -29,10 +30,10 @@ Belgelerin gazetenize adsız bir zarfla ulaştırıldığını yine gazetenizden
 
 Müvekkilimin her türlü hukukî hakkı saklıdır.
 
-Av. Corvin Halloway
-Halloway ve Ortakları Hukuk Yazıhanesi, Nizamhane
+Av. Corvin Halloway  
+Halloway ve Ortakları Hukuk Yazıhanesi, Nizamhane  
 Kalivet'in 17'si, 847
 
 ---
 
-*Muhabirimizin dosyası Yazı İşleri'ndedir.*
+_Muhabirimizin dosyası Yazı İşleri'ndedir._

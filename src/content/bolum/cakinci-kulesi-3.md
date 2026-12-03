@@ -1,5 +1,5 @@
 ---
-title: Çakıncı Kulesi III — Bedel
+title: Çakıncı Kulesi III · Bedel
 description: >-
   Kulpsuz bir kapı, sesi duyulmadan bağıran adamlar ve Gecepazarı'nın
   lambalarını hayal eden bir araştırmacı. Yedi Gölgeler aradığını buluyor;

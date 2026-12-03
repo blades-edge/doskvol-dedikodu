@@ -1,5 +1,5 @@
 ---
-title: Çakıncı Kulesi II — Suni Karanlık
+title: Çakıncı Kulesi II · Suni Karanlık
 description: >-
   Kulenin çatısı çöküyor. Tilki yukarıda yalnız kalırken ötekiler kendilerini
   kapkaranlık bir nöbetçi odasının ortasında buluyor. Sonra sıra, kimsenin
