@@ -5,6 +5,9 @@ imperialDate:
   month: Kalivet
   year: 847
 price: 2 pençik
+articles:
+  - iceriden-kapanan-sandik.md
 chapters:
   - doskvol-gunlukleri-4-karganin-gagasi.md
-articles: []
+rumors: []
+letters: []
