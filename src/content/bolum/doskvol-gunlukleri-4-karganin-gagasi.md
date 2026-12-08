@@ -79,7 +79,9 @@ Ayaz odadaki kılıçlara göz gezdirdi. Mylera'nın böyle bir ihtimali neden �
 
 Mylera başını salladı. “Delik Kova. Mardin Gull.”
 
-Meyhanenin sahibi yıllardır Kargalara içki satıyor, onların kavgalarını, anlaşmalarını, övünmelerini dinliyordu. Kargaayağı'nda yeterince eski bir söylentinin peşine düşüldüğünde, sonunda çoğu zaman Mardin'in tezgâhına varılıyordu.
+“Roric'ten önce Kargaların başında o vardı,” dedi. “Lyssa'dan da önce. Çoktan çekildi. Şimdi meyhane işletiyor.” Bir an durdu. “Öyle diyor en azından.”
+
+Kargaayağı'nda yeterince eski bir söylentinin peşine düşüldüğünde, sonunda çoğu zaman Mardin'in tezgâhına varılıyordu.
 
 “Bir de yüzlerinizin tanınmaması işinize yarayacak,” dedi Mylera. “Benim adamlarım Karga Yuvası'nın kapısından geçse herkes dönüp bakar.”
 
@@ -144,6 +146,12 @@ Ayaz maltın nasıl elde edildiğini anlattı. Arpanın ıslatılıp çimlendiri
 “İkiniz de çok konuşuyorsunuz,” dedi. “İçelim de karar verelim.”
 
 Mardin güldü. Bu kez uzun uzun güldü.
+
+Dördüncü gece arka köşedeki masa doluydu. Mardin'in karşısında iki adam oturuyordu. Biri kuşağını gizlemeye gerek görmemişti; kıpkırmızıydı. Öbürünün parmakları kömür isinden kararmıştı. Kanlı geceden bu yana bu iki renk Kargaayağı'nın hiçbir yerinde aynı masaya oturmamıştı. Aralarında açık bir defter duruyordu. Mardin konuşmadı, onlar konuştu. Bir ara Mardin kalemini aldı, defterdeki bir rakamın altını çizdi ve defteri kapattı. İki adam kalktı, birbirine bakmadan ayrı kapılardan çıktı.
+
+Hurda barmene döndü. “Neydi o?”
+
+“Düğükkent'te bir tekne meselesi.” Barmen bardak silmeye devam etti. “Orada kimse kimseye el kaldırmaz. Kaldıran, patrona hesap verir.” Bir süre sustu. “Patron burayı keyfine işletir. Asıl işi o defterde.”
 
 Beşinci gece, Delik Kova'nın arka köşesindeki masaya çağrıldılar. Burası meyhanenin diğer masalarından farklı değildi; aynı çizilmiş tahta yüzey, aynı is lekeleri, aynı yarım kalmış mumlar. Ama kimse izinsiz oturmuyordu. Rıhtım işçileri, arada uğrayan Kargalar ve her akşam aynı yerde içen yaşlı adamlar masanın çevresinde küçük bir boşluk bırakıyordu. Mardin önlerine bir şişe koydu.
 
