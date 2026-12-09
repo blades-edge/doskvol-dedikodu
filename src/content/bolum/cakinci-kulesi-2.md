@@ -6,6 +6,8 @@ description: >-
   şüphelenmemesi gereken dört kata geliyor.
 series: yedi-golgeler.json
 episode: 2
+shareImage: ../../assets/images/cakinci-kulesi-2-cati.avif
+shareImageAlt: Çakmak sağanak altında balyozunu çatlayan taşa indirirken Pençe omzuna uzanıyor, İğne yarığa eğiliyor.
 author:
   - carissa-kardera.json
 ---
@@ -13,6 +15,8 @@ author:
 _Önceki bölümde: Ölü bir askerin aracılığıyla Askeriye'den bir iş kabul eden Yedi Gölgeler, Çakıncılar Loncası'nın geliştirdiği üçlü rafine elektroplazmın peşine düştü. Fırtınalı bir öğleden sonra Doskvol semalarındaki ilk uçan vasıta onları Nizamhane Üniversitesi'ndeki eski gözcü kulesinin çatısına bıraktı. Çatıdaki yıldırım düzeneği vızıldıyordu._
 
 ## V. Çatı
+
+![Çakmak sağanak altında balyozunu çatlayan taşa indirirken Pençe omzuna uzanıyor, İğne yarığa eğiliyor.](../../assets/images/cakinci-kulesi-2-cati.avif)
 
 Çakmak yıldırımın ne kadar yakına düşebileceğini sordu.
 
@@ -71,6 +75,8 @@ Yapmadım tabii.
 Kurtulmuştum ve arkadaşlarımı bulmam gerekiyordu ama hemen ayağa kalkamadım. Karanlıkta oturdum ve kendi ellerimin titremesini izledim.
 
 ## VI. Yapma Karanlık
+
+![Muhafızlar karanlıkta ince elektrik çizgileriyle seçiliyor. Köşede kolunu tutan İğne’nin çevresinde daha parlak kıvılcımlar var.](../../assets/images/cakinci-kulesi-2-yapma-karanlik.avif)
 
 Şimdi anlatacağım kısmı ben görmedim. Bana Çakmak anlattı. Pençe de anlattı. İkisinin anlattıkları arasında, özellikle Çakmak'ın ne kadar korktuğu konusunda birtakım farklılıklar vardı.
 
@@ -131,6 +137,8 @@ O muhafızları daha sonra pek düşünmedim.
 Geçenlerde meyhanede içki içerken bıyığının bir tarafını ıslatan bir müşteri vardı. Talitha'nın temiz bezlerinden birini alıp adamın önüne bıraktım. Adam şaşkınlıkla yüzüme baktı, ardından teşekkür edip ağzını sildi. Talitha daha sonra eksik bezi sordu. Kaç tane olduğunu benden iyi biliyordu.
 
 ## VII. Borular
+
+![İğne yerde yatan muhafızın göz kapağını kaldırırken Çakmak arka planda bir başka muhafızın bileklerini bağlıyor.](../../assets/images/cakinci-kulesi-2-borular.avif)
 
 Arkadaşlarımı binanın içindeki sesleri takip ederek buldum.
 
@@ -231,6 +239,8 @@ Sağ cebinde katlanmış bir kâğıt vardı. Çıkardım. Bir mektuptu. Dışı
 O gece dört kat boyunca bir başkasının mektubunu cebimde taşıdım.
 
 ## VIII. Evrak Arabası
+
+![Pençe evrak arabasının başında hademeyle konuşuyor. Hademe, muhafız üniforması giymiş İğne’nin maskesine bakıyor.](../../assets/images/cakinci-kulesi-2-evrak-arabasi.avif)
 
 Pençe o gece hepimizin muhafıza benzediğini düşünmüş olmalı. Üzerimizdekileri düzeltirken bize tek tek baktı, Çakmak'ın yakasını çekti ve benim ceketimin bir düğmesini ilikledi. İğne'ye gelince bir süre durdu. Sonra hiçbir şey yapmadan arabanın başına geçti.
 
