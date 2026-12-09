@@ -8,7 +8,13 @@ author:
 section: Haberler
 district: Bozçamur
 location: Bataklık
+cover: ../../assets/images/iceriden-kapanan-sandik.avif
+coverAlt: >-
+  Çamura çömelmiş bir mahkûm, taş sandığın kırık köşesini eliyle temizliyor.
+  Kırığın içinden küçük noktalar ve çizgiler görünüyor. Kazması yerde duruyor.
+coverCaption: Mahkûmun anlatımına göre işaretler sandığın iç yüzeyindeydi.
 ---
+
 Bataklık'taki buluntuyu bana stajyerimiz getirdi.
 
 Pell Ashby, Kalivet'in 25'inde masama iki cümlelik bir not bıraktı. İlk cümlede, Ironhook mahkûmlarının Bataklık'ta çalışırken taş bir yapıya rastladığı yazıyordu. İkincisinde, buluntunun ertesi gün çalışma alanından çıkarıldığı belirtiliyordu. Notun altında bir tarih ve çalışma bölgesinin numarası vardı.
