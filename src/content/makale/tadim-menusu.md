@@ -8,10 +8,16 @@ author:
   - gaspar-merrow.json
 section: Dedikodular
 district: Gecepazarı
+cover: ../../assets/images/tadim-menusu.avif
+coverAlt: >-
+  Genç aşçı tabaktaki ekmeğe siyah baharat serpiyor. Arkasında maskeli konuklar
+  uzun bir sofrada oturuyor.
+coverCaption: Genç aşçı üçüncü tabakta ekmeğin üzerine bir tutam siyah baharat serpti.
 ---
+
 Davetiyenin üzerinde, koyu yeşil mürekkeple yazılmış birkaç satır vardı.
 
-*Hançer Adaları'nın baharatlarıyla bir akşam.*
+_Hançer Adaları'nın baharatlarıyla bir akşam._
 
 Altında tüccar bir kadının adı, Gecepazarı'nda bir adres ve davetin saati yazıyordu. Kadının adını daha önce duymamıştım. Yine de gitmeye karar verdim. Hançer Adaları'ndan geldiğini söyleyen Üstat Vreen'le son karşılaşmam pek öğreticiydi. Bu kez karşıma ne çıkacağını merak ettim.
 
