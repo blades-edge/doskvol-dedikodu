@@ -198,17 +198,11 @@ Ben Apolet'i düşündüm. Askeriye'nin neden bu maddeyle ilgilendiğini bize an
 
 Araştırmacı bir saklama bölümünün önünde durdu. İçerideki haznelerden birinde hareket eden bir ışık vardı. Bir sıvının içinde dolaşıyor, zaman zaman yoğunlaşıp sonra tekrar dağılıyordu. Bir an için haznenin içindeki ışığın, benim bulunduğum tarafa doğru toplandığını gördüm.
 
-Başımı yana eğdim.
-
-Işık da hareket etti.
-
-Gözlerimi kırptım. Sonraki sefer baktığımda haznenin içindeki ışık yeniden sıvının ortasında toplanmıştı.
+Başımı yana eğdim. Işık da hareket etti. Gözlerimi kırptım. Sonraki sefer baktığımda haznenin içindeki ışık yeniden sıvının ortasında toplanmıştı.
 
 Araştırmacı numuneyi hazırlayabileceğini ama taşımayla ilgili bir sorun bulunduğunu söyledi. Bu saflıktaki elektroplazmın uygun koruma olmadan taşınması, taşıyan kişiye zarar verebilirdi. Elinde bize verebileceği uygun bir taşıma çantası da yoktu.
 
-Pençe, Çakmak'a baktı. Çakmak omuzlarını silkti.
-
-İğne bir adım öne çıktı.
+Pençe, Çakmak'a baktı. Çakmak omuzlarını silkti. İğne bir adım öne çıktı.
 
 — Ben taşırım.
 
@@ -242,9 +236,7 @@ Araştırmacı numuneyi hazırladı. Son bir kez uyarıda bulundu. İğne dikkat
 
 Adam hâlâ konuşuyordu. Numunenin nasıl saklanması gerektiğini, profesörün hangi şartlarda inceleme yapmasının uygun olacağını anlatıyordu. Pençe kendisine teşekkür etti. İğne de teşekkür etti. Çakmak başını salladı.
 
-Ben hiçbir şey söylemedim.
-
-Çıkmak üzereyken araştırmacı seslendi.
+Ben hiçbir şey söylemedim. Çıkmak üzereyken araştırmacı seslendi.
 
 — Hocanıza selamlarımı iletin. Sonuçları merakla beklediğimi de söylersiniz.
 
@@ -252,15 +244,9 @@ Ben hiçbir şey söylemedim.
 
 — Söylerim.
 
-Adam gülümsedi ve çalışma masasının başına döndü.
+Adam gülümsedi ve çalışma masasının başına döndü. Onun bize yalan söylemediğinden eminim.
 
-Onun bize yalan söylemediğinden eminim.
-
-Yıllar sonra o laboratuvarı düşündüğümde ilk hatırladığım şey cam haznenin içindeki ışık olmuyor. Çatının çökmesi, muhafızların gözleri veya karanlıktaki sesler de değil.
-
-Adamın gözlüğündeki parmak izini hatırlıyorum.
-
-Nedenini bilsem sana söylerdim.
+Yıllar sonra o laboratuvarı düşündüğümde ilk hatırladığım şey cam haznenin içindeki ışık olmuyor. Çatının çökmesi, muhafızların gözleri veya karanlıktaki sesler de değil. Adamın gözlüğündeki parmak izini hatırlıyorum. Nedenini bilsem sana söylerdim.
 
 ## XI. Çıkış
 

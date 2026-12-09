@@ -46,33 +46,21 @@ Cevap gelmedi.
 
 — Çakmak!
 
-Deliğe yaklaşmaya çalıştım. Tam o sırada kulenin ortasındaki düzenekten kalın bir metal telin gerilerek kopmasına benzeyen tuhaf bir ses yükseldi.
+Deliğe yaklaşmaya çalıştım. Tam o sırada kulenin ortasındaki düzenekten kalın bir metal telin gerilerek kopmasına benzeyen tuhaf bir ses yükseldi. Sonra yıldırım düştü.
 
-Sonra yıldırım düştü.
-
-Gözlerimi kapattığımı hatırlamıyorum. Buna rağmen her şeyin bembeyaz olduğunu gördüm. Çatının taşları, yağmur, kendi ellerim. O birkaç saniye içinde yağmur damlalarının her birini ayrı ayrı seçebildiğimi, havada asılı durduklarını ve içlerinden birtakım şekillerin geçtiğini gördüm. Kimi insana benziyordu. Kimiyse yalnızca hareket eden, uzayıp kısalan karaltılardı. Kulenin ortasındaki düzeneğin çevresinde dönüyorlardı. İçlerinden biri bana doğru sürüklendiğinde omuzlarını ve omuzlarının arasındaki boşluğu seçebildim.
-
-Başı yoktu.
+Gözlerimi kapattığımı hatırlamıyorum. Buna rağmen her şeyin bembeyaz olduğunu gördüm. Çatının taşları, yağmur, kendi ellerim. O birkaç saniye içinde yağmur damlalarının her birini ayrı ayrı seçebildiğimi, havada asılı durduklarını ve içlerinden birtakım şekillerin geçtiğini gördüm. Kimi insana benziyordu. Kimiyse yalnızca hareket eden, uzayıp kısalan karaltılardı. Kulenin ortasındaki düzeneğin çevresinde dönüyorlardı. İçlerinden biri bana doğru sürüklendiğinde omuzlarını ve omuzlarının arasındaki boşluğu seçebildim. Başı yoktu.
 
 Dizlerimin üzerine çökmüşüm. Ayağa kalktığımda kulaklarım uğulduyordu. Açıklığın bulunduğu bölüm çökmeye devam ediyor, kırılan taşlar aşağı yuvarlanıyordu. Oradan inemezdim. Çatının kenarına yöneldiğimde bir alt katın pencerelerini ve pencerelerden birinin üzerinde uzanan ince su oluğunu gördüm.
 
-Oraya inmek mümkün değildi. En azından benim için.
-
-Sağ ayağımı çatının kenarına koydum. Durmak istedim. Ayağımı geri çekmedim.
+Oraya inmek mümkün değildi. En azından benim için. Sağ ayağımı çatının kenarına koydum. Durmak istedim. Ayağımı geri çekmedim.
 
 Ellerim taş çıkıntıyı kavradı. Sol bacağım boşluğa uzandı. Gövdemi yana çevirip bütün ağırlığımı parmaklarıma verdim. Bu hareketleri yaparken bedenimin hangi kısmını nasıl kullanacağımı biliyordum. Böyle bir şeyi daha önce hiç yapmamıştım. Taşın üzerindeki parmaklarımın yerini değiştirdiğimi, bir an bütün ağırlığımın yalnızca sol elimin üzerinde kaldığını fark ettim. Aşağıya bakmamaya çalışıyordum ama başım kendiliğinden eğildi. Annem yüksek bir pencereye yaklaştığımda düşüşümü öyle ayrıntılı anlatırdı ki bir an taşların üzerinde yatmakta olan kızın ben olduğumu gördüm. _Düşmeyiz._ Yağmur yüzümden akıyordu. Bir ayağım su oluğuna değdi. Oluk ağırlığımla esnedi. Ayağımı geri çekmek yerine dizimi büktüm ve duvara biraz daha yaklaştım. _Ben hiç düşmedim._ Diğer ayağımı pencerenin üzerindeki çıkıntıya uzattım.
 
-Ellerime baktım. Onları tanıyordum. Tırnaklarımın altındaki kir, sağ işaret parmağımdaki eski yara izi, çocukken yanmış olan başparmağım.
-
-Hepsi benimdi.
+Ellerime baktım. Onları tanıyordum. Tırnaklarımın altındaki kir, sağ işaret parmağımdaki eski yara izi, çocukken yanmış olan başparmağım. Hepsi benimdi.
 
 Kollarımı hangi kasları kullanarak o şekilde hareket ettirdiğimi ise bilmiyordum. Pencerenin pervazına ulaştım ve birkaç uğraştan sonra içeri girebildim. Kendimi karanlık bir odanın zeminine bıraktığımda bacaklarım titremeye başladı. Sağ elimin parmaklarını açmaya çalıştım. Küçük parmağım ötekilerden sonra açıldı; sanki tuttuğu bir şeyi bırakmak istemiyordu. Islak giysilerimden akan su, yerde birikiyordu.
 
-Üzerimdeki bütün giysileri çıkarıp çıplak kalırsam kendime yeniden sahip olabileceğimi düşündüm.
-
-Yapmadım tabii.
-
-Kurtulmuştum ve arkadaşlarımı bulmam gerekiyordu ama hemen ayağa kalkamadım. Karanlıkta oturdum ve kendi ellerimin titremesini izledim.
+Üzerimdeki bütün giysileri çıkarıp çıplak kalırsam kendime yeniden sahip olabileceğimi düşündüm. Yapmadım tabii. Kurtulmuştum ve arkadaşlarımı bulmam gerekiyordu ama hemen ayağa kalkamadım. Karanlıkta oturdum ve kendi ellerimin titremesini izledim.
 
 ## VI. Yapma Karanlık
 
@@ -84,9 +72,7 @@ Kurtulmuştum ve arkadaşlarımı bulmam gerekiyordu ama hemen ayağa kalkamadı
 
 Bandolyerinden bir şişe Gölge özütü çıkarmış. Yere çarptığında şişeyi de taşlara vurmuş. Kolunun üzerine düşmüş olması nedeniyle bir süre parmaklarını hareket ettirememiş.
 
-Şişenin kırılmasıyla birlikte oda karanlığa gömülmüş.
-
-Burada karanlık derken geceleri sokaklarda karşılaştığımız karanlıktan söz etmiyorum. Biz Doskvol'de yaşayanlar karanlığı iyi tanırız. Bir lambanın sönmesiyle odada ne kadar ışık kalacağını, pencerenin yakınındaki bir sandalyeyi hangi şartlarda görebileceğimizi biliriz. İğne'nin yere saçtığı şey bunların hiçbirine izin vermiyordu. Pençe, gözlerini açıp kapattığını fark edebilmek için bir ara parmaklarını göz kapaklarının üzerinde gezdirmiş. Bir muhafızın ağır ağır soluduğunu duyuyormuş ama adamın hangi tarafta bulunduğunu çıkaramıyormuş; bir an sağ kulağının hemen yanında duyduğu nefes, bir sonraki an odanın öbür ucundan geliyormuş. Yerdeki kırık cam parçalarına basıldığını, birilerinin mobilyalara çarptığını, İğne'nin acıyla inlediğini duymuş. Karanlığın içinde ona en yakın olan şey kendi elleriymiş ve onları bile göremiyormuş.
+Şişenin kırılmasıyla birlikte oda karanlığa gömülmüş. Burada karanlık derken geceleri sokaklarda karşılaştığımız karanlıktan söz etmiyorum. Biz Doskvol'de yaşayanlar karanlığı iyi tanırız. Bir lambanın sönmesiyle odada ne kadar ışık kalacağını, pencerenin yakınındaki bir sandalyeyi hangi şartlarda görebileceğimizi biliriz. İğne'nin yere saçtığı şey bunların hiçbirine izin vermiyordu. Pençe, gözlerini açıp kapattığını fark edebilmek için bir ara parmaklarını göz kapaklarının üzerinde gezdirmiş. Bir muhafızın ağır ağır soluduğunu duyuyormuş ama adamın hangi tarafta bulunduğunu çıkaramıyormuş; bir an sağ kulağının hemen yanında duyduğu nefes, bir sonraki an odanın öbür ucundan geliyormuş. Yerdeki kırık cam parçalarına basıldığını, birilerinin mobilyalara çarptığını, İğne'nin acıyla inlediğini duymuş. Karanlığın içinde ona en yakın olan şey kendi elleriymiş ve onları bile göremiyormuş.
 
 Çakmak, Yakut'un gözlüğünü takmış. Gözlük normal şartlarda karanlıkta görmesini sağlayacaktı. Ancak Gölge özütünün oluşturduğu karanlığın içinde yalnızca siluetler seçebiliyormuş.
 
@@ -96,9 +82,7 @@ Burada karanlık derken geceleri sokaklarda karşılaştığımız karanlıktan 
 
 — Bazen kafalarıyla omuzları birbirine karışıyordu.
 
-İğne'nin önceden verdiği Kıvılcım işe yaramıştı. Gözlüğün içinden baktığında tayfanın çevresinde farklı bir elektrik alanı görebiliyormuş.
-
-Özellikle İğne'ninkini. Maskesinin iki göz deliğinden sızan ışığı da seçebiliyormuş.
+İğne'nin önceden verdiği Kıvılcım işe yaramıştı. Gözlüğün içinden baktığında tayfanın çevresinde farklı bir elektrik alanı görebiliyormuş. Özellikle İğne'ninkini. Maskesinin iki göz deliğinden sızan ışığı da seçebiliyormuş.
 
 İğne kendi şişesinin dibinde kalan bütün Kıvılcım'ı içmişti. Odanın bir köşesinde kolunu tutarak oturuyor, zaman zaman elektrik kaçağı olan bir cihaz gibi cızırdıyormuş. Pençe'nin anlattığına göre, o korkunç karanlığın ortasında duyduğu ilk anlaşılır ses İğne'nin sesiymiş.
 
@@ -164,13 +148,9 @@ Bir cızırtı duyuldu.
 
 — Pekâlâ.
 
-Nasıl içeri girdiğimi sordular. Çatının öbür tarafından bir yol bulduğumu söyledim.
+Nasıl içeri girdiğimi sordular. Çatının öbür tarafından bir yol bulduğumu söyledim. Yalan değildi.
 
-Yalan değildi.
-
-O sırada nöbetçi odasındaki borulardan bir ses geldi. Birisi başka bir katta konuşuyordu. Söylediklerinin tamamını anlayamadık. Pençe'nin yüzündeki ifade değişti.
-
-Asayiş raporları.
+O sırada nöbetçi odasındaki borulardan bir ses geldi. Birisi başka bir katta konuşuyordu. Söylediklerinin tamamını anlayamadık. Pençe'nin yüzündeki ifade değişti. Asayiş raporları.
 
 Odanın duvarına yaklaşıp borulara dokundum. Metal soğuktu. Hayalet alanına intibak etmeye başladığımda binanın içindeki insanların varlığını yavaş yavaş hissedebiliyordum. Bir alt kattaki nöbetçi odasında birkaç kişi vardı. Daha aşağıda, başka bir grup. Boruların içinden sesleri geçiyordu. Ancak yalnızca onların sesleri değildi. Konuşmaların arasındaki boşluklarda, borular boyunca hareket eden başka bir şey vardı. Bir borunun başında belirdiğini düşündüğümde ötekinde hissediyordum.
 
