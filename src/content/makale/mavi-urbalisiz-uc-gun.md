@@ -7,7 +7,13 @@ author:
   - aldo-brogan.json
 section: Dedikodular
 district: Kargaayağı
+cover: ../../assets/images/mavi-urbalisiz-uc-gun-catidaki-gozcu.avif
+coverAlt: >-
+  Brogan, çatı kenarından bacaklarını sarkıtan çocuğa aşağıdan bakıyor.
+  Çocuğun bir ayakkabısının bağı çözülmüş.
+coverCaption: Çavdar Sokağı’nda gözcü üçüncü gün de çatıda.
 ---
+
 Üç gündür Kargaayağı'nda bir Mavi Urbalıya rastlamadım.
 
 Normalde aramasanız bile karşınıza çıkarlar. Kül Yolu'nda, Mum Sokağı'nda, bir dükkânın kapısında. Bu kez sokakları dolaştım, tanıdık köşelere baktım. Mavi urba göremedim.
