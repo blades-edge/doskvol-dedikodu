@@ -1,0 +1,128 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script>
+  (() => {
+    const key = "doskvol-appearance";
+    const valid = value => ["day", "night", "device"].includes(value);
+    const media = window.matchMedia("(prefers-color-scheme: dark)");
+    let preference = "device";
+    try {
+      const saved = localStorage.getItem(key);
+      if (valid(saved)) preference = saved;
+    } catch {
+      // Private browsing may deny storage; the current page still works.
+    }
+    const paint = () => {
+      const dark =
+        preference === "night" || (preference === "device" && media.matches);
+      document.documentElement.dataset.theme = dark ? "dark" : "light";
+      document.querySelectorAll("[data-theme-choice]").forEach(button => {
+        button.setAttribute(
+          "aria-pressed",
+          String(button.dataset.themeChoice === preference)
+        );
+      });
+    };
+    paint();
+    document.addEventListener("DOMContentLoaded", paint, { once: true });
+    media.addEventListener("change", paint);
+    document.addEventListener("doskvol:theme", event => {
+      if (!valid(event.detail)) return;
+      preference = event.detail;
+      try {
+        localStorage.setItem(key, preference);
+      } catch {
+        // Private browsing may deny storage; the current page still works.
+      }
+      paint();
+    });
+    window.addEventListener("storage", event => {
+      if (event.key !== key && event.key !== null) return;
+      preference = valid(event.newValue) ? event.newValue : "device";
+      paint();
+    });
+  })();
+</script><link rel="icon" type="image/svg+xml" href="/taslak/b/sayi-006/favicon.svg"><meta name="robots" content="noindex, nofollow"><link rel="alternate" type="application/rss+xml" title="Doskvol Dedikoduları" href="/taslak/b/sayi-006/rss.xml"><link rel="canonical" href="https://doskvol.ink/taslak/b/sayi-006/makale/tadim-menusu/"><meta name="description" content="Gecepazarı'nın yeraltı salonlarından birinde Hançer Adaları'ndan geldiği söylenen baharatlarla bir akşam yemeği sunuldu. Yemekleri, adını ilk kez duyduğum genç bir aşçı hazırlamıştı."><meta property="og:site_name" content="Doskvol Dedikoduları"><meta property="og:locale" content="tr_TR"><meta property="og:type" content="article"><meta property="og:title" content="Tadım menüsü | Doskvol Dedikoduları"><meta property="og:description" content="Gecepazarı'nın yeraltı salonlarından birinde Hançer Adaları'ndan geldiği söylenen baharatlarla bir akşam yemeği sunuldu. Yemekleri, adını ilk kez duyduğum genç bir aşçı hazırlamıştı."><meta property="og:url" content="https://doskvol.ink/taslak/b/sayi-006/makale/tadim-menusu/"><meta property="og:image" content="https://doskvol.ink/taslak/b/sayi-006/_astro/doskvol-line-engraving.Dm_4yufi_2rXxnW.jpeg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Tadım menüsü | Doskvol Dedikoduları"><meta name="twitter:description" content="Gecepazarı'nın yeraltı salonlarından birinde Hançer Adaları'ndan geldiği söylenen baharatlarla bir akşam yemeği sunuldu. Yemekleri, adını ilk kez duyduğum genç bir aşçı hazırlamıştı."><meta name="twitter:image" content="https://doskvol.ink/taslak/b/sayi-006/_astro/doskvol-line-engraving.Dm_4yufi_2rXxnW.jpeg"><meta name="twitter:image:alt" content><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet"><title>Tadım menüsü | Doskvol Dedikoduları</title><link rel="stylesheet" href="/taslak/b/sayi-006/_astro/EditorialHead.BNlYm59f.css"></head><body><a class="reading-skip" href="#reading-content">Makaleye geç</a><div class="paper reading-paper"><script type="module">document.querySelectorAll(`[data-theme-choice]`).forEach(e=>{e.addEventListener(`click`,()=>{document.dispatchEvent(new CustomEvent(`doskvol:theme`,{detail:e.dataset.themeChoice}))})});</script><header class="masthead"><aside class="weather-theme" aria-label="Gazetenin hava durumu ve görünümü"><div class="weather-caption">Doskvol’da hava</div><div class="weather-choices" role="group" aria-label="Görünüm tercihi"><button type="button" data-theme-choice="day" aria-pressed="false" title="Kırık güneş — açık görünüm"><img src="/taslak/b/sayi-006/weather-day.png" alt="" width="56" height="56" loading="eager"><span>Gündüz</span></button><button type="button" data-theme-choice="night" aria-pressed="false" title="Ay ve loş bacıları — koyu görünüm"><img src="/taslak/b/sayi-006/weather-night.png" alt="" width="56" height="56" loading="eager"><span>Gece</span></button><button type="button" data-theme-choice="device" aria-pressed="true" title="Hayaletli hava — cihazın tercihini izle"><img src="/taslak/b/sayi-006/weather-device.png" alt="" width="56" height="56" loading="eager"><span>Cihaz</span></button></div></aside><div class="masthead-title"><div class="eyebrow">Akoros’un bağımsız sesi · Doskvol</div><a class="masthead-name" href="/taslak/b/sayi-006/sayi/006/">Doskvol Dedikoduları</a><div class="tagline">Duyduğunuza inanmayın. Duymadıklarınızdan korkun.</div></div></header><main id="reading-content"><header class="reading-heading"><div class="eyebrow">Dedikodular</div><h1>Tadım menüsü</h1><p class="reading-deck">Gecepazarı&#39;nın yeraltı salonlarından birinde Hançer Adaları&#39;ndan geldiği söylenen baharatlarla bir akşam yemeği sunuldu. Yemekleri, adını ilk kez duyduğum genç bir aşçı hazırlamıştı.</p><div class="reading-meta"><span>Gaspar Merrow</span><a href="/taslak/b/sayi-006/takvim/">28 Kalivet 847</a><a href="/taslak/b/sayi-006/sayi/">Sayı 006</a></div></header><article class="reading-copy" aria-label="Tadım menüsü"><p>Davetiyenin üzerinde, koyu yeşil mürekkeple yazılmış birkaç satır vardı.</p>
+<p><em>Hançer Adaları’nın baharatlarıyla bir akşam.</em></p>
+<p>Altında tüccar bir kadının adı, Gecepazarı’nda bir adres ve davetin saati yazıyordu. Kadının adını daha önce duymamıştım. Yine de gitmeye karar verdim. Hançer Adaları’ndan geldiğini söyleyen Üstat Vreen’le son karşılaşmam pek öğreticiydi. Bu kez karşıma ne çıkacağını merak ettim.</p>
+<p>Davet edildiğim yer mütevazı bir kapının altındaydı. Dar bir merdivenden aşağı indim. Kapıda maskeli bir görevli davetiyemi aldı ve beni uzun, alçak tavanlı bir salona geçirdi.</p>
+<p>Masada altı kişilik yer hazırlanmıştı. Diğer konukların yüzleri maskelerle örtülüydü. Benim için de siyah kadifeden bir maske bırakılmıştı. Burnuma uyup uymadığını kontrol ederken masanın karşısındaki konuk, burada herkesin maske taktığını hatırlattı.</p>
+<p>“Benim adım gazetede zaten yazıyor,” dedim.</p>
+<p>Adam buna güldü. Maskeyi yine de taktım.</p>
+<p>Ev sahibemiz kısa süre sonra geldi. Sade fakat iyi dikilmiş bir elbise giyiyordu. Konuşurken sözcüklerini dikkatle seçiyor, sorulara gecikmeden cevap veriyordu. Masaya üç küçük kap getirilmesini istedi.</p>
+<p>Kapların birinde koyu kırmızı, diğerinde soluk sarı, üçüncüsünde siyaha yakın ince bir toz vardı.</p>
+<p>Kadın bunları sırayla tanıttı. İlkinin Hançer Adaları’nın iç kesimlerindeki karanlık ormanlardan toplandığını söyledi. İkincisi, kıyıya yakın bir adanın yüksek bölgelerinde yetişiyormuş. Üçüncüsünün elde edilmesi ise daha güçmüş; çünkü yetiştiği yerlerde şimşek bariyeri bulunmazmış.</p>
+<p>Konuklardan biri hemen öne eğildi.</p>
+<p>“Orada nasıl yaşıyorlar?”</p>
+<p>Kadın gülümsedi.</p>
+<p>“Bize de bunu soruyorlar.”</p>
+<p>Sorunun cevabı bu değildi. Fakat masadakilerden biri kahkaha attı, öteki kadehini kaldırdı. Kadın anlatmaya devam etti.</p>
+<p>Billurtaş’ın Gümüş Pazarı’nda Hançer Adaları’ndan getirilen baharatlarla daha önce karşılaşmıştım. Bunların renkleri ve öğütülüşleri önümdekilerden farklıydı. Elbette aynı adalardan gelen her baharatın birbirine benzemesi gerekmez.</p>
+<p>Kaplardan birinin altında küçük bir demiryolu damgası vardı.</p>
+<p>Kadın malların gemiyle getirildiğini söylemişti. İmparatorluk limanlarının birinde trene yüklenmiş olmaları mümkündü. Kabı elime alıp damgayı inceledim, sonra yerine bıraktım.</p>
+<p>İlk tabak geldiğinde herkes baharatları unutup önüne baktı.</p>
+<p>Haşlanmış yılanbalığıydı. Doskvol’de bundan daha sıradan yemek az bulunur. İyi hazırlanırsa yumuşak, kötü hazırlanırsa lastik gibi olur. Bu balık özenle pişirilmişti. Üzerine koyu kırmızı tozdan çok az serpilmişti.</p>
+<p>İlk lokmada balığın bildiğim tadı geldi. Ardından dilimin kenarında hafif bir sıcaklık başladı. Acılık değildi. Daha çok, uzun süre soğukta kaldıktan sonra sıcak bir bardağı avuçlamaya benziyordu. Balığın kendi tadı kaybolmamış, başka bir yere çekilmişti.</p>
+<p>Karşımdaki maskeli adam çatalını bıraktı.</p>
+<p>“Mükemmel,” dedi. “Böylesini İruvya’da bile bulamazsınız.”</p>
+<p>İruvya’ya gidip gitmediğini sordum.</p>
+<p>“Hayır.”</p>
+<p>“Öyleyse oradaki aşçılar adına da teşekkür edelim.”</p>
+<p>Adam güldü ve ikinci porsiyonu istedi.</p>
+<p>İkinci tabakta Yarıktepe’den getirilmiş kök sebzeler vardı. İnce dilimler halinde kesilmiş, kenarları kızartılmıştı. Üzerlerine sarı baharat serpilmişti.</p>
+<p>Sebzenin dışı hafif sert, içi yumuşaktı. Baharat önce dilimin üstünde beliriyor, sonra yerini kökün tatlılığına bırakıyordu. Bir süre sonra dilimde ince, metalik bir iz kaldı. Nurlu çiftliklerde yetişen bazı sebzelerde karşılaştığım tada benziyordu.</p>
+<p>Sarı tozun durduğu kaptan parmağımın ucuyla biraz alıp tek başına tattım. Metalik iz oradaydı.</p>
+<p>Masadaki sessiz konuk sebzelerden yalnızca bir dilim yedi. Sonra tabağını kendisinden biraz uzaklaştırdı. Diğerleri konuşurken sarı tozun bulunduğu kaba baktı.</p>
+<p>Üçüncü tabak için masaya yalnızca ekmek getirildi.</p>
+<p>Yanında küçük bir tuz kâsesi vardı.</p>
+<p>Böylesi davetlerde sade ekmek sunulmasının iki nedeni olabilir: Aşçı kendine çok güveniyordur ya da sofranın geri kalanı beklenenden pahalıya mal olmuştur. O akşam hangisinin geçerli olduğunu anlamak için ekmeği kopardım.</p>
+<p>Ekmek sıcaktı. Kabuğu kalın, içi sıkıydı. Üzerine biraz tuz serpip tattım.</p>
+<p>Ardından siyah toz getirildi.</p>
+<p>Hizmet eden genç kız, tozdan küçük bir tutamı ekmeğimin üzerine bıraktı. Elinin hareketi hızlıydı. Tek bir tanesi bile tabağın dışına düşmedi.</p>
+<p>Ekmeği ağzıma götürdüm.</p>
+<p>Bir an için önümde, daha önce hiç bulunmadığım ıslak ve karanlık bir orman uzandı.</p>
+<p>Sonra yine masadaydım.</p>
+<p>Kadehimi aldım. İçindeki sudan birkaç yudum içtim.</p>
+<p>Baharatın tadı ilk ikisinden farklıydı. Dilin üzerinde uzun süre kalmıyor, yutulduktan sonra boğazın gerisinde hafif bir serinlik bırakıyordu. Ekmek ise hâlâ ekmekti. Bu beni memnun etti.</p>
+<p>Ev sahibemiz masanın çevresinde dolaşıyor, konukların fikirlerini soruyordu. İlk tabak için övgüler, ikincisi için sorular, üçüncüsü içinse uzun açıklamalar yapıldı.</p>
+<p>Ben ekmeğimden bir parça daha kopardım.</p>
+<p>Bu sırada genç aşçı mutfağın kapısında belirdi. Ekmeğime siyah tozu bırakan kızdı. Önceki tabakları getirenlerle konuştu, ardından boş bir tepsiyi alıp içeri taşıdı. Boynunda küçük, siyah bir hançer dövmesi vardı. Saçlarını ensesinde toplamıştı. Kollarını dirseklerine kadar sıvamış, önlüğünün bir ucunu beline sıkıştırmıştı.</p>
+<p>Aşçının kim olduğunu sordum.</p>
+<p>Ev sahibemiz adını söyledi.</p>
+<p>Daha önce duymamıştım.</p>
+<p>Bu beni baharatlardan biraz daha fazla şaşırttı. Doskvol’deki her aşçıyı tanıdığımı söylemeyeceğim. Fakat adını hiç işitmediğim birinin böylesine iyi pişirdiği yılanbalığını yemiş olmak da kolay kabul edilir bir durum değildi.</p>
+<p>Yemekten sonra mutfak kapısına gittim.</p>
+<p>Genç aşçı büyük bir tencerenin başındaydı. Ocaktaki ateşi azaltıyor, bir yandan da tezgâhın üzerindeki bıçakları siliyordu. Beni görünce işini bırakmadı.</p>
+<p>“Yılanbalığını siz mi hazırladınız?”</p>
+<p>“Evet.”</p>
+<p>“Sebzeleri de?”</p>
+<p>“Evet.”</p>
+<p>“Ekmeği?”</p>
+<p>Başını salladı.</p>
+<p>Boynundaki dövmeye baktım.</p>
+<p>“Şef bıçağı için küçük değil mi?”</p>
+<p>Elindeki bıçağı tezgâha bıraktı.</p>
+<p>“Şef bıçağını mutfakta bırakırım.”</p>
+<p>Sonra başka bir bıçak aldı ve kesme tahtasının üzerindeki sebzeleri toplamaya devam etti.</p>
+<p>“Bu işi nerede öğrendiniz?” diye sordum.</p>
+<p>“Burada.”</p>
+<p>“Bu mutfakta mı?”</p>
+<p>“Bu şehirde.”</p>
+<p>“Kimden?”</p>
+<p>Bir an durdu. Ardından tezgâhın yanındaki küçük kaplardan birini açtı.</p>
+<p>“Birçok kişiden.”</p>
+<p>Kabın içindekini tencereye ekledi. Kapağını kapattı.</p>
+<p>Bir süre daha yanında kaldım. Yemekte kullandığı baharatları sordum. Hangisinden ne kadar koyduğunu söylemedi. Bunun yerine ilk tabağın fazla bekletilmemesi gerektiğini, sebzelerin kızartılmadan önce kurulanmasının önemli olduğunu anlattı.</p>
+<p>Baharatların nereden geldiğini sormadım. Onları getiren kişi zaten yeterince anlatmıştı.</p>
+<p>Salona döndüğümde ev sahibemiz küçük keseler çıkarmıştı. Masadaki konuklar bunları inceliyordu. Her kesede akşam kullanılan baharatlardan bir miktar bulunuyordu.</p>
+<p>Fiyatı on iki gümüştü.</p>
+<p>Karşımdaki adam iki kese aldı. Birini İruvya’daki bir tanıdığına göndereceğini söyledi.</p>
+<p>Ben bir kese satın aldım.</p>
+<p>Ev sahibemiz seçimin doğru olduğunu belirtti. Hangi yemeği en çok beğendiğimi sordu. Üçüncü tabağı söyledim.</p>
+<p>“Demek siz de adaların ruhunu hissettiniz.”</p>
+<p>“Ekmeği iyi yapmışlar,” dedim.</p>
+<p>Gülümsedi. Bu kez başka bir cevap beklemedi.</p>
+<p>Eve döndüğümde keseyi mutfak masasına koydum. Ertesi akşam açtım.</p>
+<p>Bir parça ekmek kestim. Üzerine biraz tuz serptim. Kesedeki siyah baharattan bir tutam ekledim.</p>
+<p>Tadı yerindeydi.</p>
+<p>Ekmeğin kabuğu iyi kızarmıştı. Baharat dilimde hafif bir serinlik bıraktı. Bir önceki akşam yediğim ekmeğe benziyordu, fakat aynı değildi.</p>
+<p>Mutfaktaki küçük bıçağı aldım. Ekmeği bir kez daha kestim. Kırıntıları tabağın kenarına topladım.</p>
+<p>Bir tutam daha serptim.</p><footer class="byline">— Gaspar Merrow (Gastronomi muhabiri)</footer></article><aside class="reading-ending"><div class="eyebrow">Bu sayıdaki tefrika</div><h2><a href="/taslak/b/sayi-006/tefrika/doskvol-gunlukleri/4/">Doskvol Günlükleri</a></h2><p>Bölüm 4: Karganın Gagası</p></aside><div class="reading-return"><a href="/taslak/b/sayi-006/sayi/006/">← Sayı 006</a><a href="#reading-content">Makalenin başına ↑</a></div></main><footer>Doskvol Dedikoduları · Duyduğunuza inanmayın. Duymadıklarınızdan korkun.</footer></div></body></html>

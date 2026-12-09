@@ -1,0 +1,126 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script>
+  (() => {
+    const key = "doskvol-appearance";
+    const valid = value => ["day", "night", "device"].includes(value);
+    const media = window.matchMedia("(prefers-color-scheme: dark)");
+    let preference = "device";
+    try {
+      const saved = localStorage.getItem(key);
+      if (valid(saved)) preference = saved;
+    } catch {
+      // Private browsing may deny storage; the current page still works.
+    }
+    const paint = () => {
+      const dark =
+        preference === "night" || (preference === "device" && media.matches);
+      document.documentElement.dataset.theme = dark ? "dark" : "light";
+      document.querySelectorAll("[data-theme-choice]").forEach(button => {
+        button.setAttribute(
+          "aria-pressed",
+          String(button.dataset.themeChoice === preference)
+        );
+      });
+    };
+    paint();
+    document.addEventListener("DOMContentLoaded", paint, { once: true });
+    media.addEventListener("change", paint);
+    document.addEventListener("doskvol:theme", event => {
+      if (!valid(event.detail)) return;
+      preference = event.detail;
+      try {
+        localStorage.setItem(key, preference);
+      } catch {
+        // Private browsing may deny storage; the current page still works.
+      }
+      paint();
+    });
+    window.addEventListener("storage", event => {
+      if (event.key !== key && event.key !== null) return;
+      preference = valid(event.newValue) ? event.newValue : "device";
+      paint();
+    });
+  })();
+</script><link rel="icon" type="image/svg+xml" href="/taslak/b/sayi-006/favicon.svg"><meta name="robots" content="noindex, nofollow"><link rel="alternate" type="application/rss+xml" title="Doskvol Dedikoduları" href="/taslak/b/sayi-006/rss.xml"><link rel="canonical" href="https://doskvol.ink/taslak/b/sayi-006/makale/mavi-urbalisiz-uc-gun/"><meta name="description" content="Kalivet'in 24'ü ile 26'sı arasında Kargaayağı'nın alışılmış devriyeleri sokaklarda görünmedi. Esnaf parasını ayırdı, gözcüler bekledi."><meta property="og:site_name" content="Doskvol Dedikoduları"><meta property="og:locale" content="tr_TR"><meta property="og:type" content="article"><meta property="og:title" content="Mavi Urbalısız üç gün | Doskvol Dedikoduları"><meta property="og:description" content="Kalivet'in 24'ü ile 26'sı arasında Kargaayağı'nın alışılmış devriyeleri sokaklarda görünmedi. Esnaf parasını ayırdı, gözcüler bekledi."><meta property="og:url" content="https://doskvol.ink/taslak/b/sayi-006/makale/mavi-urbalisiz-uc-gun/"><meta property="og:image" content="https://doskvol.ink/taslak/b/sayi-006/_astro/doskvol-line-engraving.Dm_4yufi_2rXxnW.jpeg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Mavi Urbalısız üç gün | Doskvol Dedikoduları"><meta name="twitter:description" content="Kalivet'in 24'ü ile 26'sı arasında Kargaayağı'nın alışılmış devriyeleri sokaklarda görünmedi. Esnaf parasını ayırdı, gözcüler bekledi."><meta name="twitter:image" content="https://doskvol.ink/taslak/b/sayi-006/_astro/doskvol-line-engraving.Dm_4yufi_2rXxnW.jpeg"><meta name="twitter:image:alt" content><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet"><title>Mavi Urbalısız üç gün | Doskvol Dedikoduları</title><link rel="stylesheet" href="/taslak/b/sayi-006/_astro/EditorialHead.BNlYm59f.css"></head><body><a class="reading-skip" href="#reading-content">Makaleye geç</a><div class="paper reading-paper"><script type="module">document.querySelectorAll(`[data-theme-choice]`).forEach(e=>{e.addEventListener(`click`,()=>{document.dispatchEvent(new CustomEvent(`doskvol:theme`,{detail:e.dataset.themeChoice}))})});</script><header class="masthead"><aside class="weather-theme" aria-label="Gazetenin hava durumu ve görünümü"><div class="weather-caption">Doskvol’da hava</div><div class="weather-choices" role="group" aria-label="Görünüm tercihi"><button type="button" data-theme-choice="day" aria-pressed="false" title="Kırık güneş — açık görünüm"><img src="/taslak/b/sayi-006/weather-day.png" alt="" width="56" height="56" loading="eager"><span>Gündüz</span></button><button type="button" data-theme-choice="night" aria-pressed="false" title="Ay ve loş bacıları — koyu görünüm"><img src="/taslak/b/sayi-006/weather-night.png" alt="" width="56" height="56" loading="eager"><span>Gece</span></button><button type="button" data-theme-choice="device" aria-pressed="true" title="Hayaletli hava — cihazın tercihini izle"><img src="/taslak/b/sayi-006/weather-device.png" alt="" width="56" height="56" loading="eager"><span>Cihaz</span></button></div></aside><div class="masthead-title"><div class="eyebrow">Akoros’un bağımsız sesi · Doskvol</div><a class="masthead-name" href="/taslak/b/sayi-006/sayi/006/">Doskvol Dedikoduları</a><div class="tagline">Duyduğunuza inanmayın. Duymadıklarınızdan korkun.</div></div></header><main id="reading-content"><header class="reading-heading"><div class="eyebrow">Dedikodular</div><h1>Mavi Urbalısız üç gün</h1><p class="reading-deck">Kalivet&#39;in 24&#39;ü ile 26&#39;sı arasında Kargaayağı&#39;nın alışılmış devriyeleri sokaklarda görünmedi. Esnaf parasını ayırdı, gözcüler bekledi.</p><div class="reading-meta"><span>Aldo Brogan</span><a href="/taslak/b/sayi-006/takvim/">28 Kalivet 847</a><a href="/taslak/b/sayi-006/sayi/">Sayı 006</a></div></header><article class="reading-copy" aria-label="Mavi Urbalısız üç gün"><p>Üç gündür Kargaayağı’nda bir Mavi Urbalıya rastlamadım.</p>
+<p>Normalde aramasanız bile karşınıza çıkarlar. Kül Yolu’nda, Mum Sokağı’nda, bir dükkânın kapısında. Bu kez sokakları dolaştım, tanıdık köşelere baktım. Mavi urba göremedim.</p>
+<p>Kalivet’in 24’ünde fark etmedim.</p>
+<p>Mum Sokağı’ndan geçtim, Kül Yolu’nda iki tanıdıkla konuştum, Hulliver Geçidi’nde bir adamın kaybettiği şapkasını aramasına yardım ettim. Adam şapkayı buldu. Ben haber bulamadım. Akşam olduğunda sokaklarda bir eksiklik hissettiğimi hatırlıyorum ama ne olduğunu düşünmedim.</p>
+<p>Ertesi gün Mum Sokağı’ndaki kasaba uğradım.</p>
+<p>Adamı yıllardır tanırım. Beni sever mi, bilmem. Fakat dükkânına ne zaman girsem konuşacak bir şey bulur. Çoğunlukla etten söz eder. Bu kez tezgâhının altından küçük bir kese çıkardı.</p>
+<p>“Şuna bak, Aldo.”</p>
+<p>“Ne var içinde?”</p>
+<p>“Haftalık.”</p>
+<p>Kesenin kime ait olduğunu söylemedi. Her hafta aynı gün birilerinin uğradığını anlattı.</p>
+<p>“Bu hafta kimse gelmedi.”</p>
+<p>“Sevinmedin mi?”</p>
+<p>“Ne sevineceğim be adam?”</p>
+<p>Keseyi yeniden tezgâhın altına koydu.</p>
+<p>“Para cebimde duruyor, sanki suçlu benim.”</p>
+<p>Kimleri beklediğini sordum. Cevap vermedi. Bunun yerine keseyi biraz daha geriye itti.</p>
+<p>Ona parayı harcamasını söyledim. Bana öyle bir baktı ki bir daha söylemedim.</p>
+<p>“Gelirler sonra,” dedi. “Ben onları bilirim.”</p>
+<p>Hangi gün geleceklerini sormadım. Zaten kendisi de bilmiyordu.</p>
+<p>Dükkândan çıkınca köşede duran kadına rastladım. Akşamları Köz Sokağı çevresinde çalışır. Sokakta kendisine söylenen adı burada yazmayacağım; annesinin koyduğu ad olmadığını biliyorum.</p>
+<p>Mavi Urbalıların görünmediğini söyledim.</p>
+<p>“Biliyorum.”</p>
+<p>“İşler nasıl?”</p>
+<p>“Müşteri erken geliyor.”</p>
+<p>“İyi değil mi?”</p>
+<p>“Erken geliyor, erken gidiyor.”</p>
+<p>Bunu söyledikten sonra kaldırımın karşısındaki adamı çağırdı. Adam yaklaşırken bana eliyle çekilmemi işaret etti.</p>
+<p>Söyleşimiz sona ermişti.</p>
+<p>Kalivet’in 26’sında Köz Sokağı’na bir daha gittim. Kül Yolu’na çıkan dar geçitte iki adam tartışıyordu. Biri ötekinin yakasını tuttu. Öteki elindeki boş şişeyi kaldırdı.</p>
+<p>Normalde böyle bir kalabalığın arasında bir Mavi Urbalı belirirdi. Adamları ayırır, ikisine de kamu düzenini bozdukları için ceza keserdi. Cezanın nereye ödendiğini sormaksa Kargaayağı’nda pek âdet değildir.</p>
+<p>Bu kez kimse gelmedi.</p>
+<p>Adamlar birbirini itip kakmaya devam etti. Şişeli olan bir süre sonra kolunu indirdi. Karşısındaki yakasını bıraktı. Birbirlerine söyleyecekleri son birkaç kötü sözü de söylediler.</p>
+<p>Ardından ayrı yönlere yürüdüler.</p>
+<p>Kavganın sebebini öğrenemedim. Şişe kırılmadı. İki adam da kendi ayaklarıyla uzaklaştı. Çevrede bekleyenler yeniden işlerine döndü.</p>
+<p>Ben orada kalıp bir süre daha sokağı izledim.</p>
+<p>Çavdar Sokağı’na yaklaşırken yukarıdan bir ses duydum.</p>
+<p>“Brogan!”</p>
+<p>Başımı kaldırdım.</p>
+<p>Bir çatının kenarında çocuk oturuyordu. Strathmill’den tanıyordum onu. Daha doğrusu birkaç kez görmüştüm. Bir keresinde bana yanlış sokağı göstermiş, ardından doğru yolu söylemek için para istemişti.</p>
+<p>“Ne yapıyorsun orada?”</p>
+<p>“Çalışıyorum.”</p>
+<p>“Ne işi?”</p>
+<p>“Bakıyorum.”</p>
+<p>“Neye?”</p>
+<p>Omuz silkti.</p>
+<p>Çocukların bir kısmına sokakta gözcülük yaptırırlar. Bir köşeden ötekine koşarlar. Bazen bir pencereye taş atarlar, bazen bir dükkânın kapısını iki kez çalarlar. Mavi Urbalılar yaklaştığında haber vermeleri istenir.</p>
+<p>Bu çocuk da onlardan biriydi.</p>
+<p>“Üç gündür bir şey gördün mü?”</p>
+<p>“Yok.”</p>
+<p>“Peki niye hâlâ buradasın?”</p>
+<p>“Aşağı in diyen olmadı.”</p>
+<p>Çatının kenarından bacaklarını sallandırdı. Ayakkabılarından birinin bağı çözülmüştü.</p>
+<p>“Para alıyor musun bari?”</p>
+<p>“Bilmem.”</p>
+<p>“Nasıl bilmezsin?”</p>
+<p>“Aynasızlar gelince haber ver diye para veriyorlar. Gelmediler.”</p>
+<p>Biraz düşündü.</p>
+<p>“Bekleyince para veriyorlar mı, bilmiyorum.”</p>
+<p>Çatıya nasıl çıktığını sordum. Anlatmadı. Bir süre yan yana, biri yukarıda biri aşağıda, sokağa baktık.</p>
+<p>Sonra çocuk benden ekmek parası istedi.</p>
+<p>Cebimdeki pençiklerden birini çıkarıp yukarı attım. İlkinde tutamadı. Para çatı oluğuna çarptı, aşağı düştü. Gidip yerden aldım. İkincisinde iki eliyle yakaladı.</p>
+<p>“Bir şey olursa haber verirsin,” dedim.</p>
+<p>“Ne olursa?”</p>
+<p>Cevap veremedim.</p>
+<p>Çocuk parayı cebine koydu. Ben yoluma devam ettim.</p>
+<p>Akşama doğru Mum Sokağı’ndan yeniden geçtim. Kasabın dükkânı açıktı. Kese aynı yerdeydi; beni görünce tezgâhın altından çıkardı.</p>
+<p>“Daha gelmediler.”</p>
+<p>“Görünüşe bakılırsa.”</p>
+<p>“Sen ne öğrendin?”</p>
+<p>“Pek bir şey yok.”</p>
+<p>“İyi muhabirsin, Aldo.”</p>
+<p>Bunu iltifat mı saymalıyım, anlayamadım. Bir parça et kâğıda sarıyordu. Paketini bitirip müşterisine uzattı. Ardından dükkânın önüne çıktı, sokağın iki ucuna baktı.</p>
+<p>Ben de baktım.</p>
+<p>Mavi bir urba görünmedi.</p>
+<p>Çavdar Sokağı’ndan son kez geçtiğimde çatının kenarı boştu.</p>
+<p>Çocuğu ileride, başka bir binanın üstünde buldum. Bu kez ayakta duruyordu. Bir bacanın arkasına saklanmıştı. Beni aşağıdan fark edince elini kaldırdı.</p>
+<p>“Yer değiştirmişsin,” dedim.</p>
+<p>“Evet.”</p>
+<p>“Niye?”</p>
+<p>“Yeni iş.”</p>
+<p>“Neyi gözetliyorsun?”</p>
+<p>Çocuk başını öteki sokağa çevirdi.</p>
+<p>“Şimdi konuşamam, Brogan.”</p>
+<p>Elini indirip bacanın arkasına çömeldi.</p><footer class="byline">— Aldo Brogan (Gaip muhabiri)</footer></article><aside class="reading-ending"><div class="eyebrow">Bu sayıdaki tefrika</div><h2><a href="/taslak/b/sayi-006/tefrika/doskvol-gunlukleri/4/">Doskvol Günlükleri</a></h2><p>Bölüm 4: Karganın Gagası</p></aside><div class="reading-return"><a href="/taslak/b/sayi-006/sayi/006/">← Sayı 006</a><a href="#reading-content">Makalenin başına ↑</a></div></main><footer>Doskvol Dedikoduları · Duyduğunuza inanmayın. Duymadıklarınızdan korkun.</footer></div></body></html>
