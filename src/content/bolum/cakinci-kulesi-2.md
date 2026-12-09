@@ -7,7 +7,7 @@ description: >-
 series: yedi-golgeler.json
 episode: 2
 author:
-  - altinci-sandalye.json
+  - carissa-kardera.json
 ---
 
 _Önceki bölümde: Ölü bir askerin aracılığıyla Askeriye'den bir iş kabul eden Yedi Gölgeler, Çakıncılar Loncası'nın geliştirdiği üçlü rafine elektroplazmın peşine düştü. Fırtınalı bir öğleden sonra Doskvol semalarındaki ilk uçan vasıta onları Nizamhane Üniversitesi'ndeki eski gözcü kulesinin çatısına bıraktı. Çatıdaki yıldırım düzeneği vızıldıyordu._

@@ -7,7 +7,7 @@ description: >-
 series: yedi-golgeler.json
 episode: 3
 author:
-  - altinci-sandalye.json
+  - carissa-kardera.json
 ---
 
 _Önceki bölümde: Çatı çöktü. Tilki yukarıda yalnız kaldı, ötekiler bir nöbetçi odasının ortasına düştü. Muhafız kılığına giren tayfa, Pençe'nin ses borularından uydurduğu bir evrak işiyle dört kat aşağıdaki laboratuvar katına indi._
