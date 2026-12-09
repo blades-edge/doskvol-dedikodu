@@ -8,8 +8,10 @@ series: doskvol-gunlukleri.json
 episode: 4
 author:
   - altinci-sandalye.json
+shareImage: ../../assets/images/karganin-gagasi-harac.avif
 ---
-> *“Kargaya haraç veren, gagasından kurtulduğunu sanır.”*
+
+> _“Kargaya haraç veren, gagasından kurtulduğunu sanır.”_
 
 ### I. Kendi Yatağında
 
@@ -46,6 +48,8 @@ Hurda şişeyi inceledi. “Simyasal bir faydası varsa söyle. Bir dahakine öl
 Yankı cevap vermedi. Karışımı küçük bir keseye doldurdular ve Yankı keseyi paltosunun astarına dikti. Hurda kalan malzemeleri toplarken kendi kendine söylendi: “İşe yarayıp yaramadığını görmeden bitmiş sayılmaz.” Yankı kesenin yerini kontrol etti, paltosunu giydi. Ne zaman kullanacağını bilmiyordu.
 
 ### II. Maşa
+
+![Ayaz sahanlıktan kuşaklı öğrencilerle bastonunu taşa vuran kılıç hocasını izliyor.](../../assets/images/karganin-gagasi-masa.avif)
 
 Kızıl Kuşaklar Kılıç Akademisi'nin avlusunda çelik sesleri birbirini izliyordu. Taş zemine çizilmiş halkaların içinde iki genç, kılıçlarını karşılıklı kaldırmıştı. Biri rakibinin soluna doğru hamle yaptığında hocası bastonunu yere vurdu.
 
@@ -100,6 +104,8 @@ Dışarı çıktıklarında Hurda ellerini ceplerine soktu. “Bizi sevdi.”
 Ayaz cevap vermedi. Kırağı akademinin girişindeki taş kaplanı kokladı, burnunu havaya kaldırdı ve yürümeye devam etti.
 
 ### III. Delik Kova
+
+![Mardin köşe masasında Hurda’ya viski dolduruyor. Ayaz kadehini koklarken sağ köşedeki kovaya su damlıyor.](../../assets/images/karganin-gagasi-delik-kova.avif)
 
 Delik Kova'da kimin ne zaman konuşacağına Mardin Gull karar verirdi. Meyhaneye ilk gittikleri gece bunu anlamaları uzun sürmedi. Mardin tezgâhın arkasında duruyor, bardak siliyor ve kapıyı gözden kaçırmıyordu. Yeni gelenlere baktı, ne içeceklerini sordu, ardından ilgisini kaybetti. Tayfa ilk gece içkisini içip bahşişini bırakarak ayrıldı.
 
@@ -203,6 +209,8 @@ Hurda kâğıdı katladı. “Umarım beşinci katta içki de vardır.”
 
 ### IV. Haraç
 
+![Bell çalışma masasında yemek yerken bir Karga, iç merdivenin başında bekleyen Hurda’dan haraç kesesini alıyor.](../../assets/images/karganin-gagasi-harac.avif)
+
 Kargaayağı'nda iş yapan her tayfa gibi onlar da Kargalara düzenli haraç veriyordu. Roric ölmüştü. Ardından Lyssa da bir düelloda hayatını kaybetmişti. Kargaların başına Bell Gorman geçmişti. Bu kadar kısa sürede iki lider değiştiren bir çetenin kimin sözünü ne kadar dinlediğini dışarıdan anlamak kolay değildi. Tayfanın elinde ise sıradan bir ziyaret için yeterli gerekçe vardı: haracı ödeyecek, yeni lideri tebrik edeceklerdi. Ve fırsat bulurlarsa cephaneliğin yolunu öğreneceklerdi.
 
 Karga Yuvası, mahallenin çatılarının üzerinde yükselen eski bir kuleydi. Taşlarının arasında birbirinden farklı dönemlerin izleri vardı. Felaketten önce bir ayin mabedi olmuş, sonra bir gökbilimcinin laboratuvarına dönüşmüş, daha sonra Mavi Urbalılar tarafından kullanılmıştı. Şimdi pencerelerinden çamaşırlar sarkıyor, girişinde silahlı adamlar bekliyordu. Kapıdaki iki Karga, gelenlerin yüzlerinden önce ellerine baktı.
@@ -234,6 +242,8 @@ Bell silahını masanın üzerine bıraktı. “Dışarı atın.” Ardından ö
 Kargalar harekete geçti. Ayaz Hurda'ya baktı. Yankı bir adım öne çıktı. Bell çoktan başka işle meşguldü. Kuleye haraç getirmek için girmişlerdi; şimdi kapı dışarı edilirlerse beşinci kata giden yol da onlarla birlikte kapı dışarı edilecekti.
 
 ### V. Kan ve Petek
+
+![Yankı diz çökmüş, altı Karga ise havada duran petek biçimli kâğıt kürenin etrafında.](../../assets/images/karganin-gagasi-kan-ve-petek.avif)
 
 Yankı konuşmayı denedi. Adamların önüne geçip Hurda'nın yaralandığını, en azından bir hekime götürülmesi gerektiğini söyledi. Kargalar dinlemedi. Onları dışarı atma emri almışlardı; bunu yapacaklardı.
 
@@ -319,6 +329,8 @@ Bir an sonra tavan yeniden sıradan taştan ibaretti. Zincirler, pirinç halkala
 
 ### VII. Şarapnel
 
+![Ayaz yaralı elini göğsüne bastırıp dolabın altına sinen Kırağı’ya bakıyor.](../../assets/images/karganin-gagasi-sarapnel.avif)
+
 Hurda'nın karşısında iki Karga vardı. İkisi de onu etkisiz hâle getirmeye kararlıydı. Adamların hareketlerini izledi; birinin elindeki ipe, diğerinin kemerine takılı bıçağa baktı. Sonra şarapnelli el bombasını çıkardı. Ayaz bunu gördüğünde bir an için bulunduğu odayı unuttu.
 
 Hurda acele etmiyordu. Patlayıcının piminin yerini kontrol etti, parmağını doğru noktaya koydu. Mekanizmanın çalışacağından emin olduktan sonra pimi çekti. Dudakları kıpırdıyordu. Ayaz, Hurda'nın saydığını anladı. Sesini duyamıyordu ama dudakların ritmini tanıdı: dökümhanelerde vardiya değişirken ustabaşının saydığı gibi tekdüze bir sayımdı bu. İksir, şişenin kırıldığı odanın ortasından çözülmeye başlamıştı; orada sesler boğuk, uzak bir uğultu gibi geri geliyordu. Kenarlarda ise ses hâlâ yutuluyordu.
@@ -358,6 +370,8 @@ Hurda yanına geldi. “Gidelim.”
 Yankı bakışlarını yaralı adamdan ayırdı. Ayaz kapıya yöneldi. Kanayan elini göğsüne bastırmıştı; kulağındaki uğultu henüz dinmemişti. Koridora çıktılar. Yankı son kez arkasına baktı. Odanın köşeleri dumanlıydı. Çocukluğundan tanıdığı yüzler artık görünmüyordu.
 
 ### VIII. Hayalet Kapı
+
+![Kırağı duvarı koklarken Yankı anahtarı taşların üzerinde beliren kemerli kapının kilidine uzatıyor.](../../assets/images/karganin-gagasi-hayalet-kapi.avif)
 
 Koridor boştu. Bunun uzun sürmeyeceğini biliyorlardı. Üçüncü katta bir patlama olmuştu ve kimse duymamıştı. Ama odadan sızan duman, geri dönmeyen altı adam, er ya da geç birilerini o kapıya getirecek, ardından kule aranmaya başlayacaktı. Ayaz'ın eli kanıyordu. Hurda'nın karnındaki sıyrık her hareketinde sızlıyordu. Yankı'nın boynunda bolanın bıraktığı izler vardı. Hiçbiri görevden vazgeçtiklerini söylemedi.
 
@@ -463,6 +477,8 @@ Ayaz sırtındaki silahların ağırlığını hissediyordu. Kanayan elini kald�
 
 ### XI. Hesap
 
+![Ayaz ve Kırağı ıslak sokakta köşe başını tutan Yağkaralının önünden geçiyor.](../../assets/images/karganin-gagasi-hesap.avif)
+
 Getirdiklerini tefecinin tezgâhına boşalttıklarında tefecinin çırağı hepsini dört sandığa yerleştirdi. Tefeci namluları kontrol etti, tüfeklerin mekanizmalarını denedi, kılıçları kınlarından çekip yeniden yerlerine yerleştirdi. Mühimmatın miktarını hesapladı. Nereden geldiklerini sormadı. Hurda bunu özellikle takdir etti.
 
 “İşini bilen adam,” dedi.
@@ -497,4 +513,4 @@ Sokağı baştan sona yürüdü. Ne silahına davrandı ne de bir tehdit savurdu
 
 O akşam aynı sokaktan iki kez geçti. Kimse onu durdurmadı.
 
-*Dördüncü bölümün sonu.*
+_Dördüncü bölümün sonu._
