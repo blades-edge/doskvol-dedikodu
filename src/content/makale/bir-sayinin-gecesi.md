@@ -6,7 +6,11 @@ author:
 section: Haberler
 district: Rıhtım
 location: Mürekkep Sokağı
+cover: ../../assets/images/bir-sayinin-gecesi.avif
+coverAlt: Gece matbaanın önünde çocuklar sırada bekliyor. Eşikte bir çocuk gazeteleri sayarken ön plandaki küçük çocuk kucağında iple bağlı bir balyayla soluklanıyor.
+coverCaption: Zincir vaktinde dağıtıcı çocuklar matbaanın kapısında toplandı.
 ---
+
 Okurlarımızdan bazıları Doskvol Dedikoduları'nın nasıl hazırlandığını merak ediyor.
 
 Her şey Yazı İşleri'nde başlıyor. Oraya baskı gününün beşinci saatinde vardım.
