@@ -11,7 +11,7 @@ author:
   - dr-a-sorel.json
 ---
 
-Mercan vaktini çeyrek geçe
+#### Mercan vaktini çeyrek geçe [^1]
 
 Voss, verdiğim cevaptan sonra konuşmadı. Paltosunun eteğinden yere su damlıyordu. Kapının yanında küçük bir birikinti oluşmuştu. Lambanın ışığı suyun üzerinde titriyordu.
 
@@ -89,7 +89,7 @@ Voss çizimin iki yüzünü inceledi.
 
 Ben de baktım.
 
-Mercan vaktini buçuk geçe
+#### Mercan vaktini buçuk geçe [^1]
 
 Muayenehanemin arka duvarında koyu ahşaptan yapılmış bir dolap bulunuyordu. Pirinç kulpları, iki geniş kapağı ve alt sırasında üç küçük çekmecesi vardı. Profesör Halbrecht, muayenehanemi açtığım yıl hediye etmişti.
 
@@ -189,7 +189,7 @@ Masamın üzerinde bıraktığım cerrahi çantaya baktım. Çantanın içi aç�
 
 İnce bir kart vardı.
 
-İpek vaktine sülüs kala
+#### İpek vaktine sülüs kala [^1]
 
 Kartın alt kenarı düzgün kesilmemişti. Lambaya tuttum. Kâğıdın içinde birbirine yaslanmış iki ince sütun ve üzerlerinde dar bir kemer belirdi. Kemerin altında küçük, boş bir alan vardı. Altında tek kelime bulunuyordu.
 
@@ -401,7 +401,7 @@ Kapıyı açtı. Çıktı.
 
 Bu kez kapattı.
 
-İpek vakti
+#### İpek vakti [^1]
 
 Çekmece açık kalmıştı. Kırılan ahşabın küçük parçaları yerdeydi. Manivelanın ucunda koyu renkli bir kıymık bulunuyordu. Aleti temizlemeden çantama koydum.
 
@@ -417,4 +417,4 @@ Masamın çekmecesinden başka bir kalem çıkardım. Mürekkebi daha koyuydu.
 
 Cümlenin kenarına, başka bir mürekkeple, bir soru işareti koydum.
 
-Altıncı bölümün sonu. Dr. Sorel'in vaka defteri bir sonraki sayıda devam edecek.
+[^1]: Editörün notu: Vakitlerin ve gün içindeki karşılıklarının açıklaması için bkz. [Doskvol takvimi](../../../takvim/ "Doskvol takvimi").

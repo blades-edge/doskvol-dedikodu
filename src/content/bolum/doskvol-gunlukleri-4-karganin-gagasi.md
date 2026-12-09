@@ -13,7 +13,7 @@ shareImage: ../../assets/images/karganin-gagasi-harac.avif
 
 > _“Kargaya haraç veren, gagasından kurtulduğunu sanır.”_
 
-### I. Kendi Yatağında
+## I. Kendi Yatağında
 
 Yankı, Altıkule'den döndüğü gece uzun zamandır ilk kez kendi yatağında uyudu. Yoren'le sürdürdüğü ayinlerin ardından eski dükkânın bodrumu ona tuhaf biçimde sıradan gelmişti. Hurda'nın atölyesinden metal sesleri yükseliyor, dışarıda yağmur taş duvarlara vuruyordu. Gümüş'ün ve Sis'in eşyaları yerindeydi ama kendileri yoktu. Ayaz, Kırağı'yla birlikte dışarı çıkmıştı. Yankı yatağına uzandı. Karanlık bir odada yalnızca uyumak için bulunmayalı çok olmuştu.
 
@@ -47,7 +47,7 @@ Hurda şişeyi inceledi. “Simyasal bir faydası varsa söyle. Bir dahakine öl
 
 Yankı cevap vermedi. Karışımı küçük bir keseye doldurdular ve Yankı keseyi paltosunun astarına dikti. Hurda kalan malzemeleri toplarken kendi kendine söylendi: “İşe yarayıp yaramadığını görmeden bitmiş sayılmaz.” Yankı kesenin yerini kontrol etti, paltosunu giydi. Ne zaman kullanacağını bilmiyordu.
 
-### II. Maşa
+## II. Maşa
 
 ![Ayaz sahanlıktan kuşaklı öğrencilerle bastonunu taşa vuran kılıç hocasını izliyor.](../../assets/images/karganin-gagasi-masa.avif)
 
@@ -103,7 +103,7 @@ Dışarı çıktıklarında Hurda ellerini ceplerine soktu. “Bizi sevdi.”
 
 Ayaz cevap vermedi. Kırağı akademinin girişindeki taş kaplanı kokladı, burnunu havaya kaldırdı ve yürümeye devam etti.
 
-### III. Delik Kova
+## III. Delik Kova
 
 ![Mardin köşe masasında Hurda’ya viski dolduruyor. Ayaz kadehini koklarken sağ köşedeki kovaya su damlıyor.](../../assets/images/karganin-gagasi-delik-kova.avif)
 
@@ -207,7 +207,7 @@ Ayaz, Mardin'in anlattıklarını defterine geçiriyordu. “Bir yer öğrendik.
 
 Hurda kâğıdı katladı. “Umarım beşinci katta içki de vardır.”
 
-### IV. Haraç
+## IV. Haraç
 
 ![Bell çalışma masasında yemek yerken bir Karga, iç merdivenin başında bekleyen Hurda’dan haraç kesesini alıyor.](../../assets/images/karganin-gagasi-harac.avif)
 
@@ -241,7 +241,7 @@ Bell silahını masanın üzerine bıraktı. “Dışarı atın.” Ardından ö
 
 Kargalar harekete geçti. Ayaz Hurda'ya baktı. Yankı bir adım öne çıktı. Bell çoktan başka işle meşguldü. Kuleye haraç getirmek için girmişlerdi; şimdi kapı dışarı edilirlerse beşinci kata giden yol da onlarla birlikte kapı dışarı edilecekti.
 
-### V. Kan ve Petek
+## V. Kan ve Petek
 
 ![Yankı diz çökmüş, altı Karga ise havada duran petek biçimli kâğıt kürenin etrafında.](../../assets/images/karganin-gagasi-kan-ve-petek.avif)
 
@@ -285,7 +285,7 @@ Petek avuçlarının arasında hareketsiz kaldı. Ama yüzler kaybolmadı. Odan�
 
 Hurda o sırada karşısındaki iki Karganın kendisine yaklaştığını gördü. Adamların elinde ip vardı. Hurda'nın yüzündeki ifade değişti. Ayaz onun bakışını takip etti. Bu ifadeyi daha önce görmüştü ve gördüğü şeyi hiç sevmedi.
 
-### VI. Gökbakan
+## VI. Gökbakan
 
 Ayaz, kanayan elini göğsüne bastırdı. Parmaklarının arasından sıcaklık sızıyordu. Bıçağın açtığı kesik derindi; ipi artık düzgün tutamıyordu. Kırağı yeniden yanına sokulmuştu; köpeği arkasına aldı. Karşısındaki iki Karga yeniden hareketlenmişti. Biri köpeğe saldırmış, diğeri Ayaz'ın yaralı elini fark ederek üzerine yürümeye başlamıştı. Hurda'nın karşısındaki iki adam ise onu etkisiz hâle getirmeye çalışıyordu.
 
@@ -327,7 +327,7 @@ Yankı, adın nereden geldiğini sonradan açıklayamayacaktı. Çağırdığı 
 
 Bir an sonra tavan yeniden sıradan taştan ibaretti. Zincirler, pirinç halkalar ve kurumuş gözler kaybolmuştu. Yankı nefes aldı. Bu kez hava boğazından geçti. Burnundan kan akıyordu. Elini yüzüne götürdü, parmaklarına bulaşan kırmızıyı gördü. Gerçek kandı.
 
-### VII. Şarapnel
+## VII. Şarapnel
 
 ![Ayaz yaralı elini göğsüne bastırıp dolabın altına sinen Kırağı’ya bakıyor.](../../assets/images/karganin-gagasi-sarapnel.avif)
 
@@ -369,7 +369,7 @@ Hurda yanına geldi. “Gidelim.”
 
 Yankı bakışlarını yaralı adamdan ayırdı. Ayaz kapıya yöneldi. Kanayan elini göğsüne bastırmıştı; kulağındaki uğultu henüz dinmemişti. Koridora çıktılar. Yankı son kez arkasına baktı. Odanın köşeleri dumanlıydı. Çocukluğundan tanıdığı yüzler artık görünmüyordu.
 
-### VIII. Hayalet Kapı
+## VIII. Hayalet Kapı
 
 ![Kırağı duvarı koklarken Yankı anahtarı taşların üzerinde beliren kemerli kapının kilidine uzatıyor.](../../assets/images/karganin-gagasi-hayalet-kapi.avif)
 
@@ -403,7 +403,7 @@ Hurda hemen ilerledi. Kırağı kapının önünde durdu. Burnunu geçide yakla�
 
 Köpek karşı koymadı. İçeri geçtiler. Hurda son giren oldu. Arkadaki ayak sesleri merdivenin başına vardığında koridor boştu.
 
-### IX. Basit Silahlar
+## IX. Basit Silahlar
 
 Cephanelikte top yoktu. Havan da yoktu. Raflarda tüfekler, tabancalar, kınlarında kılıçlar, barut fıçıları ve sandıklar dolusu mühimmat duruyordu. Bir çetenin elinde bulunması şaşırtıcı olmayan silahlardı. Ayaz Kırağı'yı rafların dibine, karanlığa bıraktı. Köpek orada büzüldü ve yerinden kıpırdamadı.
 
@@ -449,7 +449,7 @@ Ayaz Kırağı'yı yeniden kucağına aldı ve kemerli kapıdan ilk o geçti. Ar
 
 Anahtarı çekmek üzere döndüğünde çerçevenin yeniden incelmeye başladığını gördü. Hemen uzandı. Parmakları soğuk taşa değdi. Anahtar kilitte kalmıştı ve kapı gözlerinin önünde silindi. Yankı bir süre duvara baktı, sonra elini indirdi. Anahtar gitmişti. Dönüp onu aramak mümkün değildi.
 
-### X. Mutfak Kapısı
+## X. Mutfak Kapısı
 
 Aşağı inmek için başka bir yol bulmaları gerekiyordu. Yankı çantasından kalan Ruh Şişesi'ni çıkardı. Son şişeydi. Camı merdivenlerde kırdı. Yükselen hayalet bu kez yukarıya değil, aşağıya yöneldi.
 
@@ -475,7 +475,7 @@ Hurda bir süre sustu. “En azından boş dönmüyoruz.”
 
 Ayaz sırtındaki silahların ağırlığını hissediyordu. Kanayan elini kaldırdı, sargının gevşemediğini kontrol etti. Arkasında Yankı yürüyordu. Kulenin çatısına bakmıyordu. Ama arada bir, hiçbir şey bulunmayan boşluğa gözlerini kaldırıyordu.
 
-### XI. Hesap
+## XI. Hesap
 
 ![Ayaz ve Kırağı ıslak sokakta köşe başını tutan Yağkaralının önünden geçiyor.](../../assets/images/karganin-gagasi-hesap.avif)
 
@@ -512,5 +512,3 @@ Kırağı, Ayaz'ın biraz önüne geçti. Burnunu havaya kaldırıp yabancıyı 
 Sokağı baştan sona yürüdü. Ne silahına davrandı ne de bir tehdit savurdu. Sokağın sonunda durup arkasına baktı; Yağkaralı adam hâlâ aynı yerdeydi. Ayaz geldiği yoldan geri döndü ve adamın yanından bu kez bakışlarını kaçırmadan geçti. Kırağı da başını çevirmedi.
 
 O akşam aynı sokaktan iki kez geçti. Kimse onu durdurmadı.
-
-_Dördüncü bölümün sonu._
