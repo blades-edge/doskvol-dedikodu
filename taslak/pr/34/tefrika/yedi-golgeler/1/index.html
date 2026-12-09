@@ -1,0 +1,188 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script>
+  (() => {
+    const key = "doskvol-appearance";
+    const valid = value => ["day", "night", "device"].includes(value);
+    const media = window.matchMedia("(prefers-color-scheme: dark)");
+    let preference = "device";
+    try {
+      const saved = localStorage.getItem(key);
+      if (valid(saved)) preference = saved;
+    } catch {
+      // Private browsing may deny storage; the current page still works.
+    }
+    const paint = () => {
+      const dark =
+        preference === "night" || (preference === "device" && media.matches);
+      document.documentElement.dataset.theme = dark ? "dark" : "light";
+      document.querySelectorAll("[data-theme-choice]").forEach(button => {
+        button.setAttribute(
+          "aria-pressed",
+          String(button.dataset.themeChoice === preference)
+        );
+      });
+    };
+    paint();
+    document.addEventListener("DOMContentLoaded", paint, { once: true });
+    media.addEventListener("change", paint);
+    document.addEventListener("doskvol:theme", event => {
+      if (!valid(event.detail)) return;
+      preference = event.detail;
+      try {
+        localStorage.setItem(key, preference);
+      } catch {
+        // Private browsing may deny storage; the current page still works.
+      }
+      paint();
+    });
+    window.addEventListener("storage", event => {
+      if (event.key !== key && event.key !== null) return;
+      preference = valid(event.newValue) ? event.newValue : "device";
+      paint();
+    });
+  })();
+</script><link rel="icon" type="image/svg+xml" href="/taslak/pr/34/favicon.svg"><meta name="robots" content="noindex, nofollow"><link rel="alternate" type="application/rss+xml" title="Doskvol Dedikoduları" href="/taslak/pr/34/rss.xml"><link rel="canonical" href="https://doskvol.ink/taslak/pr/34/tefrika/yedi-golgeler/1/"><meta name="description" content="Düşeş'in üst katında Carissa Kardera, Yedi Gölgeler'in ölü bir askerle başlayan işini yazmaya oturuyor: Askeriye'nin istediği bir numune, Çakıncılar Loncası'nın eski gözcü kulesi ve Doskvol semalarındaki ilk uçan araç."><meta property="og:site_name" content="Doskvol Dedikoduları"><meta property="og:locale" content="tr_TR"><meta property="og:type" content="article"><meta property="og:title" content="Çakıncı Kulesi I · Yedi Sandalye | Doskvol Dedikoduları"><meta property="og:description" content="Düşeş'in üst katında Carissa Kardera, Yedi Gölgeler'in ölü bir askerle başlayan işini yazmaya oturuyor: Askeriye'nin istediği bir numune, Çakıncılar Loncası'nın eski gözcü kulesi ve Doskvol semalarındaki ilk uçan araç."><meta property="og:url" content="https://doskvol.ink/taslak/pr/34/tefrika/yedi-golgeler/1/"><meta property="og:image" content="https://doskvol.ink/taslak/pr/34/_astro/cakinci-kulesi-1-askeri-hayalet.C8uF14BU_Z14xAg3.jpeg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content="Carissa’nın karşısında duran hayalet subayın solgun üniformasından duvar çizgileri görünüyor. Pirinç düğmeleri ışığı yakalıyor."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Çakıncı Kulesi I · Yedi Sandalye | Doskvol Dedikoduları"><meta name="twitter:description" content="Düşeş'in üst katında Carissa Kardera, Yedi Gölgeler'in ölü bir askerle başlayan işini yazmaya oturuyor: Askeriye'nin istediği bir numune, Çakıncılar Loncası'nın eski gözcü kulesi ve Doskvol semalarındaki ilk uçan araç."><meta name="twitter:image" content="https://doskvol.ink/taslak/pr/34/_astro/cakinci-kulesi-1-askeri-hayalet.C8uF14BU_Z14xAg3.jpeg"><meta name="twitter:image:alt" content="Carissa’nın karşısında duran hayalet subayın solgun üniformasından duvar çizgileri görünüyor. Pirinç düğmeleri ışığı yakalıyor."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet"><title>Çakıncı Kulesi I · Yedi Sandalye | Doskvol Dedikoduları</title><link rel="stylesheet" href="/taslak/pr/34/_astro/EditorialHead.BNlYm59f.css"></head><body><a class="reading-skip" href="#reading-content">Makaleye geç</a><div class="paper reading-paper"><script type="module">document.querySelectorAll(`[data-theme-choice]`).forEach(e=>{e.addEventListener(`click`,()=>{document.dispatchEvent(new CustomEvent(`doskvol:theme`,{detail:e.dataset.themeChoice}))})});</script><header class="masthead"><aside class="weather-theme" aria-label="Gazetenin hava durumu ve görünümü"><div class="weather-caption">Doskvol’da hava</div><div class="weather-choices" role="group" aria-label="Görünüm tercihi"><button type="button" data-theme-choice="day" aria-pressed="false" title="Kırık güneş — açık görünüm"><img src="/taslak/pr/34/weather-day.png" alt="" width="56" height="56" loading="eager"><span>Gündüz</span></button><button type="button" data-theme-choice="night" aria-pressed="false" title="Ay ve loş bacıları — koyu görünüm"><img src="/taslak/pr/34/weather-night.png" alt="" width="56" height="56" loading="eager"><span>Gece</span></button><button type="button" data-theme-choice="device" aria-pressed="true" title="Hayaletli hava — cihazın tercihini izle"><img src="/taslak/pr/34/weather-device.png" alt="" width="56" height="56" loading="eager"><span>Cihaz</span></button></div></aside><div class="masthead-title"><div class="eyebrow">Akoros’un bağımsız sesi · Doskvol</div><a class="masthead-name" href="/taslak/pr/34/sayi/005/">Doskvol Dedikoduları</a><div class="tagline">Duyduğunuza inanmayın. Duymadıklarınızdan korkun.</div></div></header><main id="reading-content"><header class="reading-heading"><div class="eyebrow">Yedi Gölgeler · Bölüm 1</div><h1>Çakıncı Kulesi I · Yedi Sandalye</h1><p class="reading-deck">Düşeş&#39;in üst katında Carissa Kardera, Yedi Gölgeler&#39;in ölü bir askerle başlayan işini yazmaya oturuyor: Askeriye&#39;nin istediği bir numune, Çakıncılar Loncası&#39;nın eski gözcü kulesi ve Doskvol semalarındaki ilk uçan araç.</p><div class="reading-meta"><span>Altıncı Sandalye</span><a href="/taslak/pr/34/takvim/">21 Kalivet 847</a><a href="/taslak/pr/34/sayi/">Sayı 005</a></div></header><article class="reading-copy" aria-label="Çakıncı Kulesi I · Yedi Sandalye"><h2 id="önsöz--yedi-sandalye">Önsöz — Yedi Sandalye</h2>
+<p>Talitha sandalyelerin ayaklarını tamir etmekten nefret ederdi. Meyhanede yapılacak işler arasında bundan daha fazla nefret ettiği bir şey varsa o da bir müşterinin, ayağı kırık sandalyeye oturduktan sonra bir bardak daha içkiyi bedavaya getirmeye çalışmasıydı. Bunun için bir keresinde adamın biriyle neredeyse kavga etmişti. Adam haklıydı, gerçi. Sandalyenin kırık olduğunu ikimiz de biliyorduk. Düşeş’in şefiydi Talitha Esrad; Severos’tan gelmişti. Babam Carro Kardera, çalışmayan, yatırım yapan küçük bir asilzade. Düşeş’i birkaç yıl önce almış, işletmesini de bize vermişti; daha düzenli bir hayata alışırız diye. Tayfayı tasvip etmediğini belli etmek için adımızı hiç kullanmaz, arkadaşların derdi.</p>
+<p>Önceki inimiz ifşa olduktan sonra Düşeş’in ofisine yerleştik. Babam ofisin anahtarını geri istemedi.</p>
+<p>Bizim masamızın etrafında yedi sandalye vardı.</p>
+<p>Pençe genellikle duvara sırtını verebileceği yere otururdu. Çakmak’ın yeri sobaya yakındı; ceplerinden çıkardığı birtakım şeyleri masanın üzerine dizmesine Talitha’nın itiraz etmediği tek yer orasıydı. İğne’nin sandalyesini diğerlerinden ayırmak kolaydı. Oturağında, nereden geldiğini hiçbir zaman öğrenemediğimiz, başparmak büyüklüğünde yeşil bir leke vardı. İğne sofrada da bütün yüzünü örten maskesini çıkarmazdı. Yemek yiyeceği zaman sandalyesini duvara çevirirdi. Talitha onun için lokmaları küçük keser, yemeğin suyunu ayrı bir kâseye koyardı. Bir keresinde Çakmak onun kâsesine uzandı. Talitha kaşığının sapıyla Çakmak’ın eline vurdu. Bir daha uzanmadı. Karga, kapıyı görebileceği bir yere oturmayı tercih ederdi. Yakut’la ben kalan yerleri paylaşırdık. Masanın üzerindeki azmarân yağı lambasının isi tavanda geniş, kahverengi bir halka bırakmıştı. Talitha lambanın camını temizletir ama tavandaki o lekeye kimseyi dokundurmazdı. Kış aylarında masanın tahtası nemden kabarır, bardakların altına katlanmış kâğıtlar koymak gerekirdi. Pençe’nin Talitha’ya verdiği sözlerin çoğu da o kâğıt parçalarına yazılabilecek cinsten şeylerdi; veresiye defterine geçmeye değmezlerdi.</p>
+<p>Yedinci sandalyeyi kaldırmayı hiç düşünmedik. Bunun sebebi hakkında sana güzel bir hikâye anlatabilirdim ama doğrusu, o zamanlar üzerinde durduğumuz bir mesele değildi. Düşeş’e yeterince uzun süre devam eden herkes, er ya da geç masamıza oturmak isteyen birilerini bulabileceğimizi düşünürdü. Talitha bazı geceler yedinci sandalyenin önüne de bir fincan bırakırdı. Fincanı toplarken içindekini öteki bardakların artıklarıyla karıştırmaz, ayrı dökerdi.</p>
+<p><img class="engraving-dark" alt="Talitha, Düşeş’te is halkası bırakmış bir yağ lambasının altında boş sandalyenin önüne fincan koyuyor." loading="lazy" decoding="async" width="1774" height="887" src="/taslak/pr/34/_astro/cakinci-kulesi-1-yedi-sandalye.B8MNpnIz_Z2g7u77.webp"></p>
+<p>Yedi Gölgeler adında bir tayfaydık ve hiçbir zaman yedi kişi olamadık. Bunu komik bulan tek kişinin Pençe olduğunu sanıyorum.</p>
+<p>Bir süredir geceleri burada, Düşeş’in üst katında yazıyorum. Aşağıda sandalyeler masaların üzerine ters çevrilmiş duruyor. Islak tahtanın ve dökülmüş içkinin kokusu merdiven boşluğundan yukarıya kadar geliyor. Yağmur yağdığında duvarın içinden su sesi duyuluyor; buraya yerleştiğimizden beri böyledir.</p>
+<p>Sana Çakıncı Kulesi’ne girdiğimiz geceyi anlatacağım.</p>
+<p>O gecenin bazı kısımlarında ben yoktum. Çakmak’ın anlattıklarına güvenmek zorundasın. Biraz da Pençe’ninkilere, ki bunun pek iyi bir fikir olmadığını onu tanıdıkça sen de anlayacaksın. İğne’nin hatırladıklarıysa kullandığı maddelerin miktarını göz önünde bulundurunca şaşırtıcı derecede ayrıntılıydı.</p>
+<p>Kendi hatırladıklarıma gelince, onların da tamamının bana ait olduğundan emin değilim. Neyse… Her şey ölü bir askerle başladı.</p>
+<h2 id="i-askerî-hayalet">I. Askerî Hayalet</h2>
+<p>Ona Apolet adını Pençe takmıştı.</p>
+<p><img class="engraving-dark" alt="Carissa’nın karşısında duran hayalet subayın solgun üniformasından duvar çizgileri görünüyor. Pirinç düğmeleri ışığı yakalıyor." loading="lazy" decoding="async" width="1774" height="887" src="/taslak/pr/34/_astro/cakinci-kulesi-1-askeri-hayalet.C8uF14BU_Z291V9q.webp"></p>
+<p>Gerçek adını bilmiyorduk. Hangi alayda görev yaptığını, ne zaman öldüğünü veya hayattayken nasıl bir adam olduğunu da bilmiyorduk. Üzerinde bir subay üniforması vardı. Üniformanın omuzlarındaki işaretleri tanıyabilecek kadar askerî eğitim görmemiştim ama düğmeleri dikkatimi çekmişti. Pirinçten yapılmışlardı ve üzerlerindeki kabartmaları, bulunduğumuz yerin kötü aydınlatmasına rağmen seçebiliyordum.</p>
+<p>Bir ölünün üniformasının bu kadar temiz olması tuhafıma gitmişti.</p>
+<p>Apolet’le tanışmamızdan önce Askeriye’yle aramız pek iyi değildi. Daha doğrusu, Askeriye’nin bizimle arası iyi değildi. Biz onların varlığını mümkün olduğunca unutmaya çalışıyorduk.</p>
+<p>Bir Mavi Urbalı öldürülmüştü. Kargaşanın ortasında işlenen, Doskvol’de birkaç günlük konuşmanın ardından unutulabilecek türden bir cinayetti bu. Katilin bir asker olduğu ortaya çıkmasaydı muhtemelen öyle de olurdu. Askeriye kendi adamını korudu. Önce konuşmaya hevesli olan tanıklar birkaç gün içinde ağızlarını kapadılar. İçlerinden biri olay sırasında orada bulunmadığını söylemeye başlamıştı. Diğeri ise sorulan her soruya çocuklarının geçimini sağlamak zorunda olduğunu hatırlatarak cevap veriyordu. Mavi Urbalıların aradığı bazı kayıtlar yerlerinde bulunamadı. Meyhanelerde herkes katilin kim olduğunu biliyordu ama karakollarda aynı adamdan haberdar olan tek bir kişi bile yoktu. Pençe, o günlerde kiminle konuşulması gerektiğini belirlemek için epeyce taban eskitti. Sonunda askerin ortaya çıkarılmasına yardım ettik.</p>
+<p>Bunun karşılığında Mavi Urbalılar bize bir süre eskisinden daha az kötü davrandılar. Askeriye ise adımızı öğrendi. Apolet’le o günlerin birinde karşılaştım.</p>
+<p>Ölülerle konuşmaya alışkındım. Yaşayanlardan daha kolay anlaştığım ölüler bile olmuştu. Çoğu, öldüğünü kabul etmekte zorlanır. Bazıları öldüğünü bilir ama neden hâlâ burada olduğunu anlayamaz. Kendilerine yardım etmeni isterler, sonra yardım etmek için yaptığın şey yüzünden senden nefret ederler.</p>
+<p>Apolet bunlardan hiçbirine benzemiyordu. Ölü olduğunu biliyordu. Nerede bulunduğunu biliyordu. Kendisine verilmiş bir görevi vardı ve bunu yerine getiriyordu. Bir sonraki görevinin ne olacağını da muhtemelen biliyordu.</p>
+<p>Onunla konuşurken gözlerim sürekli ellerine kayıyordu. Sol elini arkasında tutuyor, sağ elinin başparmağını kemerine geçiriyordu. Bir subayın, karşısındaki insanı dinlerken yaptığı sıradan bir hareketti bu. Bana bir an için babamı hatırlattı. Evimize gelen konukları salonda böyle, ayakta ve sabırsızlıkla dinlerdi.</p>
+<p>Sonra adamın artık elleri olmadığını düşündüm.</p>
+<p>Askeriye’nin ölüleri kullandığını o gün öğrendim. Birtakım karanlık işlere karıştıklarını hepimiz tahmin ederdik elbette. Ancak bir insanın ölümünden sonra da hizmet etmeye devam etmesi farklı bir şeydi.</p>
+<p>Apolet’e bunu kendi isteğiyle yapıp yapmadığını sordum. Sorumu duymamış gibi davrandı. Tekrar sormadım. Ceketinin en üstteki düğmesine baktım. Üzerinde tek bir kararma yoktu.</p>
+<blockquote>
+<p>Ölü bir askerin düğmelerini kim parlatır?</p>
+</blockquote>
+<p>Ayrılmadan önce bana uzun uzun baktı.</p>
+<p class="dialogue">— Sizi unutmayacağım, dedi.</p>
+<p>O sıralar gençtim. Bunun iyi bir şey olabileceğini düşünmüştüm. Hâlâ gencim.</p>
+<h2 id="ii-teklif">II. Teklif</h2>
+<p>Apolet’i tekrar gördüğüm gece Talitha tezgâhın üstünde ertesi günün hamurunu yoğuruyordu.</p>
+<p>Düşeş’i kapatmış, salonda oturuyorduk. Son müşteri, parasını ertesi gün getireceğine dair hepimizin daha önce duyduğu birtakım güvenceler vererek çıkmıştı. Çakmak masanın altında kaybettiği bir vidayı arıyor, İğne ise tabağındaki son ekmek parçasıyla yağlı bir sosun kalıntılarını sıyırıyordu. Sandalyesini duvara çevirmiş, maskesinin alt kenarını bir parmağıyla kaldırmıştı. Talitha o akşam sosa ne kattıysa Çakmak iki lokmadan sonra su istemişti. İğne’nin tabağında ise sostan iz kalmamıştı. Sokağa bakan pencerenin önündeki lambayı henüz söndürmemiştik. Camın öteki tarafından, gece vardiyasından çıkan işçilerin çivili ayakkabılarının taşlara vurduğunu duyabiliyorduk. İğne, her seferinde bir şekilde masada bırakmayı başardığı küçük şişelerinden birini ekmek tabağının yanına koymuştu. Talitha gelip şişeyi iki parmağıyla kaldırdı, İğne’nin önüne bıraktı.</p>
+<p class="dialogue">— Masada istemiyorum.</p>
+<p>Sonra hamurunun başına döndü.</p>
+<p>Lambaların alevleri aynı anda yana eğildi.</p>
+<p>Talitha başını kaldırmadan yanındaki boş fincanı ters çevirdi.</p>
+<p class="dialogue">— Şu kapıyı düzgün kapatmayı bir türlü öğrenemediniz.</p>
+<p>Kapıya baktım. Kapalıydı.</p>
+<p>Apolet pencerenin yanında duruyordu. Üniforması bıraktığım zamanki kadar temizdi.</p>
+<p><img class="engraving-dark" alt="Apolet buz tutmuş pencerenin ötesinde beliriyor. Talitha fincanı ters çevirirken İğne yüzünü başlığıyla gizleyip lokmasını ağzına götürüyor. Maskesi masada." loading="lazy" decoding="async" width="1774" height="887" src="/taslak/pr/34/_astro/cakinci-kulesi-1-teklif.YTwBOu33_9egF5.webp"></p>
+<p>Beni selamladıktan sonra doğrudan konuya girdi. Askeriye bizimle çalışmak istiyordu.</p>
+<p>Bunu Pençe’ye söylediğimde önce güldü. Sonra yüzüme baktı.</p>
+<p class="dialogue">— Şaka yapmıyorsun.</p>
+<p class="dialogue dialogue-even">— Hayır.</p>
+<p class="dialogue">— Güzel. Çünkü pek komik değildi.</p>
+<p>Çakıncılar Loncası’nın, Nizamhane Üniversitesi kampüsündeki tesislerinde yeni bir madde üzerinde çalıştığı söyleniyordu. Üçlü rafine elektroplazm. İsmini ilk duyduğumda İğne’ye baktım. Ekmeğini çiğnemeyi bırakmıştı. Maskesinin alt kenarını indirip sandalyesini bize doğru çevirdi.</p>
+<p>Apolet, Askeriye’nin bu maddenin bir numunesini istediğini söyledi. Maddenin silah olarak kullanılma ihtimalini araştıracaklardı. Lonca ise başka bir amaç güdüyordu. Daha verimli, daha güçlü bir enerji kaynağı geliştirmek istiyorlardı.</p>
+<p class="dialogue">— Yani hırsızlık, dedi Çakmak.</p>
+<p class="dialogue dialogue-even">— Sanayi casusluğu, dedim.</p>
+<p class="dialogue">— Hırsızlığın üniversiteye gitmiş hâli.</p>
+<p>Pençe elini kaldırdı.</p>
+<p class="dialogue">— Ne kadar?</p>
+<p>Apolet’in söylediği miktarı aktardığımda Çakmak masanın altından çıktı, İğne tabağını bıraktı ve Pençe oturduğu yerde doğruldu.</p>
+<p>İyi paraydı. Üstelik iş başarıyla tamamlanırsa Askeriye’yle aramızdaki husumetin giderilmesi için bir fırsat doğacaktı. Apolet bunu kesin bir söz olarak vermedi. Pençe ise kesin bir söz almak konusunda ısrarcıydı.</p>
+<p>Onların arasında gidip gelen bir konuşmayı aktarmak zorunda kaldım. Pençe’nin her cümlesini Apolet’e, Apolet’in her cevabını Pençe’ye. Bir noktada Pençe şöyle dedi:</p>
+<p class="dialogue">— Söyle şu ölü üniformalıya, kendi adamlarının yapmaya götünün yemediği işi biz yapacaksak biraz daha cömert olsunlar.</p>
+<p>Apolet’e daha yüksek bir ödeme beklediğimizi söyledim. Pençe yüzüme baktı.</p>
+<p class="dialogue">— Aynen öyle mi söyledin?</p>
+<p class="dialogue dialogue-even">— Aynen öyle söyledim.</p>
+<p>Apolet’in yüzünde bir değişiklik olmadı. O zamana kadar Pençe’nin bilmediği bir şeyi ben biliyordum. Ölülerin bazıları, kendileriyle konuşmadığın zamanlarda da seni dinleyebilir.</p>
+<p class="dialogue">— Söyle, numuneyi alacağız. Adınız hiçbir yere karışmayacak. Söz veriyorum. Ama şu eski meseleyi kapatacaklar.</p>
+<p>Çakmak ağzını açtı. Pençe elini kaldırarak onu susturdu.</p>
+<p>Söylediklerini bu kez olduğu gibi aktardım. Apolet başını hafifçe eğdi. Pençe’nin verdiği sözü bir yere kaydetmiş olsaydı da aynı hareketi yapardı.</p>
+<p>İşin ayrıntılarını kararlaştırdık. Numuneyi alacak, Askeriye’ye teslim edecektik. Lonca, Askeriye’nin işin içinde olduğunu öğrenmeyecekti.</p>
+<p>Apolet gitmeden önce İğne uzun zamandır sormak istediği bir soruyu nihayet sordu.</p>
+<p class="dialogue">— Ne kadar saflaştırmışlar?</p>
+<p>Soruyu ilettim. Apolet bilmediğini söyledi.</p>
+<p>İğne’nin iki elini masanın üzerine koyuşunu gördüğümde, bize hiç para teklif edilmemiş olsaydı bile onu o laboratuvara girmekten alıkoyamayacağımızı düşündüm. Parmaklarından biri, masada olmayan bir şeyi ölçer gibi başparmağından uzaklaşıp tekrar yaklaştı.</p>
+<h2 id="iii-sabahlamalar">III. Sabahlamalar</h2>
+<p>İşten önceki geceyi meyhanede geçirmedim.</p>
+<p>Nerede olduğumu söylemek bu hikâyenin anlaşılması için gerekli değil. Bir zamanlar gerekli olduğunu düşünürdüm. Hatta yazmaya başladığımda o gece yaptıklarımı ayrıntılarıyla anlatan iki sayfa yazmıştım. Sonra onları yaktım.</p>
+<p>Sabaha karşı meyhaneye döndüğümde İğne masada uyuyordu. Maskesinin kenarı kâğıtların üzerine dayanmıştı. Her nefes verişinde maskenin altından çıkan hava kâğıtlardan birinin köşesini havalandırıyordu. Çakmak’ın önünde bakır borular, iki küçük hazne, yaylar ve bir türlü anlam veremediğim birtakım metal parçalar duruyordu. Parmaklarından birinin etrafına kirli bir bez sarmıştı. Elindeki, üzerinde birbirine geçmeli üç halka bulunan garip nesneyi Ojak’tan aldığını söyledi. Gecepazarı’ndan gelmişti. Ne işe yaradığını henüz çözememişti ama onu hazırladığı düzeneğin bir tarafına takmak için epeyce uğraşmış görünüyordu. Pençe, iki sandalyeyi birleştirip üzerine uzanmıştı. Masadaki mumların hepsi diplerine kadar yanmış, birinden akan mum İğne’nin kâğıtlarına yapışmıştı.</p>
+<p><img class="engraving-dark" alt="İğne maskesiyle kule planlarına yaslanıp uyuyor. Yanında Çakmak üç halkalı bir parçayı tutuyor. Arkada Pençe iki sandalyeye uzanmış." loading="lazy" decoding="async" width="1774" height="887" src="/taslak/pr/34/_astro/cakinci-kulesi-1-sabahlamalar.DnMzpQHG_1gKVSo.webp"></p>
+<p class="dialogue">— Günaydın, dedim.</p>
+<p>Çakmak bana baktı.</p>
+<p class="dialogue">— Öyle mi olmuş?</p>
+<p>Karga’nın sandalyesinin üzerinde katlanmış küçük bir not vardı. Açtım.</p>
+<p><em>Ironhook tarafındayım. Sormayın. — Karga</em></p>
+<p>Kâğıdı tekrar katlayıp yerine bıraktım. Masanın üzerindeki yapışmış kâğıtlardan birini kaldırmaya çalışırken İğne uyandı.</p>
+<p class="dialogue">— Oraya dokunma.</p>
+<p class="dialogue dialogue-even">— Günaydın sana da.</p>
+<p class="dialogue">— Orası üçüncü kat.</p>
+<p>Kâğıdı bana doğru çevirdi. Bunlar Çakıncılar Loncası’nın binasına ait planlardı. İğne onları, eskiden çakıncı olan ve o sıralar zihinbazlıkla uğraşan arkadaşı Veldren’den çalmıştı. Neredeyse yakalanmış. Bana anlattığına göre kâğıtları almak üzereyken Veldren uykusunda dönmüş ve onun adını söylemişti. İğne olduğu yerde kalakalmış. Veldren bir süre daha anlaşılmaz şeyler mırıldanmış, sonra yeniden horlamaya başlamıştı.</p>
+<p class="dialogue">— Belki rüyasında seni görüyordu, dedim.</p>
+<p class="dialogue dialogue-even">— Umarım beni giyinik görüyordur.</p>
+<p>Omuzları sarsıldı; maskenin arkasından boğuk bir gülüş geldi. Ardından esnedi ve başını tekrar masaya koydu.</p>
+<p>Pençe’yle birlikte bütün gece planları incelemişlerdi. Birkaç farklı güzergâh ezberlemeyi ummuşlar ama ancak birini akıllarında tutabilmişlerdi. Her katta bir nöbetçi odası bulunuyor, odalar binanın içinde dolaşan ses borularıyla birbirlerine ve bir nöbet merkezine bağlanıyordu. Muhafızların belli aralıklarla asayiş raporu verdiğini öğrenmişlerdi ancak bunun ne zaman yapıldığını gösteren bir kayıt bulamamışlardı. Pençe, bir nöbetçi odasını etkisiz hâle getirmemiz durumunda diğerlerinin bir süre sonra bir terslik olduğunu anlayacağını söyledi.</p>
+<p class="dialogue">— Raporu biz veririz.</p>
+<p class="dialogue dialogue-even">— Saatini bilmiyoruz, dedi İğne, başını kaldırmadan.</p>
+<p class="dialogue">— Öğreniriz.</p>
+<p>Bütün gece uyanık kalmış insanların kararlarına ilişkin söyleyebileceğim çok şey var. O zamanlar birçoğuna ben de katıldığım için söylemeyeceğim.</p>
+<p>Çakmak’ın üzerinde çalıştığı düzenek, sessizlik iksiriyle körgözü kokteylini püskürtmek için hazırlanmıştı. Bir arada kullanıldıklarında içerideki insanların hem görmesini hem de yardım istemesini engelleyeceklerdi.</p>
+<p class="dialogue">— Denedin mi? diye sordum.</p>
+<p class="dialogue dialogue-even">— Neyi?</p>
+<p class="dialogue">— Çalışıp çalışmadığını.</p>
+<p class="dialogue dialogue-even">— Şimdi denememi ister misin?</p>
+<p class="dialogue">— Hayır.</p>
+<p class="dialogue dialogue-even">— O zaman çalışıyor.</p>
+<p>Yakut’un karagörü gözlüğünü de almıştı. Ödünç aldığını söylüyordu. Yakut o sırada Ironhook’taydı ve bu ödünç verme meselesinde fikrini belirtme şansına sahip değildi.</p>
+<p>Yakut’un Ironhook’ta ne aradığını merak ediyorsan şimdilik merak etmeye devam et. O hikâyeyi anlatmaya niyetim yok.</p>
+<p>İğne ayağa kalkıp bandolyerindeki küçük şişeleri kontrol etti. Her birimize düşük dozda Kıvılcım verecekti. Bunun sayesinde karagörü gözlüğünü takan biri, karanlıkta bizim elektrik alanlarımızı başkalarınınkinden ayırabilecekti. Şişeleri çıkarırken parmakları, içinde renksiz bir sıvı bulunan ve üzerinde tanımadığım işaretler bulunan bir şişenin üzerinden atladı.</p>
+<p class="dialogue">— Fazla içmeyin, dedi. Düşük doz yeterli.</p>
+<p>Şişenin içindekini içtiğimde dilimde metalik bir tat kaldı. Sanki dişlerimin arasında eski bir sikke tutmuşum gibi. Birkaç saniye sonra saç diplerim karıncalanmaya başladı.</p>
+<p class="dialogue">— Bundan daha önce kullandın mı? diye sordum İğne’ye.</p>
+<p class="dialogue dialogue-even">— Hangisinden?</p>
+<p class="dialogue">— Bundan.</p>
+<p class="dialogue dialogue-even">— Elbette.</p>
+<p class="dialogue">— Ne kadar?</p>
+<p class="dialogue dialogue-even">— Carissa, gerçekten uyumam gerekiyor.</p>
+<p>Kendi şişesinin dibinde kalan sıvıyı da içti. Bize sırtını dönüp maskesinin çenesini kaldırmıştı; şişeyi indirdiğinde maske yeniden yerindeydi.</p>
+<p>Masaya oturup parmak uçlarımdaki hissin geçmesini bekledim. Sağ elimin küçük parmağı istemsizce seğirdi.</p>
+<p>Tanıdık.</p>
+<p>Başımı kaldırdım. İğne yeniden uyumuştu. Pençe’nin burnundan hafif bir ıslık sesi geliyordu. Çakmak, eğri bir metal parçasını penseyle düzeltmeye çalışıyordu.</p>
+<p>Talitha mutfaktan çıkıp masaya baktı. Masadaki kâğıtları kaldırmamız için parmağıyla boş bir köşeyi gösterdi.</p>
+<p class="dialogue">— Yiyin.</p>
+<p>Geceyi nerede geçirdiğimi sormadı. Annem Wylma olsaydı daha ilk sorusuna cevap veremeden başıma geldiğini düşündüğü şeyleri dinlemeye başlardım; abim Wylard ise önce bağırır, sonra beni eve götürmenin bir yolunu bulurdu. Babam sormazdı; soru sormak yerine çözüm verirdi. Düşeş de onlardan biriydi. Talitha tabağımı önüme koyup soğumadan yemem için masaya iki kez vurdu, ardından İğne’nin kâsesinin yanına kısa bir kamış bıraktı.</p>
+<h2 id="iv-gemi">IV. Gemi</h2>
+<p>Öğleden sonra yağmur başladı. İlk başta Doskvol’ün alışıldık yağmurlarından biriydi; insanlar yakalarını kaldırarak işlerine devam ediyor, dükkân sahipleri kapı önündeki mallarını biraz daha içeri çekiyordu. Sonra rüzgâr çıktı. Çatılardaki gevşek metal levhalar oynamaya, pencereler titremeye başladı. Sokaklardaki elektroplazm lambalarının bazıları sönüp yeniden yanıyor, camlarının arkasında birikmiş su damlacıkları ışıkla birlikte titreşiyordu. Kanallardan yükselen, çürümüş yosunla makine yağının birbirine karıştığı o tanıdık koku, rüzgârın estiği yönde bütün sokakları doldurdu. Bir kadın, uçup giden şapkasının arkasından birkaç adım koştuktan sonra vazgeçip çocuğunun elini tuttu. Akşama doğru dışarıda işi olanların çoğu yüzünü yere eğmişti.</p>
+<p>Askeriye bizim için bir hava gemisi ayarlamıştı.</p>
+<p>O güne kadar Doskvol semalarında uçmuş bir araç yoktu. Bize ayrılan gemiyi gördüğümüzde önce bunun nasıl havalanacağını, ardından da havalanırsa nasıl geri ineceğimizi sorduk. İkinci soruya cevap veren asker birincisine cevap veren kadar istekli değildi. İçerideki ahşap döşemeler henüz aşınmamıştı. Bazı metal yüzeyler, üzerlerindeki koruyucu yağ tabakası yüzünden dokunduğunuzda parmaklarınızı kirletiyordu. Bir asker bir kolu çevirmeye başladı; yanındaki adam aceleyle elini tuttu ve subayın duymayacağı bir sesle bir şey söyledi. Çakmak o ikisini bir süre izledi.</p>
+<p>Yerden kesildiğimizde önce geminin değil, döşemenin aşağı doğru hareket ettiğini sandım. Midem göğsüme doğru çıktı; pencerenin alt kenarından görünen bir baca yavaşça aşağı kaydı, ardından bacanın ait olduğu çatının tamamı ortaya çıktı. Bir süre boyunca gözümü o çatıdan ayıramadım. Böyle bir çatıya aşağıdan binlerce kez bakmıştım ama üzerinde birikmiş suyun, kırılmış kiremitlerin arasından nasıl aktığını hiç görmemiştim. Sokaklar inceldikçe evlerin birbirlerine ne kadar yakın olduğunu fark ettim. Bir kanalı izleyerek Kardera evinin çatısını bulmaya çalıştım. Bildiğim sokakların hiçbirini tanıyamadım. İğne maskesini pencereye dayamıştı; avuçları camın üzerindeydi. Pençe ise sanki her gün havalanıyormuş gibi karşımızda oturuyor, dizinin yanındaki metal tutamağı ceketinin altında sımsıkı kavrıyordu.</p>
+<p><img class="engraving-dark" alt="İğne maskesini ve avuçlarını hava gemisinin camına dayıyor. Aşağıda yağmurlu çatılar görünürken Pençe koltuğunun yanındaki metal tutamağı kavrıyor." loading="lazy" decoding="async" width="1774" height="887" src="/taslak/pr/34/_astro/cakinci-kulesi-1-gemi.D8cQnUh1_xGbmM.webp"></p>
+<p>Çakmak gemiyi pek beğenmişti ama bunu kabul etmek yerine bağlantı noktalarındaki kusurları göstermeye başladı.</p>
+<p class="dialogue">— Şu parçayı görüyor musun?</p>
+<p class="dialogue dialogue-even">— Görüyorum.</p>
+<p class="dialogue">— Onu ben öyle yapmazdım.</p>
+<p>Bunu yolculuk boyunca birkaç defa daha söyledi.</p>
+<p>Bizi kuleye bırakacak askerlerden biri oldukça gençti. Yağmurdan ıslanmış saçları alnına yapışmıştı. Bizimle göz göze gelmekten kaçınıyordu. Bir ip yumağını toplarken ellerinin titrediğini fark ettim. Arada geminin öbür ucundaki subaya bakıyor, sonra yaptığı işe dönüyordu. İğne’ye ipi uzatırken maskesinin göz deliklerine baktı; göz akı olmayan kapkara gözlerle karşılaşınca ip yumağını yere düşürdü.</p>
+<p>O subayın yakınında Apolet’in varlığını hissettim. Onu görmedim. Yine de oradaydı. Geminin o bölümüne yaklaştığımda göğsümde, nefes alırken bile geçmeyen küçük bir ağırlık oluşuyordu. Subayın ceketindeki düğmeleri incelemeye çalıştım. Gemi sallandıkça üzerlerine düşen ışık değişiyordu. Birinin kenarında küçük, koyu renkli bir leke gördüm. Adam döndüğünde leke ortadan kayboldu.</p>
+<p>Çakıncılar Loncası’nın binası eski bir gözcü kulesiydi. Nizamhane Üniversitesi’nin kampüsü içinde yükseliyordu. Çatısına, yıldırımları çeken büyük bir düzenek yerleştirilmişti. Fırtınalı havalarda çatıda nöbetçi bulunmazdı.</p>
+<p>Bütün planımızın en güzel tarafı buydu. En kötü tarafı ise nöbetçilerin orada bulunmamak için gayet iyi bir sebeplerinin olmasıydı.</p>
+<p class="dialogue">— Bir şey olmayacak, söz, dedi Pençe.</p>
+<p>Çakmak aşağı baktı.</p>
+<p class="dialogue">— Senin sözünün yıldırımla bir anlaşması var mı?</p>
+<p>Gemi kulenin üzerine geldiğinde genç asker kapıyı açtı. İçeri dolan rüzgâr İğne’nin ceketini şişirdi. Pençe küfretti. Çakmak başını dışarı uzattıktan hemen sonra geri çekti.</p>
+<p class="dialogue">— Pekâlâ. Bu biraz yüksekmiş.</p>
+<p>İpler aşağı sarkıtıldı. Kulenin çatısını her yıldırım parladığında birkaç saniyeliğine görebiliyorduk: ıslak taşlar, metal çıkıntılar ve ortada yukarıya doğru uzanan yıldırım düzeneği.</p>
+<p>Pençe önce indi. Ardından İğne ve Çakmak. Benim sıram geldiğinde genç asker ipin diğer ucunu kontrol etti.</p>
+<p class="dialogue">— Sıkı tutunun, dedi.</p>
+<p>Ona teşekkür ettim. Bu, hayatım boyunca bir askerden aldığım en faydalı tavsiye olabilir.</p>
+<p>Rüzgâr beni duvara doğru savurdu. İpi kavrayan avuçlarım yanmaya başladı. Ayaklarım çatının taşlarına değdiğinde dizlerim istemsizce büküldü. Yukarı baktım. İpler çekiliyordu. Hava gemisi fırtınanın içinde ağır ağır uzaklaştı ve bir süre sonra gözden kayboldu.</p>
+<p>Aşağıdaki sokaklarda yağmurdan korunmak için başlarını eğmiş insanları düşündüm. Doskvol’ün ilk uçan aracı üzerlerinden geçerken bizim görebildiğimiz hiç kimse başını kaldırmamıştı.</p>
+<p>Ancak kulenin çıkardığı sesi duyabiliyordum. Dişlerimin arasından geliyormuş gibi hissettiğim, ince ve kesintisiz bir vızıltıydı.</p><footer class="byline">— Altıncı Sandalye</footer></article><nav class="reading-ending reading-chapters" aria-label="Tefrika bölümleri"><div><span class="eyebrow">Önceki bölüm</span><p>Serinin ilk bölümü</p></div><div><span class="eyebrow">Sonraki bölüm</span><p>Sonraki bölüm henüz yayımlanmadı.</p></div></nav><div class="reading-return"><a href="/taslak/pr/34/sayi/005/">← Sayı 005</a><a href="#reading-content">Makalenin başına ↑</a></div></main><footer>Doskvol Dedikoduları · Duyduğunuza inanmayın. Duymadıklarınızdan korkun.</footer></div></body></html>
