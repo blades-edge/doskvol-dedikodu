@@ -1,0 +1,73 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script data-goatcounter="https://doskvol.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script><script>
+  (() => {
+    const key = "doskvol-appearance";
+    const valid = value => ["day", "night", "device"].includes(value);
+    const media = window.matchMedia("(prefers-color-scheme: dark)");
+    let preference = "device";
+    try {
+      const saved = localStorage.getItem(key);
+      if (valid(saved)) preference = saved;
+    } catch {
+      // Private browsing may deny storage; the current page still works.
+    }
+    const paint = () => {
+      const dark =
+        preference === "night" || (preference === "device" && media.matches);
+      document.documentElement.dataset.theme = dark ? "dark" : "light";
+      document.querySelectorAll("[data-theme-choice]").forEach(button => {
+        button.setAttribute(
+          "aria-pressed",
+          String(button.dataset.themeChoice === preference)
+        );
+      });
+    };
+    paint();
+    document.addEventListener("DOMContentLoaded", paint, { once: true });
+    media.addEventListener("change", paint);
+    document.addEventListener("doskvol:theme", event => {
+      if (!valid(event.detail)) return;
+      preference = event.detail;
+      try {
+        localStorage.setItem(key, preference);
+      } catch {
+        // Private browsing may deny storage; the current page still works.
+      }
+      paint();
+    });
+    window.addEventListener("storage", event => {
+      if (event.key !== key && event.key !== null) return;
+      preference = valid(event.newValue) ? event.newValue : "device";
+      paint();
+    });
+  })();
+</script><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="alternate" type="application/rss+xml" title="Doskvol Dedikoduları" href="/rss.xml"><link rel="canonical" href="https://doskvol.ink/makale/bir-sayinin-gecesi/"><meta name="description" content="Yazıların tesliminden sabah dağıtımına kadar, bir sayının gecesi."><meta property="og:site_name" content="Doskvol Dedikoduları"><meta property="og:locale" content="tr_TR"><meta property="og:type" content="article"><meta property="og:title" content="Bir sayının gecesi | Doskvol Dedikoduları"><meta property="og:description" content="Yazıların tesliminden sabah dağıtımına kadar, bir sayının gecesi."><meta property="og:url" content="https://doskvol.ink/makale/bir-sayinin-gecesi/"><meta property="og:image" content="https://doskvol.ink/_astro/bir-sayinin-gecesi.8_LFtmXw_D0GUA.jpeg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content="Gece matbaanın önünde çocuklar sırada bekliyor. Eşikte bir çocuk gazeteleri sayarken ön plandaki küçük çocuk kucağında iple bağlı bir balyayla soluklanıyor."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Bir sayının gecesi | Doskvol Dedikoduları"><meta name="twitter:description" content="Yazıların tesliminden sabah dağıtımına kadar, bir sayının gecesi."><meta name="twitter:image" content="https://doskvol.ink/_astro/bir-sayinin-gecesi.8_LFtmXw_D0GUA.jpeg"><meta name="twitter:image:alt" content="Gece matbaanın önünde çocuklar sırada bekliyor. Eşikte bir çocuk gazeteleri sayarken ön plandaki küçük çocuk kucağında iple bağlı bir balyayla soluklanıyor."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet"><title>Bir sayının gecesi | Doskvol Dedikoduları</title><link rel="stylesheet" href="/_astro/EditorialHead.BNlYm59f.css"></head><body><a class="reading-skip" href="#reading-content">Makaleye geç</a><div class="paper reading-paper"><script type="module">document.querySelectorAll(`[data-theme-choice]`).forEach(e=>{e.addEventListener(`click`,()=>{document.dispatchEvent(new CustomEvent(`doskvol:theme`,{detail:e.dataset.themeChoice}))})});</script><header class="masthead"><aside class="weather-theme" aria-label="Gazetenin hava durumu ve görünümü"><div class="weather-caption">Doskvol’da hava</div><div class="weather-choices" role="group" aria-label="Görünüm tercihi"><button type="button" data-theme-choice="day" aria-pressed="false" title="Kırık güneş — açık görünüm"><img src="/weather-day.png" alt="" width="56" height="56" loading="eager"><span>Gündüz</span></button><button type="button" data-theme-choice="night" aria-pressed="false" title="Ay ve loş bacıları — koyu görünüm"><img src="/weather-night.png" alt="" width="56" height="56" loading="eager"><span>Gece</span></button><button type="button" data-theme-choice="device" aria-pressed="true" title="Hayaletli hava — cihazın tercihini izle"><img src="/weather-device.png" alt="" width="56" height="56" loading="eager"><span>Cihaz</span></button></div></aside><div class="masthead-title"><div class="eyebrow">Akoros’un bağımsız sesi · Doskvol</div><a class="masthead-name" href="/sayi/006/">Doskvol Dedikoduları</a><div class="tagline">Duyduğunuza inanmayın. Duymadıklarınızdan korkun.</div></div></header><main id="reading-content"><header class="reading-heading"><div class="eyebrow">Haberler</div><h1>Bir sayının gecesi</h1><p class="reading-deck">Yazıların tesliminden sabah dağıtımına kadar, bir sayının gecesi.</p><div class="reading-meta"><span>Pell Ashby</span><a href="/takvim/">28 Kalivet 847</a><a href="/sayi/">Sayı 006</a></div></header><figure class="reading-figure"><img src="/_astro/bir-sayinin-gecesi.8_LFtmXw_1zWegi.webp" srcset="/_astro/bir-sayinin-gecesi.8_LFtmXw_yHdb7.webp 480w, /_astro/bir-sayinin-gecesi.8_LFtmXw_1TgAEd.webp 960w, /_astro/bir-sayinin-gecesi.8_LFtmXw_28KCmw.webp 1440w" alt="Gece matbaanın önünde çocuklar sırada bekliyor. Eşikte bir çocuk gazeteleri sayarken ön plandaki küçük çocuk kucağında iple bağlı bir balyayla soluklanıyor." sizes="(max-width: 32rem) calc(100vw - 1.5rem), calc(92vw - 1rem)" loading="lazy" decoding="async" width="1774" height="887" class="editorial-engraving engraving-dark"><figcaption class="caption">Zincir vaktinde dağıtıcı çocuklar matbaanın kapısında toplandı.</figcaption></figure><article class="reading-copy" aria-label="Bir sayının gecesi"><p>Okurlarımızdan bazıları Doskvol Dedikoduları’nın nasıl hazırlandığını merak ediyor.</p>
+<p>Her şey Yazı İşleri’nde başlıyor. Oraya baskı gününün beşinci saatinde vardım.</p>
+<p>Burada yirmi bir kişi çalışıyor. Gelen yazılar teslim alınıyor, okunuyor ve hangi sayfada yayımlanacaklarına karar veriliyor. Masaların üzerinde tamamlanmış haberler, düzeltilmeyi bekleyen metinler ve henüz açılmamış zarflar bulunuyor. Kapıya en yakın masadaki kadın her zarfı açmadan önce ışığa tutuyor. Bazı yazılar birkaç kez geri dönüyor. Aynı sayfanın farklı zamanlarda hazırlanmış nüshalarını birbirinden ayırmak için üzerlerine işaret konuluyor.</p>
+<p>Gazetemizin yedi kadrolu muhabiri var. Bunun dışında dışarıdan yazı gönderen pek çok kişi bulunuyor. Kimi yazısını kendisi getiriyor, kimi bir kurye gönderiyor. Zarflarla ulaşan yazılar da var. Teslim edilen metinler önce Yazı İşleri’ne götürülüyor. Burada hangi bölüme ait oldukları belirleniyor.</p>
+<p>Yazı İşleri’nden sonra gravürcülerin bulunduğu odaya geçtim.</p>
+<p>Üç gravürcü çalışıyor. Masalarında kesici aletler, çizimler, büyüteçler ve çeşitli boylarda kalemler vardı. En yaşlıları, büyüteci gözüne yaklaştırmadan tek bir çizgi bile çekmiyor. Resimler önce hazırlanıyor, ardından basılabilecek kalıplara aktarılıyor. Bir çizimdeki en küçük çizginin bile baskıda nasıl çıkacağına dikkat ediliyor.</p>
+<p>Gravürcülerden birinin masasında yeni bir kalem kutusu gördüm. Kutunun üzerindeki kâğıt bant henüz çıkarılmamıştı. Hemen yanında kullanılan kalemlerin bulunduğu açık bir kap vardı. Gravürcü, çalışmasını bitirince onları tek tek yerlerine koydu.</p>
+<p>Bir sonraki durağım dizgihaneydi.</p>
+<p>Dizgihanede on iki kişi çalışıyor. Çoğu, önündeki harflerle uğraşırken konuşmuyor. Harfler küçük bölmelerden alınıp satır satır yerleştiriliyor. Baskıda doğru okunabilmeleri için tersten dizilmeleri gerekiyor.</p>
+<p>İlk bakışta bir satırı okumak güç. Dizgicilerse hangi harfin nerede durduğunu biliyor. Bir harf yanlış yerleştirildiğinde satırın bir kısmı sökülüp yeniden hazırlanıyor.</p>
+<p>Bir sayfanın dizilmesini başından sonuna kadar izledim. Süresini de tuttum: kırk dakika. Fakat son satıra gelindiğinde bir sözcük değiştirildiği için dizgici önceki satırlara dönmek zorunda kaldı. Aynı sayfayı ikinci kez hazırlarken daha hızlı çalıştı; otuz bir dakikada bitirdi.</p>
+<p>Dizgihaneden çıkan kalıplar baskıya hazırlanıyor.</p>
+<p>Bu sırada mürekkebin de hazır olması gerekiyor. Gazetemizin kullandığı mürekkep, Mürekkep Sokağı’ndaki dövmecilerle ortak satın alınıyor. Fıçılar her hafta Pazar günü, ikinci saatte geliyor. Dizgihane ustası onları kapıda teslim alıp tek tek sayıyor, ardından matbaanın arka odasına taşıtıyor. Geçen hafta fıçılardan biri yanlışlıkla sokağın öteki ucundaki bir dövme dükkânına bırakılmış; dükkânın çırağı onu el arabasıyla geri getirmiş.</p>
+<p>Bir fıçının üzerindeki teslim işaretini okumakta zorlandım. Dizgihane ustası, işaretin hangi teslimata ait olduğunu gösterdi.</p>
+<p>Muhasebede beş kişi görev yapıyor.</p>
+<p>Burada kâğıt, mürekkep ve diğer malzemelerin ödemeleriyle ilgileniliyor. Masalardan birinde faturalar düzenleniyordu. Bir diğerinde gelen hesaplar karşılaştırılıyordu. Odanın duvarında büyük bir çelik kasa vardı.</p>
+<p>Kapıda bekleyen iki kişiyle karşılaştım. Birinin kolunun altında katlanmış bir fatura bulunuyordu. İçeri çağrıldığında kâğıdı açıp masaya bıraktı. Görüşme sona erdiğinde yeniden katladı. Öteki kişi hâlâ sırasını bekliyordu.</p>
+<p>Muhasebeden ayrıldığımda onikinci saat çalıyordu; matbaa hazırlıkları başlamıştı.</p>
+<p>Matbaada sekiz kişi çalışıyor. Baskı gecesi hepsi aynı işin farklı parçalarıyla ilgileniyor. Kalıplar yerleştiriliyor, kâğıt hazırlanıyor, makine çalıştırılıyor. Basılan sayfalar kontrol ediliyor ve uygun biçimde bir araya getiriliyor.</p>
+<p>Nağme vaktinde ilk hazırlıklar tamamlandı. Gümüş vaktinde makinenin düzenli hareketi bütün odaya hâkimdi. Sicim vaktinde basılmış sayfaların yığınları büyümeye başladı.</p>
+<p>Makinenin başındaki çalışanlardan biri eliyle işaret verdiğinde ötekiler de hareketlerini değiştirdi. Kâğıt taşıyanlar bekledi, kontrol yapan kişi öne geçti. Ardından makine yeniden çalışmaya başladı.</p>
+<p>Bir sayfa gerektiği gibi çıkmadığında ayrılıyor. Kontrolden geçenler ise istifleniyor. Masaların üzerinde biriken gazeteler daha sonra dağıtım için hazırlanıyor.</p>
+<p>Baskının son bölümünde herkes daha hızlı hareket ediyordu. Buna rağmen gazeteleri bir araya getiren çalışan, önündeki yığını bitirmeden yenisine başlamadı.</p>
+<p>Kömür vaktinde son yığın bağlandı.</p>
+<p>Zincir vaktinde dışarıda dağıtıcı çocuklar toplanmaya başlamıştı.</p>
+<p>Düzenli gelen otuz küsur çocuk var. Bazıları yanlarında kardeşlerini, kuzenlerini ya da başka akrabalarını getiriyor. Gelenler kapının önünde konuşuyor, birbirlerine yer açıyor, gazetelerin hazırlanmasını bekliyor.</p>
+<p>Bir balyada yirmi gazete bulunuyor. Çocuklar bu balyayı otuz altı pençiğe satın alıyor.</p>
+<p>Balyalar hazır oldukça sıradakilere veriliyor. Çocuklar gazeteleri kollarının altına sıkıştırıyor ya da getirdikleri çantalara yerleştiriyor. Bazıları yüklerini paylaşmak için yanlarında gelen akrabalarından yardım alıyor.</p>
+<p>Bir çocuk aldığı balyayı kapının önünde ikinci kez saydı. Kendinden uzun bir balyayı taşıyan küçük bir kuzen, iki adımda bir durup soluklandı.</p>
+<p>Sıranın ön tarafındakiler gazetelerini alıp ayrılırken arkadakiler boşalan yerlere geçiyor. Kapı önündeki konuşmalar bir süre daha devam ediyor.</p>
+<p>Son paket Duman vaktinin sonunda kapıdan çıktı. Kapıyı matbaa ustası kilitledi, anahtarı yeleğinin iç cebine koydu.</p><footer class="byline">— Pell Ashby (Stajyer muhabir)</footer></article><aside class="reading-ending"><div class="eyebrow">Bu sayıdaki tefrika</div><h2><a href="/tefrika/doskvol-gunlukleri/4/">Doskvol Günlükleri</a></h2><p>Bölüm 4: Karganın Gagası</p></aside><div class="reading-return"><a href="/sayi/006/">← Sayı 006</a><a href="#reading-content">Makalenin başına ↑</a></div></main><footer>Doskvol Dedikoduları · Duyduğunuza inanmayın. Duymadıklarınızdan korkun.</footer></div></body></html>

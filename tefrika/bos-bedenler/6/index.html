@@ -1,0 +1,252 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script data-goatcounter="https://doskvol.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script><script>
+  (() => {
+    const key = "doskvol-appearance";
+    const valid = value => ["day", "night", "device"].includes(value);
+    const media = window.matchMedia("(prefers-color-scheme: dark)");
+    let preference = "device";
+    try {
+      const saved = localStorage.getItem(key);
+      if (valid(saved)) preference = saved;
+    } catch {
+      // Private browsing may deny storage; the current page still works.
+    }
+    const paint = () => {
+      const dark =
+        preference === "night" || (preference === "device" && media.matches);
+      document.documentElement.dataset.theme = dark ? "dark" : "light";
+      document.querySelectorAll("[data-theme-choice]").forEach(button => {
+        button.setAttribute(
+          "aria-pressed",
+          String(button.dataset.themeChoice === preference)
+        );
+      });
+    };
+    paint();
+    document.addEventListener("DOMContentLoaded", paint, { once: true });
+    media.addEventListener("change", paint);
+    document.addEventListener("doskvol:theme", event => {
+      if (!valid(event.detail)) return;
+      preference = event.detail;
+      try {
+        localStorage.setItem(key, preference);
+      } catch {
+        // Private browsing may deny storage; the current page still works.
+      }
+      paint();
+    });
+    window.addEventListener("storage", event => {
+      if (event.key !== key && event.key !== null) return;
+      preference = valid(event.newValue) ? event.newValue : "device";
+      paint();
+    });
+  })();
+</script><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="alternate" type="application/rss+xml" title="Doskvol Dedikoduları" href="/rss.xml"><link rel="canonical" href="https://doskvol.ink/tefrika/bos-bedenler/6/"><meta name="description" content="Muayenehanemde dört yıldır açılmamış bir çekmece vardı. Müfettiş, içinden çıkan tarihi benden önce biliyordu."><meta property="og:site_name" content="Doskvol Dedikoduları"><meta property="og:locale" content="tr_TR"><meta property="og:type" content="article"><meta property="og:title" content="Delil | Doskvol Dedikoduları"><meta property="og:description" content="Muayenehanemde dört yıldır açılmamış bir çekmece vardı. Müfettiş, içinden çıkan tarihi benden önce biliyordu."><meta property="og:url" content="https://doskvol.ink/tefrika/bos-bedenler/6/"><meta property="og:image" content="https://doskvol.ink/_astro/delil-kirik-cekmece.CB-LNIaZ_2t21DU.jpeg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content="Sorel çatlamış çekmeceyi çekerken Voss, tozlu tabandaki iki temiz dikdörtgene bakıyor."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Delil | Doskvol Dedikoduları"><meta name="twitter:description" content="Muayenehanemde dört yıldır açılmamış bir çekmece vardı. Müfettiş, içinden çıkan tarihi benden önce biliyordu."><meta name="twitter:image" content="https://doskvol.ink/_astro/delil-kirik-cekmece.CB-LNIaZ_2t21DU.jpeg"><meta name="twitter:image:alt" content="Sorel çatlamış çekmeceyi çekerken Voss, tozlu tabandaki iki temiz dikdörtgene bakıyor."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet"><title>Delil | Doskvol Dedikoduları</title><link rel="stylesheet" href="/_astro/EditorialHead.BNlYm59f.css"></head><body><a class="reading-skip" href="#reading-content">Makaleye geç</a><div class="paper reading-paper"><script type="module">document.querySelectorAll(`[data-theme-choice]`).forEach(e=>{e.addEventListener(`click`,()=>{document.dispatchEvent(new CustomEvent(`doskvol:theme`,{detail:e.dataset.themeChoice}))})});</script><header class="masthead"><aside class="weather-theme" aria-label="Gazetenin hava durumu ve görünümü"><div class="weather-caption">Doskvol’da hava</div><div class="weather-choices" role="group" aria-label="Görünüm tercihi"><button type="button" data-theme-choice="day" aria-pressed="false" title="Kırık güneş — açık görünüm"><img src="/weather-day.png" alt="" width="56" height="56" loading="eager"><span>Gündüz</span></button><button type="button" data-theme-choice="night" aria-pressed="false" title="Ay ve loş bacıları — koyu görünüm"><img src="/weather-night.png" alt="" width="56" height="56" loading="eager"><span>Gece</span></button><button type="button" data-theme-choice="device" aria-pressed="true" title="Hayaletli hava — cihazın tercihini izle"><img src="/weather-device.png" alt="" width="56" height="56" loading="eager"><span>Cihaz</span></button></div></aside><div class="masthead-title"><div class="eyebrow">Akoros’un bağımsız sesi · Doskvol</div><a class="masthead-name" href="/sayi/006/">Doskvol Dedikoduları</a><div class="tagline">Duyduğunuza inanmayın. Duymadıklarınızdan korkun.</div></div></header><main id="reading-content"><header class="reading-heading"><div class="eyebrow">Boş Bedenler · Bölüm 6</div><h1>Delil</h1><p class="reading-deck">Muayenehanemde dört yıldır açılmamış bir çekmece vardı. Müfettiş, içinden çıkan tarihi benden önce biliyordu.</p><div class="reading-meta"><span>Dr. A. Sorel</span><a href="/takvim/">28 Kalivet 847</a><a href="/sayi/">Sayı 006</a></div></header><article class="reading-copy" aria-label="Delil"><h4 id="mercan-vaktini-çeyrek-geçe-1">Mercan vaktini çeyrek geçe <sup><a href="#user-content-fn-1" id="user-content-fnref-1" data-footnote-ref="" aria-describedby="footnote-label">1</a></sup></h4>
+<p>Voss, verdiğim cevaptan sonra konuşmadı. Paltosunun eteğinden yere su damlıyordu. Kapının yanında küçük bir birikinti oluşmuştu. Lambanın ışığı suyun üzerinde titriyordu.</p>
+<p class="dialogue">“Bu sabah Üçüncü saatte Profesör Halbrecht’in kapısından girdiniz.”</p>
+<p>Başımı kaldırdım. <q>“Beni izletiyor musunuz?”</q></p>
+<p class="dialogue">“Katedralin kapısından beri.”</p>
+<p class="dialogue dialogue-even">“Ne zamandır?”</p>
+<p><q>“Size söyledim.”</q> Paltosunun düğmelerini açtı. Çıkarmadı. <q>“Profesöre ne sordunuz?”</q></p>
+<p class="dialogue">“Bunun Elara Corven’le ilgisi yok.”</p>
+<p class="dialogue dialogue-even">“Ne sorduğunuzu henüz bilmiyorum.”</p>
+<p>Cevap vermedim. Voss masamın karşısındaki sandalyeyi çekti. Oturmadı. Parmaklarının uçları sandalyenin sırtlığında kaldı.</p>
+<p class="dialogue">“Bir süredir benimle konuşurken bazı şeyleri atlıyorsunuz, doktor.”</p>
+<p class="dialogue dialogue-even">“Bir hastanın mahremiyetiyle soruşturmanızın sınırlarını ayırmaya çalışıyorum.”</p>
+<p class="dialogue">“Bir kadın kayboldu.”</p>
+<p class="dialogue dialogue-even">“Biliyorum.”</p>
+<p class="dialogue">“Onu koruyabileceğimi düşünüyordum.”</p>
+<p class="dialogue dialogue-even">“Öyleyse neden korumadınız?”</p>
+<p>Voss’un parmakları sandalye sırtlığından ayrıldı. <q>“Size bir soru sordum. Bugün başka biriyle görüştünüz mü?”</q></p>
+<p class="dialogue">“Muayenehanemde hastalarım vardı.”</p>
+<p class="dialogue dialogue-even">“Profesör Halbrecht de hastanız mı?”</p>
+<p class="dialogue">“Hocamdır.”</p>
+<p class="dialogue dialogue-even">“Bu bir cevap değil.”</p>
+<p class="dialogue">“Beni izliyorsanız cevaplarımı beklemenize gerek yok.”</p>
+<p class="dialogue dialogue-even">“İzlemekle duymak aynı şey değil.”</p>
+<p>Bir süre birbirimize baktık. Odanın arka duvarında duran eski dolabın pirinç kulpları lambanın ışığını yansıtıyordu. Kapı kapalıydı. Pencere de öyle.</p>
+<p><q>“Siz bir şey söyleyin,”</q> dedi Voss. <q>“Ben bir şey söyleyeyim.”</q></p>
+<p class="dialogue">“Ne kadarını?”</p>
+<p class="dialogue dialogue-even">“Bunu sizin belirlemenizi istiyorum.”</p>
+<p>Masadaki defterimi açtım. Ilyra Fen’in otopsisinde çizdiğim anahtarın bulunduğu sayfayı buldum ve masanın üzerine çevirdim. Voss yaklaştı.</p>
+<p class="dialogue">“Anahtarı cesedin dilinin altından çıkardım. Ölçülerini aldım. Delil tepsisine geri bıraktım. Daha sonra sizin getirdiğiniz eşya dökümünde bulunmadığını gördüm.”</p>
+<p class="dialogue dialogue-even">“Bunu neden söylemediniz?”</p>
+<p class="dialogue">“Şimdi söylüyorum.”</p>
+<p class="dialogue dialogue-even">“Ne kadar zamandır çizim sizde?”</p>
+<p class="dialogue">“Cesedin alındığı sabahtan beri.”</p>
+<p class="dialogue dialogue-even">“Ve kimseye göstermediniz.”</p>
+<p class="dialogue">“Bir çilingire gösterdim. Eski tip bir belge dolabı anahtarı olduğunu söyledi.”</p>
+<p>Voss çizimin iki yüzünü inceledi.</p>
+<p><q>“Otuz bir milimetre,”</q> dedim. <q>“Üç diş.”</q></p>
+<p><q>“Belge dolabı.”</q> Başını kaldırdı. Odaya baktı.</p>
+<p>Ben de baktım.</p>
+<h4 id="mercan-vaktini-buçuk-geçe-1">Mercan vaktini buçuk geçe <sup><a href="#user-content-fn-1" id="user-content-fnref-1-2" data-footnote-ref="" aria-describedby="footnote-label">1</a></sup></h4>
+<p>Muayenehanemin arka duvarında koyu ahşaptan yapılmış bir dolap bulunuyordu. Pirinç kulpları, iki geniş kapağı ve alt sırasında üç küçük çekmecesi vardı. Profesör Halbrecht, muayenehanemi açtığım yıl hediye etmişti.</p>
+<p>Alt çekmecelerden biri kilitliydi. Dört yıldır. Anahtarı dolap bana geldiğinde yoktu. İçinde önemli bir şey bulunacağını düşünmediğim için açtırmamıştım.</p>
+<p>Voss çekmecenin önüne çömeldi. <q>“Hiç merak etmediniz mi?”</q></p>
+<p class="dialogue">“Hayır.”</p>
+<p class="dialogue dialogue-even">“Dört yıl boyunca?”</p>
+<p class="dialogue">“Dolabın diğer bölmeleri yeterliydi.”</p>
+<p class="dialogue dialogue-even">“Size kim verdi?”</p>
+<p class="dialogue">“Profesör Halbrecht.”</p>
+<p>Voss başka bir şey sormadı.</p>
+<p>Çizimi kilidin yanına tuttum. Anahtar deliğinin genişliğini ölçtüm. Çizimdeki sap ve dişlerin yerleşimiyle uyumluydu. Anahtarın kilide gerçekten ait olup olmadığını belirlemek için çalıştırılması gerekirdi.</p>
+<p><q>“Deneyebilir miyim?”</q> dedi. Paltosundan ince bir alet çıkardı. Altıkule’deki kapıda kullandığı aletti. Kilidin içinde çevirdi. Metal kısa bir ses çıkardı. Tekrar denedi. Aletin ucu içeride takıldı. Voss elini durdurdu. Bir süre bekledi. Sonra aleti geri çekti.</p>
+<p class="dialogue">“Bu kilit açılmıyor.”</p>
+<p class="dialogue dialogue-even">“Zorlamayın.”</p>
+<p class="dialogue">“Başka bir anahtarla deneyebiliriz.”</p>
+<p class="dialogue dialogue-even">“Hayır.”</p>
+<p>Cerrahi çantamı açtım. Kemik yüzeylerini ayırmak için kullandığım ince manivelayı çıkardım. Ucunu çekmecenin üst kenarına yerleştirdim.</p>
+<p class="dialogue">“Doktor.”</p>
+<p class="dialogue dialogue-even">“Çekmece benim.”</p>
+<p class="dialogue">“İçindekilerin kime ait olduğunu bilmiyoruz.”</p>
+<p>Manivelaya kuvvet uyguladım. Ahşap önce esnedi. Sonra çatladı.</p>
+<p>Sesin ardından ikimiz de hareketsiz kaldık.</p>
+<p>Aleti biraz daha derine yerleştirdim. İkinci kez bastırdım. Kilit yerinden ayrılmadı. Ön panel yarıldı. Sağ köşedeki bağlantı gevşedi. Çekmeceyi çektim. Açıldı.</p>
+<p>İçerisi büyük ölçüde boştu.</p>
+<p>Tabanında ince bir toz birikimi vardı. Tozun arasında birbirinden farklı büyüklükte temiz dikdörtgenler seçiliyordu. Birinin köşesi belirgin, diğerinin kenarları yuvarlaktı. Buralarda yakın zamana kadar nesneler bulunmuştu. Çekmecenin geri kalanındaki toz, uzun süreli bir birikime işaret ediyordu. Temiz alanların kenarlarında henüz belirgin bir yeniden birikim oluşmamıştı.</p>
+<p>Kesin bir zaman belirleyemezdim. Fakat çekmecenin dört yıldır dokunulmadan kaldığını da söyleyemezdim.</p>
+<p><img class="engraving-dark" alt="Sorel çatlamış çekmeceyi çekerken Voss, tozlu tabandaki iki temiz dikdörtgene bakıyor." loading="lazy" decoding="async" width="1774" height="887" src="/_astro/delil-kirik-cekmece.CB-LNIaZ_ZIBCgF.webp"></p>
+<p>Voss kapıya baktı. <q>“Buraya sizden başka kim giriyor?”</q></p>
+<p class="dialogue">“Yardımcım. Hastalar. Bazen meslektaşlarım.”</p>
+<p class="dialogue dialogue-even">“Yalnız kaldıkları olur mu?”</p>
+<p class="dialogue">“Hastalarımın muayenehanemde yalnız kalmasına izin vermem.”</p>
+<p class="dialogue dialogue-even">“Meslektaşlarınızın?”</p>
+<p>Cevap vermeden önce açık çekmeceye baktım. <q>“Olabilir.”</q></p>
+<p>Voss dolabın yanından ayrıldı. Kapıya yürüdü. Kilidi kontrol etti. <q>“Bu kapı dışarıdan kilitleniyor mu?”</q></p>
+<p class="dialogue">“Elbette.”</p>
+<p class="dialogue dialogue-even">“Başka anahtarı var mı?”</p>
+<p class="dialogue">“Yardımcımda.”</p>
+<p class="dialogue dialogue-even">“Başka kimsede?”</p>
+<p class="dialogue">“Bildiğim kadarıyla hayır.”</p>
+<p>Voss kilitten elini çekti. <q>“Çekmeceyi son gördüğünüzde kapalıydı.”</q></p>
+<p class="dialogue">“Evet.”</p>
+<p class="dialogue dialogue-even">“Bugün de kapalıydı.”</p>
+<p class="dialogue">“Evet.”</p>
+<p class="dialogue dialogue-even">“İçindekilerin ne zaman alındığını bilmiyorsunuz.”</p>
+<p class="dialogue">“Hayır.”</p>
+<p class="dialogue dialogue-even">“Öyleyse birinin buraya siz yokken girdiğini de bilmiyorsunuz.”</p>
+<p class="dialogue">“Çekmece kendiliğinden boşalmadı.”</p>
+<p>Voss cevap vermedi.</p>
+<p>Masamın üzerinde bıraktığım cerrahi çantaya baktım. Çantanın içi açıktı. Aletlerin her biri kendi bölmesindeydi. Sonra dolabın önüne döndüm. Çekmecenin tabanındaki kâğıt astarın sağ köşesi hafifçe kalkmıştı. Altında bir şeyin kenarı görünüyordu. Pensimi aldım. Kâğıdı kaldırdım.</p>
+<p>İnce bir kart vardı.</p>
+<h4 id="i̇pek-vaktine-sülüs-kala-1">İpek vaktine sülüs kala <sup><a href="#user-content-fn-1" id="user-content-fnref-1-3" data-footnote-ref="" aria-describedby="footnote-label">1</a></sup></h4>
+<p>Kartın alt kenarı düzgün kesilmemişti. Lambaya tuttum. Kâğıdın içinde birbirine yaslanmış iki ince sütun ve üzerlerinde dar bir kemer belirdi. Kemerin altında küçük, boş bir alan vardı. Altında tek kelime bulunuyordu.</p>
+<p>SÜKÛNET</p>
+<p>Filigranı tanıdım. Kartın üzerindeki yazılar eskiydi. Bazı harflerin mürekkebi solmuş, sağ kenardaki birkaç sözcük nemden dağılmıştı.</p>
+<p>No. 7</p>
+<p>Koğuş: Doğu</p>
+<p>Giriş: —</p>
+<p>Taburcu: Sorel ailesine</p>
+<p>Gözlem: Sakin. Uyum sağladı. Önceki kişiliğe ait anılar gözlenmedi.</p>
+<p>İmza:</p>
+<p>İmzanın bulunması gereken yer kesilmişti.</p>
+<p>Kartın alt kısmında bir tarih vardı. Henüz okumamıştım.</p>
+<p>Voss tarihi söyledi. Rakamları tek tek. Kartı ona çevirmedim.</p>
+<p>Sonra baktım. Yirmi üç yıl öncesine aitti. Sükûnet Şifahanesi’nin yedinci yatağında karşılaştığım tarihle aynıydı. Voss’un söylediği rakamlarla da.</p>
+<p><img class="engraving-dark" alt="Sorel küçük kartı lambaya tutuyor. Kartta iki sütun ve dar bir kemer seçilirken Voss masanın karşısından konuşuyor." loading="lazy" decoding="async" width="1774" height="887" src="/_astro/delil-sukunet-karti.D46HnzKd_1wCP28.webp"></p>
+<p class="dialogue">“Ne zamandan beri biliyorsunuz?”</p>
+<p class="dialogue dialogue-even">“Sizden önce.”</p>
+<p class="dialogue">“Neyi biliyordunuz?”</p>
+<p class="dialogue dialogue-even">“Şifahanede size ilişkin bir iz bulunduğunu.”</p>
+<p class="dialogue">“Benimle ilgili ne biliyorsunuz?”</p>
+<p class="dialogue dialogue-even">“Çocukluğunuzun bazı bölümlerini doğrulayamadım.”</p>
+<p class="dialogue">“Ne zamandır araştırıyorsunuz?”</p>
+<p>Voss kartın altındaki kesilmiş kenara baktı. <q>“Sandığınızdan uzun zamandır.”</q></p>
+<p class="dialogue">“Bir şifahanenin kapandığını, çocukların numaralarla tutulduğunu ve benim ailemin adının orada geçtiğini biliyordunuz.”</p>
+<p class="dialogue dialogue-even">“Bunları bir araya getirecek kanıtım yoktu.”</p>
+<p class="dialogue">“Şimdi var mı?”</p>
+<p class="dialogue dialogue-even">“Artık bazı soruları sorabiliriz.”</p>
+<p class="dialogue">“Kime?”</p>
+<p>Cevap vermedi.</p>
+<p>Kartı masaya bıraktım. <q>“Beni neden durdurmadınız?”</q></p>
+<p>Voss gözlerini kaldırdı. <q>“Katedralde mi?”</q></p>
+<p class="dialogue">“Evet.”</p>
+<p class="dialogue dialogue-even">“Çünkü içeri girmenizi istiyordum.”</p>
+<p class="dialogue">“Sizi gördüm mü?”</p>
+<p class="dialogue dialogue-even">“Hayır. Ben sizi gördüm.”</p>
+<p class="dialogue">“Beni takip eden adamlarınız da mı?”</p>
+<p class="dialogue dialogue-even">“Bazıları.”</p>
+<p class="dialogue">“Beni neden durdurmadınız?”</p>
+<p class="dialogue dialogue-even">“Sizi görmeleri gerekiyordu.”</p>
+<p class="dialogue">“Kimlerin?”</p>
+<p class="dialogue dialogue-even">“Sizi gördüklerinde ne yapacaklarını görmem gerekiyordu.”</p>
+<p class="dialogue">“Bir tehlike olduğunu biliyor muydunuz?”</p>
+<p class="dialogue dialogue-even">“Evet.”</p>
+<p class="dialogue">“Ne kadar büyük olduğunu?”</p>
+<p class="dialogue dialogue-even">“Hayır.”</p>
+<p class="dialogue">“Yine de girdim.”</p>
+<p class="dialogue dialogue-even">“Evet.”</p>
+<p class="dialogue">“Bir kadın öldü.”</p>
+<p>Voss’un yüzünde değişiklik olmadı. <q>“Biliyorum.”</q></p>
+<p class="dialogue">“Beni de öldürebilirlerdi.”</p>
+<p class="dialogue dialogue-even">“Evet.”</p>
+<p>Sağ elimin başparmağını sol bileğime bastırdım. Bastırdığım yerde deri beyazlaştı. Bir süre sonra yeniden eski rengine döndü.</p>
+<p class="dialogue">“Bana haber verseydiniz gitmezdim.”</p>
+<p class="dialogue dialogue-even">“Biliyorum.”</p>
+<p class="dialogue">“Öyleyse hayatımı tehlikeye attınız.”</p>
+<p class="dialogue dialogue-even">“Evet.”</p>
+<p>Voss’un bu kez açıklama yapmasını bekledim. Yapmadı.</p>
+<p><q>“Ilyra Fen’in de sizin için çalıştığını düşünüyorum,”</q> dedim.</p>
+<p class="dialogue">“Ne düşündüğünüzü anlıyorum.”</p>
+<p class="dialogue dialogue-even">“Bana o gece orada bulunacağımı kim söyledi?”</p>
+<p class="dialogue">“Sizi katedralde gördüğümü söyledim.”</p>
+<p class="dialogue dialogue-even">“Bunu sormadım.”</p>
+<p>Voss masanın kenarına tutundu. <q>“Ilyra Fen size ulaşmaya çalıştı mı?”</q> diye sordu.</p>
+<p class="dialogue">“Öldükten sonra ağzından bir anahtar çıkardım.”</p>
+<p class="dialogue dialogue-even">“Ölmeden önce?”</p>
+<p>Törendeki gümüş yarım maskeyi hatırladım. Kadının açılan elini, çıkıştaki görevlilere bakışını.</p>
+<p class="dialogue">“Bana bir şey vermek istedi.”</p>
+<p class="dialogue dialogue-even">“Ne?”</p>
+<p class="dialogue">“Bilmiyorum.”</p>
+<p>Voss başını eğdi.</p>
+<p><q>“Onun orada bulunmasını siz mi istediniz?”</q> diye sordum.</p>
+<p class="dialogue">“Doktor, bu soruşturmanın her bölümünü size açıklayamam.”</p>
+<p class="dialogue dialogue-even">“Beni bilerek içeri gönderebildiğinize göre bazı bölümlerini açıklayabilirsiniz.”</p>
+<p class="dialogue">“Ben kimseyi aynı yere ikinci kez göndermem.”</p>
+<p class="dialogue dialogue-even">“İlkinde ne olduğunu bilmeden mi?”</p>
+<p>Voss bir süre sustu. <q>“İlkinde ne olduğunu öğrenmeye çalışıyorum.”</q></p>
+<p>Paltosunun cebinden küçük bir metal toka çıkardı ve kartın yanına bıraktı.</p>
+<p class="dialogue">“Dördüncü yatak.”</p>
+<p>Tokanın iç yüzündeki dairesel işaret lambanın ışığında görünüyordu.</p>
+<p class="dialogue">“Bunu neden aldınız?”</p>
+<p class="dialogue dialogue-even">“Gerekiyordu.”</p>
+<p class="dialogue">“Neye?”</p>
+<p>Voss tokaya dokunmadı. <q>“Bu kartı almam gerekiyor.”</q></p>
+<p class="dialogue">“Üzerinde ailemin adı yazıyor.”</p>
+<p class="dialogue dialogue-even">“Kart delildir.”</p>
+<p class="dialogue">“Benim geçmişime ait.”</p>
+<p>Voss bana baktı.</p>
+<p class="dialogue">“Siz de delilsiniz, doktor.”</p>
+<p>Bu cümleden sonra ikimizin arasındaki masanın genişliği değişmedi. Yine de Voss’un bir adım geri çekildiğini gördüm.</p>
+<p class="dialogue">“Beni bir insan olarak mı araştırıyorsunuz, Müfettiş?”</p>
+<p class="dialogue dialogue-even">“Bir insanın başına ne geldiğini araştırıyorum.”</p>
+<p class="dialogue">“İkisi aynı şey değil.”</p>
+<p class="dialogue dialogue-even">“Biliyorum.”</p>
+<p class="dialogue">“Bana yardım etmeye çalışıyor musunuz?”</p>
+<p class="dialogue dialogue-even">“Evet.”</p>
+<p class="dialogue">“Beni kullanarak mı?”</p>
+<p class="dialogue dialogue-even">“Şu ana kadar başka bir yol bulamadım.”</p>
+<p>Odada bir süre konuşulmadı.</p>
+<p>Sonra çan duyuldu. Tek bir vuruş. Uzaktan geliyordu. Ses, pencerenin camını titretecek kadar güçlü değildi. Buna rağmen ikimiz de başımızı o yöne çevirdik.</p>
+<p>Bellweather’ın ölüm çanını yalnızca ölümün yakınında bulunanlar duyardı. Yakında bulunanlar da çoğu zaman sesin nereden geldiğini anlayamazdı.</p>
+<p>Voss tokayı cebine koydu. <q>“Gitmem gerekiyor.”</q></p>
+<p>Kart masada kaldı. Paltosunu ilikledi. Kapıya yürüdü.</p>
+<p><q>“Yarın konuşacağız,”</q> dedim.</p>
+<p class="dialogue">“Bilmiyorum.”</p>
+<p>Kapıyı açtı. Çıktı.</p>
+<p>Bu kez kapattı.</p>
+<h4 id="i̇pek-vakti-1">İpek vakti <sup><a href="#user-content-fn-1" id="user-content-fnref-1-4" data-footnote-ref="" aria-describedby="footnote-label">1</a></sup></h4>
+<p>Çekmece açık kalmıştı. Kırılan ahşabın küçük parçaları yerdeydi. Manivelanın ucunda koyu renkli bir kıymık bulunuyordu. Aleti temizlemeden çantama koydum.</p>
+<p>Kart masanın üzerindeydi.</p>
+<p>Pencereye yaklaştım. Çanın geldiği yönü belirlemeye çalıştım. Muayenehanemin bulunduğu sokaktan mı, yoksa arkasındaki geçitlerden mi duyulduğunu ayırt edemiyordum. Ses tekrarlanmadı.</p>
+<p>Defterimi açtım. İlk sayfalara döndüm. Profesör Halbrecht’in otopsideki gözlemlerini kaydettiğim bölümü buldum. Yazdığım cümleyi okudum.</p>
+<p>Yirmi yılı aşkın süredir cerrahlık yapıyordu.</p>
+<p>Masamın çekmecesinden başka bir kalem çıkardım. Mürekkebi daha koyuydu.</p>
+<p>Cümlenin kenarına, başka bir mürekkeple, bir soru işareti koydum.</p>
+<section data-footnotes="" class="footnotes"><h2 class="sr-only" id="footnote-label">Dipnotlar</h2>
+<ol>
+<li id="user-content-fn-1">
+<p>Editörün notu: Vakitlerin ve gün içindeki karşılıklarının açıklaması için bkz. <a href="../../../takvim/" title="Doskvol takvimi">Doskvol takvimi</a>. <a href="#user-content-fnref-1" data-footnote-backref="" aria-label="1. dipnotun 1. referansına dön" class="data-footnote-backref">↩</a> <a href="#user-content-fnref-1-2" data-footnote-backref="" aria-label="1. dipnotun 2. referansına dön" class="data-footnote-backref">↩</a> <a href="#user-content-fnref-1-3" data-footnote-backref="" aria-label="1. dipnotun 3. referansına dön" class="data-footnote-backref">↩</a> <a href="#user-content-fnref-1-4" data-footnote-backref="" aria-label="1. dipnotun 4. referansına dön" class="data-footnote-backref">↩</a></p>
+</li>
+</ol>
+</section><footer class="byline">— Dr. A. Sorel</footer></article><nav class="reading-ending reading-chapters" aria-label="Tefrika bölümleri"><div><span class="eyebrow">Önceki bölüm</span><p><a href="/tefrika/bos-bedenler/5/">Bölüm 5: Hiçbir Şey Olmadı</a></p></div><div><span class="eyebrow">Sonraki bölüm</span><p>Sonraki bölüm henüz yayımlanmadı.</p></div></nav><div class="reading-return"><a href="/sayi/006/">← Sayı 006</a><a href="#reading-content">Makalenin başına ↑</a></div></main><footer>Doskvol Dedikoduları · Duyduğunuza inanmayın. Duymadıklarınızdan korkun.</footer></div></body></html>
