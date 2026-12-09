@@ -5,9 +5,12 @@ description: >-
   çıkan tarihi benden önce biliyordu.
 series: bos-bedenler.json
 episode: 6
+shareImage: ../../assets/images/delil-kirik-cekmece.avif
+shareImageAlt: Sorel çatlamış çekmeceyi çekerken Voss, tozlu tabandaki iki temiz dikdörtgene bakıyor.
 author:
   - dr-a-sorel.json
 ---
+
 Mercan vaktini çeyrek geçe
 
 Voss, verdiğim cevaptan sonra konuşmadı. Paltosunun eteğinden yere su damlıyordu. Kapının yanında küçük bir birikinti oluşmuştu. Lambanın ışığı suyun üzerinde titriyordu.
@@ -138,6 +141,8 @@ Tabanında ince bir toz birikimi vardı. Tozun arasında birbirinden farklı bü
 
 Kesin bir zaman belirleyemezdim. Fakat çekmecenin dört yıldır dokunulmadan kaldığını da söyleyemezdim.
 
+![Sorel çatlamış çekmeceyi çekerken Voss, tozlu tabandaki iki temiz dikdörtgene bakıyor.](../../assets/images/delil-kirik-cekmece.avif)
+
 Voss kapıya baktı. “Buraya sizden başka kim giriyor?”
 
 “Yardımcım. Hastalar. Bazen meslektaşlarım.”
@@ -211,6 +216,8 @@ Kartın alt kısmında bir tarih vardı. Henüz okumamıştım.
 Voss tarihi söyledi. Rakamları tek tek. Kartı ona çevirmedim.
 
 Sonra baktım. Yirmi üç yıl öncesine aitti. Sükûnet Şifahanesi'nin yedinci yatağında karşılaştığım tarihle aynıydı. Voss'un söylediği rakamlarla da.
+
+![Sorel küçük kartı lambaya tutuyor. Kartta iki sütun ve dar bir kemer seçilirken Voss masanın karşısından konuşuyor.](../../assets/images/delil-sukunet-karti.avif)
 
 “Ne zamandan beri biliyorsunuz?”
 
