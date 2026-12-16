@@ -12,7 +12,9 @@ articles:
   - tayfa-pazari.md
   - okur-mektubu-baharat.md
   - komsu-firin.md
-chapters: []
+chapters:
+  - bos-bedenler-07.md
+  - cakinci-kulesi-3.md
 rumors:
   - district: Nizamhane
     body: >-
