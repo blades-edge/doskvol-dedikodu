@@ -1,0 +1,10 @@
+number: 7
+date: 2026-12-16
+imperialDate:
+  day: 35
+  month: Kalivet
+  year: 847
+price: 2 pençik
+articles:
+  - civi-davasi-ikinci-durusma.md
+chapters: []
