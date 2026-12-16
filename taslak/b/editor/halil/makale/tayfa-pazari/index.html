@@ -1,0 +1,137 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script>
+  (() => {
+    const key = "doskvol-appearance";
+    const valid = value => ["day", "night", "device"].includes(value);
+    const media = window.matchMedia("(prefers-color-scheme: dark)");
+    let preference = "device";
+    try {
+      const saved = localStorage.getItem(key);
+      if (valid(saved)) preference = saved;
+    } catch {
+      // Private browsing may deny storage; the current page still works.
+    }
+    const paint = () => {
+      const dark =
+        preference === "night" || (preference === "device" && media.matches);
+      document.documentElement.dataset.theme = dark ? "dark" : "light";
+      document.querySelectorAll("[data-theme-choice]").forEach(button => {
+        button.setAttribute(
+          "aria-pressed",
+          String(button.dataset.themeChoice === preference)
+        );
+      });
+    };
+    paint();
+    document.addEventListener("DOMContentLoaded", paint, { once: true });
+    media.addEventListener("change", paint);
+    document.addEventListener("doskvol:theme", event => {
+      if (!valid(event.detail)) return;
+      preference = event.detail;
+      try {
+        localStorage.setItem(key, preference);
+      } catch {
+        // Private browsing may deny storage; the current page still works.
+      }
+      paint();
+    });
+    window.addEventListener("storage", event => {
+      if (event.key !== key && event.key !== null) return;
+      preference = valid(event.newValue) ? event.newValue : "device";
+      paint();
+    });
+  })();
+</script><link rel="icon" type="image/svg+xml" href="/taslak/b/editor/halil/favicon.svg"><meta name="robots" content="noindex, nofollow"><link rel="alternate" type="application/rss+xml" title="Doskvol Dedikoduları" href="/taslak/b/editor/halil/rss.xml"><link rel="canonical" href="https://doskvol.ink/taslak/b/editor/halil/makale/tayfa-pazari/"><meta name="description" content="Kuzey Burnu Yolu'ndaki bir hanın avlusunda azmarân avcı gemilerine tayfa yazılıyor. Sıra her gün biraz daha uzuyor."><meta property="og:site_name" content="Doskvol Dedikoduları"><meta property="og:locale" content="tr_TR"><meta property="og:type" content="article"><meta property="og:title" content="Tayfa pazarı | Doskvol Dedikoduları"><meta property="og:description" content="Kuzey Burnu Yolu'ndaki bir hanın avlusunda azmarân avcı gemilerine tayfa yazılıyor. Sıra her gün biraz daha uzuyor."><meta property="og:url" content="https://doskvol.ink/taslak/b/editor/halil/makale/tayfa-pazari/"><meta property="og:image" content="https://doskvol.ink/taslak/b/editor/halil/_astro/doskvol-line-engraving.Dm_4yufi_ZQG2nm.jpeg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Tayfa pazarı | Doskvol Dedikoduları"><meta name="twitter:description" content="Kuzey Burnu Yolu'ndaki bir hanın avlusunda azmarân avcı gemilerine tayfa yazılıyor. Sıra her gün biraz daha uzuyor."><meta name="twitter:image" content="https://doskvol.ink/taslak/b/editor/halil/_astro/doskvol-line-engraving.Dm_4yufi_ZQG2nm.jpeg"><meta name="twitter:image:alt" content><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet"><title>Tayfa pazarı | Doskvol Dedikoduları</title><link rel="stylesheet" href="/taslak/b/editor/halil/_astro/EditorialHead.BNlYm59f.css"></head><body><a class="reading-skip" href="#reading-content">Makaleye geç</a><div class="paper reading-paper"><script type="module">document.querySelectorAll(`[data-theme-choice]`).forEach(e=>{e.addEventListener(`click`,()=>{document.dispatchEvent(new CustomEvent(`doskvol:theme`,{detail:e.dataset.themeChoice}))})});</script><header class="masthead"><aside class="weather-theme" aria-label="Gazetenin hava durumu ve görünümü"><div class="weather-caption">Doskvol’da hava</div><div class="weather-choices" role="group" aria-label="Görünüm tercihi"><button type="button" data-theme-choice="day" aria-pressed="false" title="Kırık güneş — açık görünüm"><img src="/taslak/b/editor/halil/weather-day.png" alt="" width="56" height="56" loading="eager"><span>Gündüz</span></button><button type="button" data-theme-choice="night" aria-pressed="false" title="Ay ve loş bacıları — koyu görünüm"><img src="/taslak/b/editor/halil/weather-night.png" alt="" width="56" height="56" loading="eager"><span>Gece</span></button><button type="button" data-theme-choice="device" aria-pressed="true" title="Hayaletli hava — cihazın tercihini izle"><img src="/taslak/b/editor/halil/weather-device.png" alt="" width="56" height="56" loading="eager"><span>Cihaz</span></button></div></aside><div class="masthead-title"><div class="eyebrow">Akoros’un bağımsız sesi · Doskvol</div><a class="masthead-name" href="/taslak/b/editor/halil/sayi/007/">Doskvol Dedikoduları</a><div class="tagline">Duyduğunuza inanmayın. Duymadıklarınızdan korkun.</div></div></header><main id="reading-content"><header class="reading-heading"><div class="eyebrow">Dedikodular</div><h1>Tayfa pazarı</h1><p class="reading-deck">Kuzey Burnu Yolu&#39;ndaki bir hanın avlusunda azmarân avcı gemilerine tayfa yazılıyor. Sıra her gün biraz daha uzuyor.</p><div class="reading-meta"><span>Aldo Brogan</span><a href="/taslak/b/editor/halil/takvim/">35 Kalivet 847</a><a href="/taslak/b/editor/halil/sayi/">Sayı 007</a></div></header><article class="reading-copy" aria-label="Tayfa pazarı"><p>Av mevsimine iki ay var, Rıhtım’daki sıra şimdiden köşeyi döndü.</p>
+<p>Kalivet’in 32’sinde Kuzey Burnu Yolu’ndan geçerken gördüm. Bir hanın avlusuna üç masa kurulmuş, her birinin başına bir yazıcı oturtulmuştu. Önlerinde defterler, yanlarında mürekkep hokkaları vardı. Avludan taşan kalabalık yolun karşısına kadar uzanıyordu. Bazıları çantalarını ayaklarının dibine bırakmış, bazıları duvara yaslanmıştı. İki adam sırada beklerken denizci şarkısı söylüyordu. Üçüncü adam sözleri bilmiyordu ama nakarata katılıyordu.</p>
+<p>Ertesi gün yeniden gittim.</p>
+<p>Sıra daha uzundu.</p>
+<p>Masalardan birinin başındaki yazıcı, önünde duran adama aynı soruları üçüncü kez soruyordu. Adam biraz ağır işitiyordu. Yazıcının sabrı ise ikinci soruda tükenmişti.</p>
+<p>“Adın?”</p>
+<p>Adam söyledi.</p>
+<p>“Daha önce denize çıktın mı?”</p>
+<p>“Yük gemisiyle iki sefer.”</p>
+<p>Yazıcı defterine bir şey yazdı.</p>
+<p>“Dönmezsen payını kim alacak?”</p>
+<p>Adamın yüzü değişti.</p>
+<p>“Ne?”</p>
+<p>“Payın. Sana bir şey olursa kime verilecek?”</p>
+<p>“Bana ne olacak?”</p>
+<p>Yazıcı kalemini bıraktı.</p>
+<p>“Bunu bilsem burada oturmazdım.”</p>
+<p>Adam sonunda bir isim verdi. Yazıcı kaydetti, sonraki adayı çağırdı.</p>
+<p>Bir süre yanında durup dinledim. Herkese aynı üç soruyu soruyordu. Kimine daha kısa, kimine daha yüksek sesle. Üçüncüsünü söylerken yüzü hiç değişmiyordu.</p>
+<p>Sıranın biraz gerisinde Skovlanlı genç bir adamla konuştum. Çantasında bir gömlek, bir çift çorap ve küçük bir tahta kutu vardı. Doskvol’e geleli dört ay olmuş. Önce yük taşımış, sonra iki farklı depoda iş aramış. İkisinde de işe alınmamış.</p>
+<p>“Denizcilik bilir misin?” diye sordum.</p>
+<p>“Biraz.”</p>
+<p>“Nereden?”</p>
+<p>“Babam balıkçıydı.”</p>
+<p>“Azmarân avı başka iş.”</p>
+<p>“Biliyorum.”</p>
+<p>Yazıcı onu çağırdığında yakınına geçtim. İlk iki soruya cevap verdi. Üçüncüsünde bir kadın adı söyledi.</p>
+<p>“Adresi?” diye sordu yazıcı.</p>
+<p>“Skovlan’da.”</p>
+<p>“Burada kimsen yok mu?”</p>
+<p>“Yok.”</p>
+<p>Yazıcı bir süre defterine baktı. Sonra kadının adını yazdı.</p>
+<p>Genç adam sıradan ayrılınca kutusunun kapağını açtı. İçinde birkaç katlanmış kâğıt vardı. Hangisine ihtiyacı olacağını bilmediğinden hepsini getirmiş. Kutuyu kapatıp çantasına yerleştirdi.</p>
+<p>Avlunun öte yanında yaşlı bir denizci bekliyordu. Yüzünde derin çizgiler, sol elinde eksik bir parmak vardı. Kendisine sıra gelince yazıcı başını kaldırdı.</p>
+<p>“Yine mi sen?”</p>
+<p>“Yine ben.”</p>
+<p>“Geçen yıl ne dedik?”</p>
+<p>“Bu yıl tekrar gel dediniz.”</p>
+<p>“Ben öyle bir şey demedim.”</p>
+<p>“Öbür yazıcı dedi.”</p>
+<p>Yaşlı adam güldü. Yazıcı gülmedi.</p>
+<p>“Yaşın kaç?”</p>
+<p>“Çalışacak kadar.”</p>
+<p>“Deftere yazmayacağım.”</p>
+<p>“Yarın başka masaya gelirim.”</p>
+<p>Adam çekip gitti. Arkasından baktım. Avlunun kapısına gelince durdu, cebinden bir parça ekmek çıkardı ve yürürken yemeye başladı.</p>
+<p>Bir başka adam, kayıt masasının önüne geldiğinde cebinden katlanmış bir tahliye kâğıdı çıkardı. Yazıcı kâğıda baktı, ardından adamın yüzüne.</p>
+<p>“Ne zaman çıktın?”</p>
+<p>“Geçen hafta.”</p>
+<p>“Daha önce gemide çalıştın mı?”</p>
+<p>“Ambarda.”</p>
+<p>“Nerenin ambarında?”</p>
+<p>Adam cevap vermeden önce kâğıdı geri almak için elini uzattı.</p>
+<p>Yazıcı kâğıdı verdi. Sonra ikinci soruyu tekrar etti.</p>
+<p>Adam bu kez cevapladı. Liman depolarından birinde çalışmış. Eski işine dönmek için uğradığını, kendisini orada istemediklerini söyledi. Yazıcı bunun nedenini sormadı.</p>
+<p>Sıranın yanında, oğlunun ceketini düzelten bir kadın vardı. Genç adamın yakasını kaldırıp yeniden indirdi. Sonra düğmelerinden birini ilikledi.</p>
+<p>“Anne, yeter.”</p>
+<p>“Düzgün dursun.”</p>
+<p>“Gemiye çıkıyorum, düğün değil.”</p>
+<p>Kadın düğmeyi bıraktı.</p>
+<p>Oğlunun adı çağrıldığında başını çevirdi. Avlunun duvarındaki eski bir lekeye baktı. Genç adam masaya ilerlerken kadın aynı yerde kaldı. Yazıcı üçüncü sorusunu sorduğunda oğlunun verdiği cevabı duymuş olmalıydı. Başını çevirmedi.</p>
+<p>Ben de yürümeye hazırlanıyordum ki sıranın ilerilerinde tanıdık bir kol gördüm.</p>
+<p>Dövme hemen dikkatimi çekti.</p>
+<p>Mürekkep Sokağı’nda, Tris’in yaptığı söylenen azmarân dövmesini taşıyan gençti. Daha önce hakkında yazmıştım. O gün bir denizci kendisine hangi gemide avlandığını sormuş, genç de azmarân avladığını değil, gördüğünü söylemişti.</p>
+<p>Şimdi kayıt sırasındaydı.</p>
+<p>Ceketinin kollarını dirseklerine kadar sıvamıştı. Elinde küçük bir bez çanta vardı. Yüzünü kalabalığa dönmüş, sırasını bekliyordu.</p>
+<p>Beni fark etti.</p>
+<p>Bir an baktı, sonra gözlerini önündeki masaya çevirdi.</p>
+<p>Yanına gitmedim.</p>
+<p>Yazıcı onunla konuşmaya başladığında yakınlardaydım. Adını sordu. Genç cevap verdi.</p>
+<p>Adını duydum. Yazmayacağım.</p>
+<p>Ardından denize çıkıp çıkmadığını sordu.</p>
+<p>“Çıktım.”</p>
+<p>“Av gemisiyle mi?”</p>
+<p>“Hayır.”</p>
+<p>Yazıcı kalemini defterin üzerine koydu.</p>
+<p>“Av işi başka, miço. Biliyor musun?”</p>
+<p>“Biliyorum.”</p>
+<p>Genç bir şey söylemek ister gibi oldu, sonra sustu. Yazıcı elini uzatıp sıradaki adamı çağıracaktı ki gencin koluna baktı.</p>
+<p>“Şunu bir göster.”</p>
+<p>Genç kolunu çevirdi.</p>
+<p>Yazıcı dövmeyi inceledi. Defterinin önceki sayfasını kapattı, başka bir sayfa açtı.</p>
+<p>“Burada bekleme,” dedi. “Öne geç.”</p>
+<p>Genç çantasını aldı. Sıranın başındaki birkaç adam ona baktı. Biri itiraz edecek gibi oldu, fakat yazıcı elini kaldırınca sustu.</p>
+<p>Yazıcı onu hangi gemiye kaydedeceğini söylemedi. Bir sonraki masaya yönlendirdi.</p>
+<p>Genç oraya yürüdü.</p>
+<p>Kalivet’in 34’ünde avludan yeniden geçtim. Bazı yüzler tanıdıktı. Yaşlı denizci sözünü tutmuş, bu kez başka bir masanın önüne geçmişti. Skovlanlı genci kalabalığın içinde seçemedim. Tahliye kâğıdı taşıyan adam da ortalıkta görünmüyordu.</p>
+<p>Sıradakiler ilerledikçe yenileri geliyordu.</p>
+<p>O sırada limandan uzun bir düdük sesi yükseldi.</p>
+<p>Konuşmalar kesildi.</p>
+<p>İkinci düdük çaldığında bazıları avlunun kapısına yürüdü. Üçüncüsünde sıradakilerin çoğu başını denize çevirmişti.</p>
+<p>Kuzey Burnu Yolu’nun ucundan, limana giren büyük bir geminin direkleri görünüyordu. İskeledeki adamlar halatları hazırlamaya başladı. Yolun karşısındaki hamallar yük arabalarını kenara çekti.</p>
+<p>Yaşlı denizci gözlerini kısarak gemiye baktı.</p>
+<p>Yazıcı ise önündeki defterin sayfasını çevirdi.</p>
+<p>“Sonraki!” diye seslendi.</p><footer class="byline">— Aldo Brogan (Gaip muhabiri)</footer></article><div class="reading-return"><a href="/taslak/b/editor/halil/sayi/007/">← Sayı 007</a><a href="#reading-content">Makalenin başına ↑</a></div></main><footer>Doskvol Dedikoduları · Duyduğunuza inanmayın. Duymadıklarınızdan korkun.</footer></div></body></html>
