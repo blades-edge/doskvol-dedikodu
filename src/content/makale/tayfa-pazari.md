@@ -6,9 +6,13 @@ description: >-
 author:
   - aldo-brogan.json
 section: Dedikodular
+cover: ../../assets/images/tayfa-pazari-ucuncu-duduk.avif
+coverAlt: Han avlusunda sıradakiler, kapının ötesinde beliren gemi direklerine bakıyor. Ön planda yazıcı kayıt defterinin sayfasını çeviriyor.
+coverCaption: Limandan üçüncü düdük çaldığında sıra denize döndü. Yazıcı defterin sayfasını çevirdi.
 district: Rıhtım
 location: Kuzey Burnu Yolu
 ---
+
 Av mevsimine iki ay var, Rıhtım'daki sıra şimdiden köşeyi döndü.
 
 Kalivet'in 32'sinde Kuzey Burnu Yolu'ndan geçerken gördüm. Bir hanın avlusuna üç masa kurulmuş, her birinin başına bir yazıcı oturtulmuştu. Önlerinde defterler, yanlarında mürekkep hokkaları vardı. Avludan taşan kalabalık yolun karşısına kadar uzanıyordu. Bazıları çantalarını ayaklarının dibine bırakmış, bazıları duvara yaslanmıştı. İki adam sırada beklerken denizci şarkısı söylüyordu. Üçüncü adam sözleri bilmiyordu ama nakarata katılıyordu.
