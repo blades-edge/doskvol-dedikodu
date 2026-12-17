@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://doskvol.ink/taslak/b/ektolitografi/sitemap-index.xml
