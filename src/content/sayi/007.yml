@@ -6,6 +6,7 @@ imperialDate:
   year: 847
 price: 2 pençik
 lead: kirmizi-toz.md
+leadRows: 3
 articles:
   - civi-davasi-ikinci-durusma.md
   - kirmizi-toz.md

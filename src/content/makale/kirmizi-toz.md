@@ -8,7 +8,13 @@ author:
   - vaurin-prichard.json
 section: Haberler
 district: Nizamhane
+cover: ../../assets/images/kirmizi-toz-komur-deposu.avif
+coverAlt: >-
+  Eldivenli bir el mermer kadın başının kulağındaki tozu fırçayla kâğıda
+  topluyor. Arkada kömür çuvalları ve örtülü heykeller var.
+coverCaption: Nizamhane Üniversitesi’nde incelenen örneklerden biri mermer başın kulağından alındı.
 ---
+
 Kalivet'in 29'unda Bataklık'tan getirdiğim örneği yeniden incelemek için masamın çekmecesini açtım.
 Kırmızı parçayı koyduğum zarf yerindeydi. Yanındaki Strangford zarfını kaldırdığımda kapağının iç kıvrımında birkaç kırmızı tane gördüm. Zarfın ağzını araladım. Taneler kâğıdın iç yüzeyine de dağılmıştı.
 İki zarfı aynı çekmeceye koymuştum.
