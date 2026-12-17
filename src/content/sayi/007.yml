@@ -6,7 +6,7 @@ imperialDate:
   year: 847
 price: 4 pençik
 lead: kirmizi-toz.md
-leadRows: 3
+leadRows: 4
 articles:
   - civi-davasi-ikinci-durusma.md
   - kirmizi-toz.md
@@ -110,9 +110,9 @@ letters:
       month: Kalivet
       year: 847
   - body: >-
-      Gaspar Merrow'un "Tadım menüsü" yazısında konu edilen baharat
+      *Gaspar Merrow'un "Tadım menüsü" yazısında konu edilen baharat
       tüccarından Yazı İşleri'ne bir mektup ulaştı. Gönderenin talebi üzerine
-      yayımlıyoruz.
+      yayımlıyoruz.*
 
 
       Sayın Bay Merrow,
