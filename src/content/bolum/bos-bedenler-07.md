@@ -7,9 +7,12 @@ series: bos-bedenler.json
 episode: 7
 author:
   - dr-a-sorel.json
+shareImage: ../../assets/images/bos-bedenler-07-corra-bilegi.avif
+shareImageAlt: >-
+  Sorel, taş masada örtünün altından uzanan Corra’nın sol bileğindeki iki halkayı büyüteçle inceliyor. Voss, sargılı eliyle masaya eğilmiş.
 ---
 
-**Mey vaktini sülüs geçe**
+#### Mey vaktini sülüs geçe
 
 Çekmece hâlâ açıktı. Kırılan ahşabın parçalarını toplamamıştım. Sükûnet Şifahanesi'ne ait kart masamın üzerindeydi. Lambanın altında, kâğıdın kesilmiş kenarı belirgin görünüyordu.
 
@@ -21,7 +24,7 @@ _Bellweather. Kül vakti. Bir saatiniz var. Çantanızı getirin._
 
 Kartı defterimin arasına yerleştirdim. Cerrahi çantamı aldım. Kemik manivelası diğer aletlerin arasında duruyordu. Ucuna sıkışmış ahşap kıymığını gördüm. Temizlemedim. Lambayı söndürdüm.
 
-**Kül vakti**
+#### Kül vakti
 
 Bellweather Krematoryumu'nun avlusunda hava soğuktu. Fırınların bulunduğu yapının açık menfezlerinden kuru bir sıcaklık geliyordu. İki hava akımı kapının önünde karşılaşıyor, ardından birbirinden ayrılıyordu. Çatının kenarında üç ölügören karga vardı. Hiçbiri ses çıkarmıyordu.
 
@@ -63,7 +66,7 @@ Boştu.
 
 Voss hareketlerimi izledi. Soru sormadı. Bileklerine geçtim.
 
-**Kül vaktini çeyrek geçe**
+#### Kül vaktini çeyrek geçe
 
 Sol bileğin iç yüzünde dairesel bir mühür vardı. Çevresi kızarmıştı. Derinin üst tabakası yer yer kabarmıştı. Cetvelimi yerleştirdim. Çap, Ilyra Fen'in bileğindeki işaretle aynıydı. Ölçüyü defterime geçirdim.
 
@@ -139,7 +142,7 @@ Voss saati kontrol etti. “Ne kadar zamanınız gerekiyor?”
 
 “Giysilerine bakacak kadar.”
 
-**Kül vaktini buçuk geçe**
+#### Kül vaktini buçuk geçe
 
 Giysilerini incelemeye döndüm. Ceketin iç astarı sökülmüştü. İki cep tamamen dışarı çıkarılmıştı. Pantolonun yan dikişinde küçük bir yırtık vardı.
 
@@ -211,7 +214,7 @@ Voss kâğıdı katladı. “Bunu ben alacağım.”
 
 Karşı çıkmadım.
 
-**Kömür vakti**
+#### Kömür vakti
 
 Kapı bir kez vuruldu. Bronz maskeli Muhafız içeri girmedi. Voss saate baktı.
 
@@ -241,7 +244,7 @@ Avlunun çıkışında durdu. Sargılı elini paltosunun cebine soktu. “Yarın
 
 Voss bana bakmadı. Kapıya yöneldi. Ben avluda kaldım.
 
-**Zincir vakti**
+#### Zincir vakti
 
 Muayenehaneme döndüğümde lamba sönüktü. Yaktım. Kart defterimin arasındaydı. Çekmece hâlâ açıktı. Ahşap kıymıkları yerde duruyordu.
 

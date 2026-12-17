@@ -8,6 +8,9 @@ series: yedi-golgeler.json
 episode: 3
 author:
   - carissa-kardera.json
+shareImage: ../../assets/images/cakinci-kulesi-3-kulpsuz-kapi.avif
+shareImageAlt: >-
+  Gözleri yukarı dönmüş ve yanaklarından yaş süzülen muhafız, yanına çöken Tilki’nin üniformasının koluna tutunuyor.
 ---
 
 _Önceki bölümde: Çatı çöktü. Tilki yukarıda yalnız kaldı, ötekiler bir nöbetçi odasının ortasına düştü. Muhafız kılığına giren tayfa, Pençe'nin ses borularından uydurduğu bir evrak işiyle dört kat aşağıdaki laboratuvar katına indi._
