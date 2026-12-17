@@ -8,13 +8,14 @@ episode: 7
 author:
   - dr-a-sorel.json
 ---
+
 **Mey vaktini sülüs geçe**
 
 Çekmece hâlâ açıktı. Kırılan ahşabın parçalarını toplamamıştım. Sükûnet Şifahanesi'ne ait kart masamın üzerindeydi. Lambanın altında, kâğıdın kesilmiş kenarı belirgin görünüyordu.
 
 Kapı vuruldu. Bu saatte yardımcım bulunmazdı. Kapıyı kendim açtım. Karşımda yakası kaldırılmış bir palto vardı. İçindeki adamın yüzünü seçemedim. Katlanmış bir kâğıt uzattı. Ben alana kadar elini uzatılmış tuttu. Kâğıt mühürsüzdü.
 
-*Bellweather. Kül vakti. Bir saatiniz var. Çantanızı getirin.*
+_Bellweather. Kül vakti. Bir saatiniz var. Çantanızı getirin._
 
 İmza yoktu. El yazısını tanıdım. Pusulayı okuyup başımı kaldırdığımda haberci gitmişti.
 
@@ -71,6 +72,8 @@ Büyüteci lambanın altına getirdim. Yeni yanığın kenarı belirgindi. Bunun
 İkinci bir halka.
 
 Birincisinden biraz daha genişti. Kenarları düzenli değildi. Derinin yüzeyinde birbirini kesen iki ince çizgi seçiliyordu.
+
+![Sorel, taş masada örtünün altından uzanan Corra’nın sol bileğindeki iki halkayı büyüteçle inceliyor. Voss, sargılı eliyle masaya eğilmiş.](../../assets/images/bos-bedenler-07-corra-bilegi.avif)
 
 Voss yanıma yaklaştı. “İki tane mi?”
 
@@ -144,7 +147,7 @@ Giysilerini incelemeye döndüm. Ceketin iç astarı sökülmüştü. İki cep t
 
 Sol çizmenin iç kenarında, derinin altında bir kalınlık fark ettim. Astarı dikkatle kaldırdım. Nemli, birkaç kez katlanmış bir kâğıt çıkardım. Açarken iki köşesi birbirine yapıştı. Ön yüzünde kurşun kalemle yazılmış adlar vardı. Bazılarının üzeri çizilmişti.
 
-*Ilyra Fen.*
+_Ilyra Fen._
 
 Onun altında iki ad daha bulunuyordu. Voss kâğıda eğildi.
 
@@ -156,19 +159,19 @@ Onun altında iki ad daha bulunuyordu. Voss kâğıda eğildi.
 
 Çizilmemiş satırlara baktım.
 
-*Elara Corven.*
+_Elara Corven._
 
 Yanındaki Kömürsırtı adresinin üzeri tek bir çizgiyle silinmişti. Altına başka bir yer yazılmıştı. Bu satır mürekkeple yazılmıştı. Mürekkep suyla dağılmıştı. Yalnızca son sözcükler okunuyordu.
 
-*… köprüsünün altı.*
+_… köprüsünün altı._
 
 Voss kâğıdın arkasını çevirdi. Orada daha küçük harflerle yazılmış bir döküm bulunuyordu.
 
-*Doğu koğuşu defteri: 2 cilt*
+_Doğu koğuşu defteri: 2 cilt_
 
-*Giriş kayıtları: eksik*
+_Giriş kayıtları: eksik_
 
-*Taburcu kartları: 11 / 17*
+_Taburcu kartları: 11 / 17_
 
 “Kayıt topluyorlarmış,” dedi Voss.
 
@@ -246,6 +249,8 @@ Muayenehaneme döndüğümde lamba sönüktü. Yaktım. Kart defterimin arasınd
 
 Kenarları bir yanık için fazla düzgündü.
 
+![Sorel lamba ışığında sol bileğindeki ince izi büyüteçle inceliyor. Masada cerrahi çantası ve arasından kart görünen defteri duruyor. Kırık çekmece açık.](../../assets/images/bos-bedenler-07-sorel-bilegi.avif)
+
 Corra Linde'nin bileğindeki eski kesiyle aynı biçimde değildi. Benzerlik kurabilmek için daha ayrıntılı bir inceleme gerekiyordu. Büyüteci indirmedim. İzin iki ucundaki deriyi hafifçe gererek yüzeyin nasıl değiştiğine baktım. Çizgi açılmadı. Dokunun bir bölümü çevresindeki deriden daha az esniyordu.
 
 Bunun yara dokusuyla uyumlu olduğunu biliyordum. Bir yanığın da yara dokusu bırakabileceğini biliyordum.
@@ -262,6 +267,6 @@ Defterimi açtım. İzin karşısına bir neden yazmak istedim. Yanığın ne za
 
 Bana öyle söylenmişti.
 
-* * *
+---
 
-*Yedinci bölümün sonu. Dr. Sorel'in vaka defteri bir sonraki sayıda devam edecek.*
+_Yedinci bölümün sonu. Dr. Sorel'in vaka defteri bir sonraki sayıda devam edecek._
