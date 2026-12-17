@@ -5,7 +5,11 @@ author:
   - pell-ashby.json
 section: Haberler
 district: Nizamhane
+cover: ../../assets/images/civi-davasi-ikinci-durusma-nalbur-onunde.avif
+coverAlt: Yamalı ceketli bir adam, nalburun eşiğinde açık avucuna bakıyor. Arkasında taş döşeli dar bir sokak uzanıyor.
+coverCaption: Davalı, duruşmadan sonra Kâtipler Sokağı’ndan sapıp köşedeki nalbura uğradı. Çıkınca avucunu açıp bir süre baktı.
 ---
+
 Nizamhane mahkemelerinden birinde iki komşunun ortak duvarına çakılan çivi yüzünden açılan dava, duvardaki çatlağın incelenmesi için ertelenmişti. Bilirkişi incelemesinin tamamlanmasının ardından taraflar Kalivet'in 33'ünde yeniden mahkemeye çıktı.
 
 Duruşma ikinci saati çeyrek geçe başladı.
