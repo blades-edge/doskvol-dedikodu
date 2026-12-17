@@ -1,0 +1,171 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script>
+  (() => {
+    const key = "doskvol-appearance";
+    const valid = value => ["day", "night", "device"].includes(value);
+    const media = window.matchMedia("(prefers-color-scheme: dark)");
+    let preference = "device";
+    try {
+      const saved = localStorage.getItem(key);
+      if (valid(saved)) preference = saved;
+    } catch {
+      // Private browsing may deny storage; the current page still works.
+    }
+    const paint = () => {
+      const dark =
+        preference === "night" || (preference === "device" && media.matches);
+      document.documentElement.dataset.theme = dark ? "dark" : "light";
+      document.querySelectorAll("[data-theme-choice]").forEach(button => {
+        button.setAttribute(
+          "aria-pressed",
+          String(button.dataset.themeChoice === preference)
+        );
+      });
+    };
+    paint();
+    document.addEventListener("DOMContentLoaded", paint, { once: true });
+    media.addEventListener("change", paint);
+    document.addEventListener("doskvol:theme", event => {
+      if (!valid(event.detail)) return;
+      preference = event.detail;
+      try {
+        localStorage.setItem(key, preference);
+      } catch {
+        // Private browsing may deny storage; the current page still works.
+      }
+      paint();
+    });
+    window.addEventListener("storage", event => {
+      if (event.key !== key && event.key !== null) return;
+      preference = valid(event.newValue) ? event.newValue : "device";
+      paint();
+    });
+  })();
+</script><link rel="icon" type="image/svg+xml" href="/taslak/pr/36/favicon.svg"><meta name="robots" content="noindex, nofollow"><link rel="alternate" type="application/rss+xml" title="Doskvol Dedikoduları" href="/taslak/pr/36/rss.xml"><link rel="canonical" href="https://doskvol.ink/taslak/pr/36/tefrika/bos-bedenler/7/"><meta name="description" content="Bu gece ölen kişiyi tanıyordum. Adını hiç sormamıştım. Bileğindeki mührün altında, çocukken açılmış bir kesi vardı."><meta property="og:site_name" content="Doskvol Dedikoduları"><meta property="og:locale" content="tr_TR"><meta property="og:type" content="article"><meta property="og:title" content="Derinin Altında | Doskvol Dedikoduları"><meta property="og:description" content="Bu gece ölen kişiyi tanıyordum. Adını hiç sormamıştım. Bileğindeki mührün altında, çocukken açılmış bir kesi vardı."><meta property="og:url" content="https://doskvol.ink/taslak/pr/36/tefrika/bos-bedenler/7/"><meta property="og:image" content="https://doskvol.ink/taslak/pr/36/_astro/doskvol-line-engraving.Dm_4yufi_ZxcKkj.jpeg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Derinin Altında | Doskvol Dedikoduları"><meta name="twitter:description" content="Bu gece ölen kişiyi tanıyordum. Adını hiç sormamıştım. Bileğindeki mührün altında, çocukken açılmış bir kesi vardı."><meta name="twitter:image" content="https://doskvol.ink/taslak/pr/36/_astro/doskvol-line-engraving.Dm_4yufi_ZxcKkj.jpeg"><meta name="twitter:image:alt" content><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet"><title>Derinin Altında | Doskvol Dedikoduları</title><link rel="stylesheet" href="/taslak/pr/36/_astro/EditorialHead.BNlYm59f.css"></head><body><a class="reading-skip" href="#reading-content">Makaleye geç</a><div class="paper reading-paper"><script type="module">document.querySelectorAll(`[data-theme-choice]`).forEach(e=>{e.addEventListener(`click`,()=>{document.dispatchEvent(new CustomEvent(`doskvol:theme`,{detail:e.dataset.themeChoice}))})});</script><header class="masthead"><aside class="weather-theme" aria-label="Gazetenin hava durumu ve görünümü"><div class="weather-caption">Doskvol’da hava</div><div class="weather-choices" role="group" aria-label="Görünüm tercihi"><button type="button" data-theme-choice="day" aria-pressed="false" title="Kırık güneş — açık görünüm"><img src="/taslak/pr/36/weather-day.png" alt="" width="56" height="56" loading="eager"><span>Gündüz</span></button><button type="button" data-theme-choice="night" aria-pressed="false" title="Ay ve loş bacıları — koyu görünüm"><img src="/taslak/pr/36/weather-night.png" alt="" width="56" height="56" loading="eager"><span>Gece</span></button><button type="button" data-theme-choice="device" aria-pressed="true" title="Hayaletli hava — cihazın tercihini izle"><img src="/taslak/pr/36/weather-device.png" alt="" width="56" height="56" loading="eager"><span>Cihaz</span></button></div></aside><div class="masthead-title"><div class="eyebrow">Akoros’un bağımsız sesi · Doskvol</div><a class="masthead-name" href="/taslak/pr/36/sayi/007/">Doskvol Dedikoduları</a><div class="tagline">Duyduğunuza inanmayın. Duymadıklarınızdan korkun.</div></div></header><main id="reading-content"><header class="reading-heading"><div class="eyebrow">Boş Bedenler · Bölüm 7</div><h1>Derinin Altında</h1><p class="reading-deck">Bu gece ölen kişiyi tanıyordum. Adını hiç sormamıştım. Bileğindeki mührün altında, çocukken açılmış bir kesi vardı.</p><div class="reading-meta"><span>Dr. A. Sorel</span><a href="/taslak/pr/36/takvim/">35 Kalivet 847</a><a href="/taslak/pr/36/sayi/">Sayı 007</a></div></header><article class="reading-copy" aria-label="Derinin Altında"><p><strong>Mey vaktini sülüs geçe</strong></p>
+<p>Çekmece hâlâ açıktı. Kırılan ahşabın parçalarını toplamamıştım. Sükûnet Şifahanesi’ne ait kart masamın üzerindeydi. Lambanın altında, kâğıdın kesilmiş kenarı belirgin görünüyordu.</p>
+<p>Kapı vuruldu. Bu saatte yardımcım bulunmazdı. Kapıyı kendim açtım. Karşımda yakası kaldırılmış bir palto vardı. İçindeki adamın yüzünü seçemedim. Katlanmış bir kâğıt uzattı. Ben alana kadar elini uzatılmış tuttu. Kâğıt mühürsüzdü.</p>
+<p><em>Bellweather. Kül vakti. Bir saatiniz var. Çantanızı getirin.</em></p>
+<p>İmza yoktu. El yazısını tanıdım. Pusulayı okuyup başımı kaldırdığımda haberci gitmişti.</p>
+<p>Kartı defterimin arasına yerleştirdim. Cerrahi çantamı aldım. Kemik manivelası diğer aletlerin arasında duruyordu. Ucuna sıkışmış ahşap kıymığını gördüm. Temizlemedim. Lambayı söndürdüm.</p>
+<p><strong>Kül vakti</strong></p>
+<p>Bellweather Krematoryumu’nun avlusunda hava soğuktu. Fırınların bulunduğu yapının açık menfezlerinden kuru bir sıcaklık geliyordu. İki hava akımı kapının önünde karşılaşıyor, ardından birbirinden ayrılıyordu. Çatının kenarında üç ölügören karga vardı. Hiçbiri ses çıkarmıyordu.</p>
+<p>Bronz maskeli bir Ruh Muhafızı girişte bekliyordu. Yüzü avluya dönüktü. Yanından geçerken başını çevirmedi. Voss, iç avlunun sonunda duruyordu. Elindeki çizik ince bir sargıyla örtülmüştü.</p>
+<p><q>“Bir saat,”</q> dedi. Başka bir şey söylemedi.</p>
+<p>İçeride taş bir masa vardı. Üzerindeki beden gri bir örtüyle kapatılmıştı. Masanın yakınında su dolu bir leğen, iki boş metal tepsi ve bir lamba bulunuyordu.</p>
+<p><q>“Kim?”</q> diye sordum.</p>
+<p>Voss örtüyü kaldırdı.</p>
+<p>Yüzü tanıdım. Ilyra Fen’in otopsisinde yanımızda durmuştu. Muhafızlar cesedi almaya geldiğinde de oradaydı. Beklenen ruhsal varlık belirtilerini saptayamadığını söyleyen Fısıltı.</p>
+<p>Adını hiç sormamıştım.</p>
+<p><q>“Corra Linde,”</q> dedi Voss. İki sözcük arasında kısa bir duraklama vardı.</p>
+<p class="dialogue">“Onu nerede buldunuz?”</p>
+<p class="dialogue dialogue-even">“Muayenehanenizin arkasındaki geçitlerden birinde.”</p>
+<p>Birkaç saat önce duyduğum çanın yönünü hatırladım. Penceremden hangi sokaktan geldiğini ayırt edememiştim.</p>
+<p>Çene kaslarında ölüm katılığı başlamıştı. Çanın saatiyle çelişmiyordu. Bedeni inceledim. Yüzünde darbe izi yoktu. Boyun derisi sağlamdı. Giysilerinde büyük bir yırtık bulunmuyordu. Ceplerinin astarları dışarı çevrilmişti.</p>
+<p class="dialogue">“Üzerinde bir şey aramışlar.”</p>
+<p class="dialogue dialogue-even">“Evet.”</p>
+<p class="dialogue">“Ne olduğunu biliyor musunuz?”</p>
+<p class="dialogue dialogue-even">“Hayır.”</p>
+<p>Çeneyi iki parmağımla tuttum. Ağzını açtım. Dilini kaldırdım. Dişlerin arkasını ve yanakların içini kontrol ettim.</p>
+<p>Boştu.</p>
+<p>Voss hareketlerimi izledi. Soru sormadı. Bileklerine geçtim.</p>
+<p><strong>Kül vaktini çeyrek geçe</strong></p>
+<p>Sol bileğin iç yüzünde dairesel bir mühür vardı. Çevresi kızarmıştı. Derinin üst tabakası yer yer kabarmıştı. Cetvelimi yerleştirdim. Çap, Ilyra Fen’in bileğindeki işaretle aynıydı. Ölçüyü defterime geçirdim.</p>
+<p>Büyüteci lambanın altına getirdim. Yeni yanığın kenarı belirgindi. Bununla birlikte dış sınırının hemen altında daha soluk bir çizgi uzanıyordu. Büyütecin açısını değiştirdim.</p>
+<p>İkinci bir halka.</p>
+<p>Birincisinden biraz daha genişti. Kenarları düzenli değildi. Derinin yüzeyinde birbirini kesen iki ince çizgi seçiliyordu.</p>
+<p>Voss yanıma yaklaştı. <q>“İki tane mi?”</q></p>
+<p class="dialogue">“İki ayrı iz var.”</p>
+<p class="dialogue dialogue-even">“İkisi de mühür mü?”</p>
+<p class="dialogue">“Henüz bilmiyorum.”</p>
+<p>Bileği destekledim. Eski halkanın üzerinden hafifçe bastırdım. Deri çevresindeki sağlıklı dokudan daha az esniyordu. Neşteri aldım. Yeni yanığın kenarından başlayarak eski çizginin içine uzanan küçük bir kesi açtım. Üst dokuyu ayırdığımda altında beyaz, sert bir bant göründü. Yanık dokusundan farklıydı.</p>
+<p>Cerrahi yara dokusuydu.</p>
+<p>Bant, bileğin iç yüzündeki kıvrımlarla birlikte genişlemişti. Eski kesinin kenarları birbirinden uzaklaşmış, üzerlerini örten deri büyümeye devam etmişti. Yetişkin bir bilekte açılan kesi böyle iyileşmezdi.</p>
+<p>İşlem çocukken yapılmıştı.</p>
+<p>Neşterin ucu dokunun üzerinde durdu.</p>
+<p class="dialogue">“Doktor?”</p>
+<p>Voss’un sesini duydum. Aleti birkaç milimetre geri çektim. Kesinin diğer kenarını inceledim. Aynı sert doku orada da sürüyordu.</p>
+<p><q>“İlki çocukken yapılmış,”</q> dedim.</p>
+<p>Voss yeni yanığı gösterdi. <q>“Bu?”</q></p>
+<p class="dialogue">“Daha yeni.”</p>
+<p class="dialogue dialogue-even">“Aralarında nasıl bir ilişki var?”</p>
+<p>Yeni izin dış sınırı, eski cerrahi halkanın üzerine denk geliyordu. İki işaretin merkezleri de neredeyse aynıydı.</p>
+<p class="dialogue">“Bu, ilkini tamamlıyor.”</p>
+<p class="dialogue dialogue-even">“Neyi tamamlıyor?”</p>
+<p class="dialogue">“Bilmiyorum.”</p>
+<p>Neşteri tepsiye bıraktım.</p>
+<p>Ilyra Fen’in bileğini kesmemiştim.</p>
+<p>Mührün çapını ölçmüş, derinin üzerindeki değişikliği tarif etmiş ve ölüm raporunu tamamlamıştım. Altındaki dokuyu incelememiştim. Corra Linde’nin bileğini yeniden örttüm.</p>
+<p><q>“Bu işlemin ne amaçla yapıldığını belirleyebilir misiniz?”</q> diye sordu Voss.</p>
+<p class="dialogue">“Yalnızca deriye bakarak hayır.”</p>
+<p class="dialogue dialogue-even">“Diğer kurbanlarda da var mıydı?”</p>
+<p class="dialogue">“Ilyra’da aynı çapta bir işaret vardı. Diğer ikisini görmedim.”</p>
+<p>Voss cevap vermedi.</p>
+<p><q>“Aynı yöntemle öldürüldüklerini düşünüyorsunuz,”</q> dedim.</p>
+<p class="dialogue">“Öyle olabilir.”</p>
+<p class="dialogue dialogue-even">“Bunu henüz doğrulayamam.”</p>
+<p>Voss saati kontrol etti. <q>“Ne kadar zamanınız gerekiyor?”</q></p>
+<p class="dialogue">“Giysilerine bakacak kadar.”</p>
+<p><strong>Kül vaktini buçuk geçe</strong></p>
+<p>Giysilerini incelemeye döndüm. Ceketin iç astarı sökülmüştü. İki cep tamamen dışarı çıkarılmıştı. Pantolonun yan dikişinde küçük bir yırtık vardı.</p>
+<p>Çizmeler ise ayaklarındaydı.</p>
+<p>Sol çizmenin iç kenarında, derinin altında bir kalınlık fark ettim. Astarı dikkatle kaldırdım. Nemli, birkaç kez katlanmış bir kâğıt çıkardım. Açarken iki köşesi birbirine yapıştı. Ön yüzünde kurşun kalemle yazılmış adlar vardı. Bazılarının üzeri çizilmişti.</p>
+<p><em>Ilyra Fen.</em></p>
+<p>Onun altında iki ad daha bulunuyordu. Voss kâğıda eğildi.</p>
+<p><q>“Kargaayağı kanalındaki adam,”</q> dedi. Sonraki satırı gösterdi. <q>“Rıhtım’da bulunan kadın.”</q></p>
+<p class="dialogue">“Adlarını biliyor muydunuz?”</p>
+<p class="dialogue dialogue-even">“Hayır. Şimdi öğrendim.”</p>
+<p>Çizilmemiş satırlara baktım.</p>
+<p><em>Elara Corven.</em></p>
+<p>Yanındaki Kömürsırtı adresinin üzeri tek bir çizgiyle silinmişti. Altına başka bir yer yazılmıştı. Bu satır mürekkeple yazılmıştı. Mürekkep suyla dağılmıştı. Yalnızca son sözcükler okunuyordu.</p>
+<p><em>… köprüsünün altı.</em></p>
+<p>Voss kâğıdın arkasını çevirdi. Orada daha küçük harflerle yazılmış bir döküm bulunuyordu.</p>
+<p><em>Doğu koğuşu defteri: 2 cilt</em></p>
+<p><em>Giriş kayıtları: eksik</em></p>
+<p><em>Taburcu kartları: 11 / 17</em></p>
+<p><q>“Kayıt topluyorlarmış,”</q> dedi Voss.</p>
+<p class="dialogue">“Kimler?”</p>
+<p class="dialogue dialogue-even">“Ilyra. Corra. Belki diğerleri.”</p>
+<p class="dialogue">“Onları birbirine bağlayan bir kanıtınız var mıydı?”</p>
+<p class="dialogue dialogue-even">“Şimdi var.”</p>
+<p class="dialogue">“Bu kâğıt, kayıtların kimde olduğunu söylemiyor.”</p>
+<p class="dialogue dialogue-even">“Hayır.”</p>
+<p>Defterimin arasında yedi numaralı taburcu kartı bulunuyordu.</p>
+<p>Bundan söz etmedim.</p>
+<p>Voss kâğıdın ön yüzüne döndü. <q>“Bazı adlar çizilmiş.”</q></p>
+<p class="dialogue">“Ölenlerin adları.”</p>
+<p><q>“Diğerlerinin ölmediğini bilmiyoruz.”</q> Elara’nın satırına baktı. <q>“Adresi değiştirilmiş.”</q></p>
+<p class="dialogue">“Evet.”</p>
+<p class="dialogue dialogue-even">“Okuyabiliyor musunuz?”</p>
+<p class="dialogue">“Tamamını değil.”</p>
+<p>Kâğıdı lambanın yakınına bıraktı. Leğenden su almak için döndüğünde defterimi açtım. Elara’nın satırında seçebildiğim sözcükleri yazdım. Defteri kapattım.</p>
+<p>Ceplere bakan, çizmelere bakmamıştı.</p>
+<p>Voss kâğıdı katladı. <q>“Bunu ben alacağım.”</q></p>
+<p>Karşı çıkmadım.</p>
+<p><strong>Kömür vakti</strong></p>
+<p>Kapı bir kez vuruldu. Bronz maskeli Muhafız içeri girmedi. Voss saate baktı.</p>
+<p>Örtüyü yeniden cesedin üzerine çektim. Aletlerimi topladım. Corra Linde’yi taşımak için iki görevli geldi. Masanın yanından çekildim. Bedeni götürdüler.</p>
+<p>Arkasından bakmadım.</p>
+<p>Avluya çıktığımızda fırınların sıcaklığı daha belirgindi. Havada yanmış kumaşa benzeyen bir koku vardı. Paltomun yakasını kaldırdım. Koku kaybolmadı. Voss yanımda yürüyordu.</p>
+<p><q>“Size geliyordu,”</q> dedi.</p>
+<p class="dialogue">“Bunu bilemezsiniz.”</p>
+<p class="dialogue dialogue-even">“O sokakta başka kimi tanıyordu?”</p>
+<p class="dialogue">“Oradan geçiyor olabilirdi.”</p>
+<p class="dialogue dialogue-even">“Ceplerini boşaltanlar öyle düşünmemiş.”</p>
+<p class="dialogue">“Bu da bir varsayım.”</p>
+<p class="dialogue dialogue-even">“Evet.”</p>
+<p>Avlunun çıkışında durdu. Sargılı elini paltosunun cebine soktu. <q>“Yarın konuşacağız.”</q></p>
+<p class="dialogue">“Bilmiyorum.”</p>
+<p>Voss bana bakmadı. Kapıya yöneldi. Ben avluda kaldım.</p>
+<p><strong>Zincir vakti</strong></p>
+<p>Muayenehaneme döndüğümde lamba sönüktü. Yaktım. Kart defterimin arasındaydı. Çekmece hâlâ açıktı. Ahşap kıymıkları yerde duruyordu.</p>
+<p>Çantamı masaya bıraktım. Büyüteci çıkardım. Sol kolumun yenini dirseğime kadar kıvırdım. Çocukluğumdan beri yanık izi olarak bildiğim çizgi bileğimin iç yüzündeydi. Üzerinde yeni bir kızarıklık bulunmuyordu. Deri çevresindeki dokudan biraz daha soluktu. Büyüteci yaklaştırdım.</p>
+<p>Kenarları bir yanık için fazla düzgündü.</p>
+<p>Corra Linde’nin bileğindeki eski kesiyle aynı biçimde değildi. Benzerlik kurabilmek için daha ayrıntılı bir inceleme gerekiyordu. Büyüteci indirmedim. İzin iki ucundaki deriyi hafifçe gererek yüzeyin nasıl değiştiğine baktım. Çizgi açılmadı. Dokunun bir bölümü çevresindeki deriden daha az esniyordu.</p>
+<p>Bunun yara dokusuyla uyumlu olduğunu biliyordum. Bir yanığın da yara dokusu bırakabileceğini biliyordum.</p>
+<p>Büyüteci masaya bıraktım. Sol bileğimden nabzımı ölçmek üzere parmaklarımı götürdüm.</p>
+<p>Durdum.</p>
+<p>Sağ bileğime geçtim.</p>
+<p>Dakikada seksen dört.</p>
+<p>Defterimi açtım. İzin karşısına bir neden yazmak istedim. Yanığın ne zaman oluştuğunu hatırlamıyordum. Nasıl oluştuğunu da. Yalnızca yanık olduğunu biliyordum.</p>
+<p>Bana öyle söylenmişti.</p>
+<hr>
+<p><em>Yedinci bölümün sonu. Dr. Sorel’in vaka defteri bir sonraki sayıda devam edecek.</em></p><footer class="byline">— Dr. A. Sorel</footer></article><nav class="reading-ending reading-chapters" aria-label="Tefrika bölümleri"><div><span class="eyebrow">Önceki bölüm</span><p><a href="/taslak/pr/36/tefrika/bos-bedenler/6/">Bölüm 6: Delil</a></p></div><div><span class="eyebrow">Sonraki bölüm</span><p>Sonraki bölüm henüz yayımlanmadı.</p></div></nav><div class="reading-return"><a href="/taslak/pr/36/sayi/007/">← Sayı 007</a><a href="#reading-content">Makalenin başına ↑</a></div></main><footer>Doskvol Dedikoduları · Duyduğunuza inanmayın. Duymadıklarınızdan korkun.</footer></div></body></html>

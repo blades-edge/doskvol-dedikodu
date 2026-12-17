@@ -1,0 +1,116 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script>
+  (() => {
+    const key = "doskvol-appearance";
+    const valid = value => ["day", "night", "device"].includes(value);
+    const media = window.matchMedia("(prefers-color-scheme: dark)");
+    let preference = "device";
+    try {
+      const saved = localStorage.getItem(key);
+      if (valid(saved)) preference = saved;
+    } catch {
+      // Private browsing may deny storage; the current page still works.
+    }
+    const paint = () => {
+      const dark =
+        preference === "night" || (preference === "device" && media.matches);
+      document.documentElement.dataset.theme = dark ? "dark" : "light";
+      document.querySelectorAll("[data-theme-choice]").forEach(button => {
+        button.setAttribute(
+          "aria-pressed",
+          String(button.dataset.themeChoice === preference)
+        );
+      });
+    };
+    paint();
+    document.addEventListener("DOMContentLoaded", paint, { once: true });
+    media.addEventListener("change", paint);
+    document.addEventListener("doskvol:theme", event => {
+      if (!valid(event.detail)) return;
+      preference = event.detail;
+      try {
+        localStorage.setItem(key, preference);
+      } catch {
+        // Private browsing may deny storage; the current page still works.
+      }
+      paint();
+    });
+    window.addEventListener("storage", event => {
+      if (event.key !== key && event.key !== null) return;
+      preference = valid(event.newValue) ? event.newValue : "device";
+      paint();
+    });
+  })();
+</script><link rel="icon" type="image/svg+xml" href="/taslak/pr/36/favicon.svg"><meta name="robots" content="noindex, nofollow"><link rel="alternate" type="application/rss+xml" title="Doskvol Dedikoduları" href="/taslak/pr/36/rss.xml"><link rel="canonical" href="https://doskvol.ink/taslak/pr/36/makale/komsu-firin/"><meta name="description" content="Gecepazarı'ndaki tadım akşamının genç aşçısını İpekyalı'da, gece işçilerine yemek pişiren bir kanal tezgâhında buldum."><meta property="og:site_name" content="Doskvol Dedikoduları"><meta property="og:locale" content="tr_TR"><meta property="og:type" content="article"><meta property="og:title" content="Komşu fırın | Doskvol Dedikoduları"><meta property="og:description" content="Gecepazarı'ndaki tadım akşamının genç aşçısını İpekyalı'da, gece işçilerine yemek pişiren bir kanal tezgâhında buldum."><meta property="og:url" content="https://doskvol.ink/taslak/pr/36/makale/komsu-firin/"><meta property="og:image" content="https://doskvol.ink/taslak/pr/36/_astro/doskvol-line-engraving.Dm_4yufi_ZxcKkj.jpeg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Komşu fırın | Doskvol Dedikoduları"><meta name="twitter:description" content="Gecepazarı'ndaki tadım akşamının genç aşçısını İpekyalı'da, gece işçilerine yemek pişiren bir kanal tezgâhında buldum."><meta name="twitter:image" content="https://doskvol.ink/taslak/pr/36/_astro/doskvol-line-engraving.Dm_4yufi_ZxcKkj.jpeg"><meta name="twitter:image:alt" content><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet"><title>Komşu fırın | Doskvol Dedikoduları</title><link rel="stylesheet" href="/taslak/pr/36/_astro/EditorialHead.BNlYm59f.css"></head><body><a class="reading-skip" href="#reading-content">Makaleye geç</a><div class="paper reading-paper"><script type="module">document.querySelectorAll(`[data-theme-choice]`).forEach(e=>{e.addEventListener(`click`,()=>{document.dispatchEvent(new CustomEvent(`doskvol:theme`,{detail:e.dataset.themeChoice}))})});</script><header class="masthead"><aside class="weather-theme" aria-label="Gazetenin hava durumu ve görünümü"><div class="weather-caption">Doskvol’da hava</div><div class="weather-choices" role="group" aria-label="Görünüm tercihi"><button type="button" data-theme-choice="day" aria-pressed="false" title="Kırık güneş — açık görünüm"><img src="/taslak/pr/36/weather-day.png" alt="" width="56" height="56" loading="eager"><span>Gündüz</span></button><button type="button" data-theme-choice="night" aria-pressed="false" title="Ay ve loş bacıları — koyu görünüm"><img src="/taslak/pr/36/weather-night.png" alt="" width="56" height="56" loading="eager"><span>Gece</span></button><button type="button" data-theme-choice="device" aria-pressed="true" title="Hayaletli hava — cihazın tercihini izle"><img src="/taslak/pr/36/weather-device.png" alt="" width="56" height="56" loading="eager"><span>Cihaz</span></button></div></aside><div class="masthead-title"><div class="eyebrow">Akoros’un bağımsız sesi · Doskvol</div><a class="masthead-name" href="/taslak/pr/36/sayi/007/">Doskvol Dedikoduları</a><div class="tagline">Duyduğunuza inanmayın. Duymadıklarınızdan korkun.</div></div></header><main id="reading-content"><header class="reading-heading"><div class="eyebrow">Dedikodular</div><h1>Komşu fırın</h1><p class="reading-deck">Gecepazarı&#39;ndaki tadım akşamının genç aşçısını İpekyalı&#39;da, gece işçilerine yemek pişiren bir kanal tezgâhında buldum.</p><div class="reading-meta"><span>Gaspar Merrow</span><a href="/taslak/pr/36/takvim/">35 Kalivet 847</a><a href="/taslak/pr/36/sayi/">Sayı 007</a></div></header><article class="reading-copy" aria-label="Komşu fırın"><p>İpekyalı’da Kömür vaktinde yemek aramanın bir üstünlüğü vardır: Kimse size neden hâlâ ayakta olduğunuzu sormaz. Bir de sakıncası. İyi tezgâhların önünde, siz varmadan önce başkaları sıraya girmiş olur.</p>
+<p>Kalivet’in 30’unda kanallar boyunca yürürken bunu bir kez daha öğrendim.</p>
+<p>Gondollar dar su yollarında birbirlerine yol vermeye çalışıyor, kıyıdaki tezgâhlar gecenin son müşterilerini ağırlıyordu. Bir kulübenin önünde balık kızartılıyor, biraz ileride büyük bir kazandan çorba dağıtılıyordu. Islak halatların arasından kızarmış soğan ve sıcak ekmek kokusu yükseliyordu. Küreklerini duvara dayamış üç gondolcu, küçük bir masanın çevresinde oturmuş aynı tabaktan yiyordu.</p>
+<p>Ben sebze arıyordum.</p>
+<p>Gecepazarı’nda katıldığım bir yemekte genç bir aşçı, kök sebzeleri kızartmadan önce iyice kuruladığını söylemişti. O günden beri birkaç yerde aynı yemeği denedim. Kimi aşçı sebzeyi önceden haşlıyor, kimi doğrudan kızgın yağa atıyordu. Sonuçların hepsi yenebilir durumdaydı. Bazıları ikinci porsiyonu da hak ediyordu.</p>
+<p>Kanalın kıvrıldığı yerde küçük bir tezgâha rastladım. Önünde uzun bir bank vardı. Banktaki adamların paltoları dizlerinden aşağı sarkıyor, çamurlu çizmeleri taş döşemeye dayanıyordu.</p>
+<p>Tezgâhtaki tavada ince doğranmış kök sebzeler kızarıyordu.</p>
+<p>Bir tabak istedim.</p>
+<p>Önüme kalın bir ekmek diliminin üzerine yerleştirilmiş sebzeler geldi. Yanında küçük bir tutam tuz vardı. Çatal verilmedi. Ben de ekmeğin bir köşesini koparıp sebzelerden birkaç dilim aldım.</p>
+<p>Dışı ince ve kuru bir kabuk bağlamıştı. İçiyse yumuşaktı. Yağ dilimlerin arasına dolmamış, yalnızca üzerlerinde kalmıştı. Kökün hafif tatlılığı sonradan geliyordu.</p>
+<p>Bir lokma daha aldım.</p>
+<p>Sonra tezgâhın arkasına baktım.</p>
+<p>Genç aşçı tavayı ateşten çekiyordu. Saçlarını ensesinde toplamıştı. Boynundaki küçük hançer dövmesi, yakasının hemen üzerinde duruyordu.</p>
+<p>Gecepazarı’ndaki maskeli akşam yemeğinde mutfakta karşılaştığım kızdı.</p>
+<p>Beni fark etti. Başını hafifçe eğdi, sonra tavayı başka bir ocağa aldı.</p>
+<p>“Burada ne yapıyorsunuz?” diye sordum.</p>
+<p>“Pişiriyorum.”</p>
+<p>“Onu fark ettim.”</p>
+<p>Yeni bir tabak hazırlamaya başladı.</p>
+<p>“Geçen sefer sizi başka bir mutfakta bulmuştum.”</p>
+<p>“Orada da pişiriyordum.”</p>
+<p>Bu kez gülümsediğini sandım. Fakat yüzünü yeniden tavaya çevirdiği için emin olamadım.</p>
+<p>Kalabalık artıyordu. Bir gondolcu iki tabak istedi. Ardından kıyıdaki yatakhaneden çıktığını söyleyen bir işçi geldi. Genç aşçı kimsenin siparişini yazmadı. Önüne bırakılan tabakları sırayla doldurdu.</p>
+<p>Sebzeleri kızartmadan önce temiz bir bezin üzerine yayıyordu. Avucuyla hafifçe bastırıyor, sonra bezin kuru tarafını üzerlerine kapatıyordu. Yağı tavaya koyduktan sonra bekledi. Sebzeleri ancak yağ yeterince kızınca ekledi.</p>
+<p>Gecepazarı’nda bana anlattığı şeyi burada yaparken izledim.</p>
+<p>“Bu işi kimden öğrendiniz?” diye sordum.</p>
+<p>“Hangisini?”</p>
+<p>“Sebzeleri böyle hazırlamayı.”</p>
+<p>Tezgâhın yanındaki yaşlı kadını gösterdi.</p>
+<p>Kadın küçük bir taburenin üzerinde oturmuş patates soyuyordu. Önünde bir kova, dizlerinin üzerinde eski bir bez vardı. Soyduğu patatesleri kovaya bırakıyor, ardından yenisini alıyordu.</p>
+<p>“Bana ilk o gösterdi.”</p>
+<p>Yaşlı kadın başını kaldırdı.</p>
+<p>“Neyi göstermişim?”</p>
+<p>“Sebzeleri kurulama işini.”</p>
+<p>“Kurulamazsan tavaya atladıklarıyla uğraşırsın.”</p>
+<p>Kadın yeniden patatesine döndü.</p>
+<p>“Bir de iyi bıçak kullan,” diye ekledi. “Bu kız ilk geldiğinde benim bıçağımı köreltmişti.”</p>
+<p>Genç aşçı cevap vermedi. Fakat tezgâhın altından başka bir bıçak çıkarıp kadının yanına bıraktı.</p>
+<p>Kadın bıçağa baktı.</p>
+<p>“Bunun sapı gevşek.”</p>
+<p>“Biliyorum.”</p>
+<p>“Öyleyse niye getirdin?”</p>
+<p>“Dün öbürünü kırdınız.”</p>
+<p>Yaşlı kadın bana döndü.</p>
+<p>“Gördünüz mü? Şimdi de hesap soruyor.”</p>
+<p>Sonra ikisi de işlerine devam etti.</p>
+<p>İkinci tabağımı istedim.</p>
+<p>Genç aşçı sebzeleri tavadan aldıktan sonra üzerlerine tuz serpti. Ardından tezgâhın arkasındaki küçük teneke kutuyu açtı. İçinden parmaklarının ucuyla bir tutam aldı, sebzelerin üzerine bıraktı.</p>
+<p>Kutunun içindekini seçemedim.</p>
+<p>Gecepazarı’ndaki siyah baharatın bulunduğu kaplara benzemiyordu. Burada küçük keseler, etiketler ya da masaya dizilmiş örnekler de yoktu. Yalnızca ocak, tavalar, iki kesme tahtası ve teneke kutu vardı.</p>
+<p>Hazırladığı tabağı önüme koydu.</p>
+<p>“Biraz bekleyin,” dedi.</p>
+<p>Bekledim.</p>
+<p>Tavadan yeni çıkmış sebzelerin üzerindeki sıcaklık azaldığında yemeye başladım. İlk lokmadaki gevrek yüzey hâlâ yerindeydi. İkinci tabakta hafifçe keskin bir tat da vardı. Ne olduğunu ayıramadım.</p>
+<p>“İyi olmuş,” dedim.</p>
+<p>Başını salladı.</p>
+<p>“Bir tabak daha?”</p>
+<p>“Önce bunu bitireyim.”</p>
+<p>Gondolculardan biri banktan kalkıp hesabını ödedi. Ardından küreğini alarak kıyıya indi. Yerine başka biri oturdu. Tezgâhtaki yaşlı kadın patates kovasını değiştirdi, genç aşçı ise ocağın altına yakacak ekledi.</p>
+<p>Hesabı istediğimde üç pençik söyledi.</p>
+<p>Parayı uzattım. İkinci tabağı da aynı fiyattan hesapladı. Önümdeki ekmeği bitirirken yaşlı kadın bana biraz daha ekmek isteyip istemediğimi sordu.</p>
+<p>“Memnuniyetle.”</p>
+<p>Bir dilim daha getirdi.</p>
+<p>Ekmeğin kabuğu kalındı. İçinde küçük, düzensiz boşluklar vardı. Dilimin bir kenarı ötekinden biraz fazla kızarmıştı. Kabuğunu koparınca iç kısmı hâlâ sıcaktı.</p>
+<p>“Ekmeğiniz de pek güzelmiş,” dedim.</p>
+<p>Genç aşçı tabakları topluyordu.</p>
+<p>“Ekmeği komşu fırın pişirir.”</p>
+<p>“Hangisi?”</p>
+<p>Elindeki tabaklarla kanalın karşı kıyısını işaret etti.</p>
+<p>“İlk köprünün yanındaki.”</p>
+<p>Ekmeğin kalanını kâğıda sardım. Tezgâhtan ayrılıp köprüye doğru yürüdüm. Fırın hâlâ açıktı; bir somun aldım.</p>
+<p>Kalivet’in 34’ünde aynı fırına yeniden gittim. Tezgâhın ardındaki fırıncı beni tanıdı. Bir önceki gelişimde aldığım ekmekten isteyip istemediğimi sordu.</p>
+<p>“Evet,” dedim. “Bu kez iki tane.”</p>
+<p>Fırıncı rafın altından iki sıcak somun çıkardı. Birini kâğıda sardı. Ötekini elime verdi.</p><footer class="byline">— Gaspar Merrow (Gastronomi muhabiri)</footer></article><aside class="reading-ending"><div class="eyebrow">Bu sayıdaki tefrika</div><h2><a href="/taslak/pr/36/tefrika/bos-bedenler/7/">Boş Bedenler</a></h2><p>Bölüm 7: Derinin Altında</p></aside><div class="reading-return"><a href="/taslak/pr/36/sayi/007/">← Sayı 007</a><a href="#reading-content">Makalenin başına ↑</a></div></main><footer>Doskvol Dedikoduları · Duyduğunuza inanmayın. Duymadıklarınızdan korkun.</footer></div></body></html>

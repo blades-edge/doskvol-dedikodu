@@ -1,0 +1,50 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script>
+  (() => {
+    const key = "doskvol-appearance";
+    const valid = value => ["day", "night", "device"].includes(value);
+    const media = window.matchMedia("(prefers-color-scheme: dark)");
+    let preference = "device";
+    try {
+      const saved = localStorage.getItem(key);
+      if (valid(saved)) preference = saved;
+    } catch {
+      // Private browsing may deny storage; the current page still works.
+    }
+    const paint = () => {
+      const dark =
+        preference === "night" || (preference === "device" && media.matches);
+      document.documentElement.dataset.theme = dark ? "dark" : "light";
+      document.querySelectorAll("[data-theme-choice]").forEach(button => {
+        button.setAttribute(
+          "aria-pressed",
+          String(button.dataset.themeChoice === preference)
+        );
+      });
+    };
+    paint();
+    document.addEventListener("DOMContentLoaded", paint, { once: true });
+    media.addEventListener("change", paint);
+    document.addEventListener("doskvol:theme", event => {
+      if (!valid(event.detail)) return;
+      preference = event.detail;
+      try {
+        localStorage.setItem(key, preference);
+      } catch {
+        // Private browsing may deny storage; the current page still works.
+      }
+      paint();
+    });
+    window.addEventListener("storage", event => {
+      if (event.key !== key && event.key !== null) return;
+      preference = valid(event.newValue) ? event.newValue : "device";
+      paint();
+    });
+  })();
+</script><link rel="icon" type="image/svg+xml" href="/taslak/pr/36/favicon.svg"><meta name="robots" content="noindex, nofollow"><link rel="alternate" type="application/rss+xml" title="Doskvol Dedikoduları" href="/taslak/pr/36/rss.xml"><link rel="canonical" href="https://doskvol.ink/taslak/pr/36/makale/okur-mektubu-baharat/"><meta name="description" content="Gaspar Merrow'un &quot;Tadım menüsü&quot; yazısında konu edilen baharat tüccarından Yazı İşleri'ne bir mektup ulaştı. Gönderenin talebi üzerine yayımlıyoruz."><meta property="og:site_name" content="Doskvol Dedikoduları"><meta property="og:locale" content="tr_TR"><meta property="og:type" content="article"><meta property="og:title" content="Baharatın nereden geldiğini söyledim | Doskvol Dedikoduları"><meta property="og:description" content="Gaspar Merrow'un &quot;Tadım menüsü&quot; yazısında konu edilen baharat tüccarından Yazı İşleri'ne bir mektup ulaştı. Gönderenin talebi üzerine yayımlıyoruz."><meta property="og:url" content="https://doskvol.ink/taslak/pr/36/makale/okur-mektubu-baharat/"><meta property="og:image" content="https://doskvol.ink/taslak/pr/36/_astro/doskvol-line-engraving.Dm_4yufi_ZxcKkj.jpeg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Baharatın nereden geldiğini söyledim | Doskvol Dedikoduları"><meta name="twitter:description" content="Gaspar Merrow'un &quot;Tadım menüsü&quot; yazısında konu edilen baharat tüccarından Yazı İşleri'ne bir mektup ulaştı. Gönderenin talebi üzerine yayımlıyoruz."><meta name="twitter:image" content="https://doskvol.ink/taslak/pr/36/_astro/doskvol-line-engraving.Dm_4yufi_ZxcKkj.jpeg"><meta name="twitter:image:alt" content><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet"><title>Baharatın nereden geldiğini söyledim | Doskvol Dedikoduları</title><link rel="stylesheet" href="/taslak/pr/36/_astro/EditorialHead.BNlYm59f.css"></head><body><a class="reading-skip" href="#reading-content">Makaleye geç</a><div class="paper reading-paper"><script type="module">document.querySelectorAll(`[data-theme-choice]`).forEach(e=>{e.addEventListener(`click`,()=>{document.dispatchEvent(new CustomEvent(`doskvol:theme`,{detail:e.dataset.themeChoice}))})});</script><header class="masthead"><aside class="weather-theme" aria-label="Gazetenin hava durumu ve görünümü"><div class="weather-caption">Doskvol’da hava</div><div class="weather-choices" role="group" aria-label="Görünüm tercihi"><button type="button" data-theme-choice="day" aria-pressed="false" title="Kırık güneş — açık görünüm"><img src="/taslak/pr/36/weather-day.png" alt="" width="56" height="56" loading="eager"><span>Gündüz</span></button><button type="button" data-theme-choice="night" aria-pressed="false" title="Ay ve loş bacıları — koyu görünüm"><img src="/taslak/pr/36/weather-night.png" alt="" width="56" height="56" loading="eager"><span>Gece</span></button><button type="button" data-theme-choice="device" aria-pressed="true" title="Hayaletli hava — cihazın tercihini izle"><img src="/taslak/pr/36/weather-device.png" alt="" width="56" height="56" loading="eager"><span>Cihaz</span></button></div></aside><div class="masthead-title"><div class="eyebrow">Akoros’un bağımsız sesi · Doskvol</div><a class="masthead-name" href="/taslak/pr/36/sayi/007/">Doskvol Dedikoduları</a><div class="tagline">Duyduğunuza inanmayın. Duymadıklarınızdan korkun.</div></div></header><main id="reading-content"><header class="reading-heading"><div class="eyebrow">Dedikodular</div><h1>Baharatın nereden geldiğini söyledim</h1><p class="reading-deck">Gaspar Merrow&#39;un &quot;Tadım menüsü&quot; yazısında konu edilen baharat tüccarından Yazı İşleri&#39;ne bir mektup ulaştı. Gönderenin talebi üzerine yayımlıyoruz.</p><div class="reading-meta"><span>Yazı İşleri</span><a href="/taslak/pr/36/takvim/">35 Kalivet 847</a><a href="/taslak/pr/36/sayi/">Sayı 007</a></div></header><article class="reading-copy" aria-label="Baharatın nereden geldiğini söyledim"><p>Sayın Bay Merrow,</p>
+<p>Tadım akşamımıza katılmanızdan memnuniyet duydum. Yemeklerimizi bu kadar dikkatle incelemeniz ayrıca sevindiriciydi. Yalnız, baharatlarımızın nereden geldiğini öğrenemediğinizi yazmışsınız. Ben size söyledim, Bay Merrow. Sizin buna inanıp inanmamanız başka bir meseledir.</p>
+<p>Kaplarımızdan birinin altındaki demiryolu damgasına da değinmişsiniz. Hançer Adaları’ndan gelen mallarımız önce gemiyle bir İmparatorluk limanına ulaşır, oradan trenle Doskvol’e taşınır. Hangi limanı kullandığımızı açıklamamı beklemeyeceğinizi umarım. Ticaretimizin de kendine ait bazı sırları bulunuyor.</p>
+<p>Gümüş Pazarı’nda satılan baharatlara gelince, onların çoğu kıyı bölgelerinden toplanır. Bizim sunduklarımız adaların iç kesimlerinden gelir. Karanlık ormanlara ulaşmak, liman yakınındaki bir pazardan alışveriş yapmaya benzemez. Siyah baharatımız özenle seçilir, adaların güneşinde üç gün kurutulur, ardından kapalı kaplarda muhafaza edilir.</p>
+<p>Genç aşçımız hakkındaki övgülerinizi de okudum. Kendisi çalışkan ve yeteneklidir. Fakat evde yaptığınız denemeden de söz etmişsiniz. Baharat aynıydı, Bay Merrow. Ekmeği kimin pişirdiğini yazmamışsınız.</p>
+<p>Yazınız sayesinde yeni tadım akşamımıza gösterilen ilgi arttı. Bu vesileyle okurlarınıza duyurmak isterim: Bir sonraki davetimiz için başvurular Gecepazarı’ndaki ticarethanemizden kabul edilmektedir. Akşamın baharatlarından oluşan keselerimiz, tadım gecesinde olduğu gibi, 12 gümüş karşılığında satıştadır.</p>
+<p>Saygılarımla,</p>
+<p>— Selvara Neth, Gecepazarı Baharat Ticarethanesi</p><footer class="byline">— Yazı İşleri</footer></article><aside class="reading-ending"><div class="eyebrow">Bu sayıdaki tefrika</div><h2><a href="/taslak/pr/36/tefrika/bos-bedenler/7/">Boş Bedenler</a></h2><p>Bölüm 7: Derinin Altında</p></aside><div class="reading-return"><a href="/taslak/pr/36/sayi/007/">← Sayı 007</a><a href="#reading-content">Makalenin başına ↑</a></div></main><footer>Doskvol Dedikoduları · Duyduğunuza inanmayın. Duymadıklarınızdan korkun.</footer></div></body></html>
