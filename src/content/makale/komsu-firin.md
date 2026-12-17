@@ -7,7 +7,13 @@ author:
   - gaspar-merrow.json
 section: Dedikodular
 district: İpekyalı
+cover: ../../assets/images/komsu-firin-ilk-kopru.avif
+coverAlt: >-
+  Fırıncı tezgâhın üzerinden bir somun uzatıyor. Kâğıda sarılı ikinci bir somun
+  tezgâhta duruyor, açık kapıdan kanal köprüsü görünüyor.
+coverCaption: İpekyalı’da ilk köprünün yanındaki fırın, Kalivet’in 34’ü.
 ---
+
 İpekyalı'da Kömür vaktinde yemek aramanın bir üstünlüğü vardır: Kimse size neden hâlâ ayakta olduğunuzu sormaz. Bir de sakıncası. İyi tezgâhların önünde, siz varmadan önce başkaları sıraya girmiş olur.
 
 Kalivet'in 30'unda kanallar boyunca yürürken bunu bir kez daha öğrendim.
