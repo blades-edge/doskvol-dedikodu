@@ -14,6 +14,8 @@ _Önceki bölümde: Çatı çöktü. Tilki yukarıda yalnız kaldı, ötekiler b
 
 ## IX. Kulpsuz Kapı
 
+![Gözleri yukarı dönmüş ve yanaklarından yaş süzülen muhafız, yanına çöken Tilki’nin üniformasının koluna tutunuyor.](../../assets/images/cakinci-kulesi-3-kulpsuz-kapi.avif)
+
 Laboratuvarın servis koridoruna açılan kapısı kilitliydi. İğne kapıyı bir kez itti, sonra Çakmak'a baktı. Çakmak dizlerinin üzerine eğilip kilidi inceledi. Pençe ise etrafta bizi izleyen biri olup olmadığına bakıyordu.
 
 Anahtarı bulmamız gerekiyordu.
@@ -136,6 +138,8 @@ Bir süre sonra kurudu.
 
 ## X. Laboratuvar
 
+![Araştırmacı konuşurken maskeli İğne ışık saçan numuneyi sade muhafız ceketinin göğsüne yerleştiriyor.](../../assets/images/cakinci-kulesi-3-laboratuvar.avif)
+
 Çakıncılar Loncası'nın laboratuvarında hayatım boyunca görmediğim kadar çok cam vardı. Uzun boruların içinden farklı renklerde sıvılar geçiyordu. Büyük cam fanuslardan birinin içinde mavimsi bir ışık beliriyor, birkaç saniye sonra sönüyordu. Havada metal, yanık deri ve adını koyamadığım keskin bir koku vardı. Yanık deri kokusunu çocukluğumdan tanıyordum; Kardera evinde bir lambanın sıcak camına dokunduğumda başparmağımı çekmeden önce aldığım kokuya benziyordu. Acıyı biraz geç hissetmiştim. Wylard lambaya öyle bağırmıştı ki hizmetkârlardan biri koşarak gelmiş, sonra abim kendi mendilini çıkarıp parmağımı sarmıştı. Başparmağımdaki eski yanık izini düşünerek elimi kapattım. Tam o sırada yanından geçtiğimiz genç bir araştırmacının önündeki kâğıtta küçük bir insan eli gördüm. Parmak uçlarından bileğe doğru uzanan ince çizgiler çizmişti.
 
 Çakmak sağa sola bakıyordu. İğne ise yavaşlamıştı. Bir düzeneğin yanından geçerken sağlam elini cam borulara doğru uzattı, parmakları cama değmeden elini geri çekti. Konuştuğunda sesi maskenin arkasından alıştığımdan daha yüksek geldi.
@@ -250,6 +254,8 @@ Yıllar sonra o laboratuvarı düşündüğümde ilk hatırladığım şey cam h
 
 ## XI. Çıkış
 
+![Tilki ıslak avludan yüksek kulenin tepesindeki karaltıya bakıyor. Karaltının yanında yıldırım düzeneği var.](../../assets/images/cakinci-kulesi-3-cikis.avif)
+
 Binadan çıkarken kimse bizi durdurmadı. Bunun kulağa ne kadar inanılmaz geldiğinin farkındayım. Bir çatıyı çökertmiş, iki nöbetçi odasını etkisiz hâle getirmiş, bir anahtar kutusunu parçalamış ve binanın en değerli araştırmalarından birinin numunesini almıştık.
 
 Bütün bunlardan sonra bir kapıdan yürüyerek dışarı çıktık.
@@ -287,6 +293,8 @@ Talitha mutfaktan çıkıp bizi baştan aşağı süzdü. Çakmak'a ayakkabılar
 Bir süre sonra masaya üç tabak ve İğne için bir kâse koydu.
 
 ## XII. Bedel
+
+![İğne açıkta kalan sağ omzunu sol eliyle ovuyor. Sade yüz maskesi masada, tek lambanın yanında duruyor.](../../assets/images/cakinci-kulesi-3-bedel.avif)
 
 Apolet'le Düşeş'in ofisinde yeniden buluştuğumuzda numune hâlâ İğne'nin üzerindeydi. Askeriye'den bir subay gelmişti. Yanında ağır, kurşun kaplı bir kutu getirmişti. Kutuyu masanın üzerine koydu, kapağını açtı ve İğne'den numuneyi içine bırakmasını istedi. İğne ceketini açtı. Subayın yüzünde ilk kez bir değişiklik gördüm.
 
