@@ -1,0 +1,13 @@
+number: 8
+date: 2026-12-24
+imperialDate:
+  day: 42
+  month: Kalivet
+  year: 847
+price: 4 pençik
+lead: yeni-doseme.md
+articles:
+  - yeni-doseme.md
+  - lambanin-karsisindaki-ev.md
+  - stajyerle-bir-aksam.md
+chapters: []
