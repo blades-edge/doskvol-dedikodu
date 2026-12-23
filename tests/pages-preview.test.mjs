@@ -3,7 +3,7 @@ import { test } from "node:test";
 import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, existsSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { mergePages } from "../scripts/merge-pages.mjs";
+import { mergePages, prunePreviews } from "../scripts/merge-pages.mjs";
 
 test("production preserves PR previews and replaces old draft issues; closing removes only its PR", () => {
   const root = mkdtempSync(join(tmpdir(), "pages-preview-"));
@@ -36,6 +36,34 @@ test("production preserves PR previews and replaces old draft issues; closing re
     mkdirSync(join(incoming, ".git"));
     assert.throws(() => mergePages(target, incoming, "preview", "57"));
     assert.ok(existsSync(join(target, "taslak/pr/57/index.html")));
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
+});
+
+test("pruning removes closed PRs and deleted branches while preserving live previews", () => {
+  const root = mkdtempSync(join(tmpdir(), "pages-prune-"));
+  try {
+    const target = join(root, "site");
+    const incoming = join(root, "incoming");
+    mkdirSync(incoming);
+    writeFileSync(join(incoming, "index.html"), "publication");
+    mergePages(target, incoming, "production");
+    mergePages(target, incoming, "preview", "42");
+    mergePages(target, incoming, "preview", "57");
+    mergePages(target, incoming, "preview", "editor/closed", "b");
+    mergePages(target, incoming, "preview", "editor/live", "b");
+
+    assert.deepEqual(prunePreviews(target, ["editor/live"], [57]), [
+      "preview-pr-42",
+      "preview-b-editor/closed",
+    ]);
+    assert.ok(!existsSync(join(target, "taslak/pr/42")));
+    assert.ok(!existsSync(join(target, "taslak/b/editor/closed")));
+    assert.ok(existsSync(join(target, "taslak/pr/57/index.html")));
+    assert.ok(existsSync(join(target, "taslak/b/editor/live/index.html")));
+    assert.ok(existsSync(join(target, "index.html")));
+    assert.deepEqual(prunePreviews(target, ["editor/live"], [57]), []);
   } finally {
     rmSync(root, { recursive: true, force: true });
   }

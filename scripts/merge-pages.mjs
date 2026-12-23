@@ -13,6 +13,41 @@ export function previewPath(kind, ref, encode = false) {
   throw new Error("Invalid preview ref");
 }
 
+export function prunePreviews(target, branches, openPullRequests) {
+  const removed = [];
+  const branchRefs = new Set(branches);
+  const pullRequests = new Set(openPullRequests.map(String));
+  const directories = (path) => existsSync(path)
+    ? readdirSync(path, { withFileTypes: true }).filter((entry) => entry.isDirectory())
+    : [];
+
+  const prRoot = join(target, "taslak", "pr");
+  for (const { name } of directories(prRoot)) {
+    if (/^[1-9]\d*$/.test(name) && !pullRequests.has(name)) {
+      mergePages(target, null, "remove", name, "pr");
+      removed.push(`preview-pr-${name}`);
+    }
+  }
+
+  const branchRoot = join(target, "taslak", "b");
+  function pruneBranches(directory, prefix) {
+    for (const { name } of directories(directory)) {
+      const ref = prefix ? `${prefix}/${name}` : name;
+      const path = join(directory, name);
+      if (existsSync(join(path, ".preview-branch"))) {
+        if (!branchRefs.has(ref)) {
+          mergePages(target, null, "remove", ref, "b");
+          removed.push(`preview-b-${ref}`);
+        }
+      } else {
+        pruneBranches(path, ref);
+      }
+    }
+  }
+  pruneBranches(branchRoot, "");
+  return removed;
+}
+
 export function mergePages(target, incoming, mode, ref, kind = "pr") {
   if (!["production", "preview", "remove"].includes(mode)) {
     throw new Error("Unknown publication mode");
