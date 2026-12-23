@@ -113,3 +113,14 @@ Sabitler: `#211e1a` mürekkep, tamamen saydam zemin, AVIF teslimi; dış mekând
 Skill’in `scripts/finalize.py` aracı Python 3, ImageMagick 7 ve AV1 destekli libheif kullanır. RGB rengini ve alfa kanalını AVIF’i tekrar açarak doğrular. Mevcut site görselleri bu standardı tanımlarken değiştirilmedi. Görsel üretim tarzı referansla yönlendirilir; çizimlerin birebir aynı olması garanti edilmez.
 
 Başka bir bilgisayarda bu skill klasörünü kişisel Codex skills dizinine kopyalayabilir veya bağlayabilirsiniz. Yerel kurulum bu depodaki kaynağa bağlıdır; depoyu taşırsanız bağlantıyı güncelleyin.
+
+## Sayı hazırlığı becerisi
+
+[doskvol-sayi-hazirligi](skills/doskvol-sayi-hazirligi/SKILL.md), görsel onay sohbetlerini, metin başına commit’leri ve yayın öncesi kontrolleri koordine eder. Beceriyi bu depoda düzenleyin. Codex’in güncel sürümü doğrudan depodan okuması için depo kökünde şu komutları çalıştırın:
+
+```sh
+mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
+ln -s "$PWD/skills/doskvol-sayi-hazirligi" "${CODEX_HOME:-$HOME/.codex}/skills/doskvol-sayi-hazirligi"
+```
+
+Hedefte eski bir kurulum varsa bağlantıyı oluşturmadan önce onu farklı bir konuma taşıyın. Depo taşınırsa bağlantıyı yeni konuma göre güncelleyin.
