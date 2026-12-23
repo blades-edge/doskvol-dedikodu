@@ -1,0 +1,128 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script>
+  (() => {
+    const key = "doskvol-appearance";
+    const valid = value => ["day", "night", "device"].includes(value);
+    const media = window.matchMedia("(prefers-color-scheme: dark)");
+    let preference = "device";
+    try {
+      const saved = localStorage.getItem(key);
+      if (valid(saved)) preference = saved;
+    } catch {
+      // Private browsing may deny storage; the current page still works.
+    }
+    const paint = () => {
+      const dark =
+        preference === "night" || (preference === "device" && media.matches);
+      document.documentElement.dataset.theme = dark ? "dark" : "light";
+      document.querySelectorAll("[data-theme-choice]").forEach(button => {
+        button.setAttribute(
+          "aria-pressed",
+          String(button.dataset.themeChoice === preference)
+        );
+      });
+    };
+    paint();
+    document.addEventListener("DOMContentLoaded", paint, { once: true });
+    media.addEventListener("change", paint);
+    document.addEventListener("doskvol:theme", event => {
+      if (!valid(event.detail)) return;
+      preference = event.detail;
+      try {
+        localStorage.setItem(key, preference);
+      } catch {
+        // Private browsing may deny storage; the current page still works.
+      }
+      paint();
+    });
+    window.addEventListener("storage", event => {
+      if (event.key !== key && event.key !== null) return;
+      preference = valid(event.newValue) ? event.newValue : "device";
+      paint();
+    });
+  })();
+</script><link rel="icon" type="image/svg+xml" href="/taslak/b/sayi-008/favicon.svg"><meta name="robots" content="noindex, nofollow"><link rel="alternate" type="application/rss+xml" title="Doskvol Dedikoduları" href="/taslak/b/sayi-008/rss.xml"><link rel="canonical" href="https://doskvol.ink/taslak/b/sayi-008/makale/stajyerle-bir-aksam/"><meta name="description" content="Gazetemizin yeni stajyerini evime yemeğe çağırdım. Menüde kendi bahçemden mantar, komşu fırından ekmek ve yıllardır kurduğum turşu vardı.
+"><meta property="og:site_name" content="Doskvol Dedikoduları"><meta property="og:locale" content="tr_TR"><meta property="og:type" content="article"><meta property="og:title" content="Stajyerle bir akşam | Doskvol Dedikoduları"><meta property="og:description" content="Gazetemizin yeni stajyerini evime yemeğe çağırdım. Menüde kendi bahçemden mantar, komşu fırından ekmek ve yıllardır kurduğum turşu vardı.
+"><meta property="og:url" content="https://doskvol.ink/taslak/b/sayi-008/makale/stajyerle-bir-aksam/"><meta property="og:image" content="https://doskvol.ink/taslak/b/sayi-008/_astro/doskvol-line-engraving.Dm_4yufi_Z13wIYY.jpeg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Stajyerle bir akşam | Doskvol Dedikoduları"><meta name="twitter:description" content="Gazetemizin yeni stajyerini evime yemeğe çağırdım. Menüde kendi bahçemden mantar, komşu fırından ekmek ve yıllardır kurduğum turşu vardı.
+"><meta name="twitter:image" content="https://doskvol.ink/taslak/b/sayi-008/_astro/doskvol-line-engraving.Dm_4yufi_Z13wIYY.jpeg"><meta name="twitter:image:alt" content><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet"><title>Stajyerle bir akşam | Doskvol Dedikoduları</title><link rel="stylesheet" href="/taslak/b/sayi-008/_astro/EditorialHead.C3dyOenA.css"></head><body><a class="reading-skip" href="#reading-content">Makaleye geç</a><div class="paper reading-paper"><script type="module">document.querySelectorAll(`[data-theme-choice]`).forEach(e=>{e.addEventListener(`click`,()=>{document.dispatchEvent(new CustomEvent(`doskvol:theme`,{detail:e.dataset.themeChoice}))})});</script><header class="masthead"><aside class="weather-theme" aria-label="Gazetenin hava durumu ve görünümü"><div class="weather-caption">Doskvol’da hava</div><div class="weather-choices" role="group" aria-label="Görünüm tercihi"><button type="button" data-theme-choice="day" aria-pressed="false" title="Kırık güneş — açık görünüm"><img src="/taslak/b/sayi-008/weather-day.png" alt="" width="56" height="56" loading="eager"><span>Gündüz</span></button><button type="button" data-theme-choice="night" aria-pressed="false" title="Ay ve loş bacıları — koyu görünüm"><img src="/taslak/b/sayi-008/weather-night.png" alt="" width="56" height="56" loading="eager"><span>Gece</span></button><button type="button" data-theme-choice="device" aria-pressed="true" title="Hayaletli hava — cihazın tercihini izle"><img src="/taslak/b/sayi-008/weather-device.png" alt="" width="56" height="56" loading="eager"><span>Cihaz</span></button></div></aside><div class="masthead-title"><div class="eyebrow">Akoros’un bağımsız sesi · Doskvol</div><a class="masthead-name" href="/taslak/b/sayi-008/sayi/008/">Doskvol Dedikoduları</a><div class="tagline">Duyduğunuza inanmayın. Duymadıklarınızdan korkun.</div></div></header><main id="reading-content"><header class="reading-heading"><div class="eyebrow">Dedikodular</div><h1>Stajyerle bir akşam</h1><p class="reading-deck">Gazetemizin yeni stajyerini evime yemeğe çağırdım. Menüde kendi bahçemden mantar, komşu fırından ekmek ve yıllardır kurduğum turşu vardı.
+</p><div class="reading-meta"><span>Gaspar Merrow</span><a href="/taslak/b/sayi-008/takvim/">42 Kalivet 847</a><a href="/taslak/b/sayi-008/sayi/">Sayı 008</a></div></header><article class="reading-copy" aria-label="Stajyerle bir akşam"><p>Gazetemize yeni gelenlerin pek azı ilk haftalarında kendilerini rahat hisseder. Kimisi Yazı İşleri’nin kapısından içeri girerken şapkasını çıkarır, kimisi elindeki kâğıtları nereye bırakacağını bilemez. Pell Ashby ise sabahları kahve getirir.</p>
+<p>Bunu kendisine kimsenin görev olarak verdiğini sanmıyorum. Yalnızca bir sabah elinde fincanlarla çıkageldi, ertesi sabah yine geldi. Benimkini de getirmeye başladı. Bir keresinde masamda bulunmadığım için kahveyi yanına küçük bir tabak koyarak bırakmıştı. Tabağın altında, fincanın ahşap üzerinde iz bırakmaması için katlanmış bir kâğıt vardı.</p>
+<p>Bir sabah, fincanımı bırakırken kendisine yemek borçlu olduğumu söyledim.</p>
+<p>“Ne zaman uygun olur, Bay Merrow?”</p>
+<p>Bu kadar çabuk kabul edeceğini beklemiyordum. Gençlerin çoğu gazetenin eski bir yazarının evine akşam yemeğine gitmektense matbaanın son provasını okumayı tercih eder. Ona Kalivet’in 38’ini söyledim.</p>
+<p>“Eşref vakti başlarken gelebilirim,” dedi.</p>
+<p>Geldi de.</p>
+<p>Fakat bundan önce mutfakta yapılacak işler vardı.</p>
+<p>Yıllardır kullandığım bir bahçe kutum bulunur. Mutfak dolabının alt rafına yerleştirdiğim bu kutunun kapağı biraz çarpıktır. Kapatırken sol kenarını hafifçe kaldırmak gerekir. İçinde yetiştirdiğim mantarlar, dışarıdan bakıldığında pek iştah açıcı sayılmaz. Geçtiğimiz yıllarda birkaç konuğum, kutuyu açtığımda içinde eski bir eldiven unuttuğumu sanmıştı.</p>
+<p>Bunlarla ne yapılacağını bilen biri içinse oldukça iyi bir yemek çıkar.</p>
+<p>O sabah kutuyu açtım, yeterince büyüyenleri kestim. Kalanların üzerine nemli örtüyü yeniden yerleştirdim. Mantarları yıkayıp temizledim, saplarının sert uçlarını ayırdım. Bir kısmını ince dilimledim, kalanlarını bütün bıraktım. Tereyağı, soğan ve biraz tuzla pişirecektim.</p>
+<p>Sonra ekmek almaya çıktım.</p>
+<p>İpekyalı’da yakın zamanda tanıdığım bir fırıncı var. Ekmeklerini geçen hafta tatmıştım. O da bu kez ilkinden daha az konuştu; bu, fırıncılarla ilişkilerimin genellikle iyiye gittiğine işarettir. Aynı fırından taze bir somun aldım.</p>
+<p>Menünün üçüncü parçası içinse hiçbir yere gitmem gerekmiyordu.</p>
+<p>Turşu kavanozum mutfağın en üst rafındaydı.</p>
+<p>Bu turşuyu uzun yıllardır kendim kurarım. Küçük salatalıkları sarımsakla, sirkeyle ve ölçüsünü artık deftere bakmadan bildiğim bir miktar tuzla hazırlarım. Kapağı açıldığında sirkenin keskin kokusu mutfağa yayılır. İlk kez yiyenlerin yüzü genellikle buruşur; bazısı hemen su ister. Bir dostum yıllar önce ikinci lokmayı alabilmek için önce bir dilim ekmek yemişti.</p>
+<p>Bütün bunlara rağmen kavanozu her yıl yeniden doldururum.</p>
+<p>Eşref vakti başlarken kapı çalındı.</p>
+<p>Pell elinde temizce katlanmış bir bezle duruyordu. Bezin içinden küçük bir kavanoz çıkardı.</p>
+<p>“Gelirken bir şey getirmek istedim,” dedi. “Mutfak için tuz.”</p>
+<p>Kavanozu aldım, teşekkür edip sofranın başına koydum. Sonra onu içeri buyur ettim.</p>
+<p>Genç adam ceketini astıktan sonra odaya baktı. Gözleri önce masanın üzerindeki lambaya, ardından pencereye ve duvar boyunca uzanan raflara gitti. Bir kitaplığa bakar gibi değil, sanki bir şeyleri sayar gibi bakıyordu.</p>
+<p>“Bunlar da yazılarınız mı?” diye sordu.</p>
+<p>Eski defterlerin bulunduğu rafı gösteriyordu.</p>
+<p>“Hayır. Çoğu muhasebe defteri.”</p>
+<p>“Muhasebecilik de yaptınız mı?”</p>
+<p>“Uzun yıllar. Şimdiki işimde bir tabağın hesabını tutmak daha zevkli.”</p>
+<p>Defterlerin en üstündeki kalın cildi işaret etti.</p>
+<p>“Onları hâlâ kullanıyor musunuz?”</p>
+<p>“Bazen. Eski bir lokantanın hesabına bakıp orada ne yediğimi hatırlıyorum.”</p>
+<p>Cevabımdan memnun kaldı mı, bilemiyorum. Bir süre daha rafa baktı. Ben de kendisine mutfağı gösterdim.</p>
+<p>Bahçe kutusu dikkatini çekti.</p>
+<p>“Bunlar sizin yetiştirdikleriniz mi?”</p>
+<p>“Çoğu. Bazıları benden daha inatçı. Ne kadar beklersem bekleyeyim büyümüyorlar.”</p>
+<p>Kutunun kapağını açtım. İçeride kalan küçük mantarları gösterdim. Pell eğilip baktı.</p>
+<p>“Her gün ilgilenmek gerekiyor mu?”</p>
+<p>“Her gün bakmak gerekiyor.”</p>
+<p>Kutuyu kapatıp ocaktaki tavaya döndüm.</p>
+<p>Pell sofrayı kurmama yardım etmek istedi. Tabakları ve bardakları ona verdim. Peçeteleri düzgünce katladı, çatal ve bıçakları yerleştirdi.</p>
+<p>Yemek hazır olduğunda mantarlar güzelce kızarmıştı. Soğanların kenarları koyulaşmış, tereyağının içine bıraktıkları tat tavaya geçmişti. Birkaç dilim ekmeği hafifçe ısıttım. Turşuyu küçük bir kâseye boşalttım.</p>
+<p>Önce mantarları yedik.</p>
+<p>Pell çatalıyla bir parça aldı, çiğnedi, sonra ekmeğinden kesti. Ardından yeniden mantarlara döndü. Konuştuğumuz sırada tabağındakileri bitirdi.</p>
+<p>“Biraz daha ister misin?”</p>
+<p>“Teşekkür ederim.”</p>
+<p>Tabağına ikinci kez koydum.</p>
+<p>Yemek yerken sohbetimiz gazeteye geldi. Yazı İşleri’nin sabahları ne kadar kalabalık olduğunu anlattı. Matbaacıların çoğunun isimlerini öğrendiğini söyledi. Ben de bir gazetenin hazırlanması sırasında ortalıkta dolaşan herkesi tanımanın mümkün olmadığını söyledim.</p>
+<p>Sonra gittiğim lokantaları sormaya başladı. Gecepazarı’ndaki aşçılardan, Altıkule’deki eski konak mutfaklarından, Rıhtım’da balık temizleyen adamlardan konuştuk. Bir yemek tezgâhında kimin çalıştığını nasıl öğrendiğimi sordu.</p>
+<p>“Çoğu zaman yemeği bitirince sorarım,” dedim.</p>
+<p>“Her zaman söylerler mi?”</p>
+<p>“Hayır. Bazen ikinci tabağı istemek daha çok işe yarar.”</p>
+<p>Bunun üzerine güldü. Ben de kendisine bazı aşçıların gazeteci olduğumu öğrenince bir daha konuşmadığını anlattım.</p>
+<p>Pell ceketini asmadan önce iç cebinden küçük defterini alıp yeleğinin cebine koymuştu. O akşam bir daha çıkarmadı.</p>
+<p>Turşuyu mantarlar bittikten sonra getirdim.</p>
+<p>“Bundan da al,” dedim. “Kendim kurdum.”</p>
+<p>Pell iki küçük salatalık aldı. Önce birini, ardından diğerini yedi. Su bardağına uzanmadı.</p>
+<p>Pell tabağındaki son ekmek parçasını da bitirmişti.</p>
+<p>“Nasıl buldun?” diye sordum.</p>
+<p>“Hepsini bitirdim.”</p>
+<p>Gülümsedim.</p>
+<p>“Bu da bir cevap sayılır.”</p>
+<p>“Umarım sizi memnun etmiştir.”</p>
+<p>Kendisine çay koydum.</p>
+<p>Çaylarımızı içerken birkaç eski gazeteden söz ettik. Birinde yıllar önce yapılmış bir ziyafetin masrafını yanlış hesapladıklarını anlattım. Pell yanlışlığın nasıl fark edildiğini sordu.</p>
+<p>Bir ara ertesi sabah gazeteye erken gidip gitmeyeceğini sordum.</p>
+<p>“Her zamanki saatte,” dedi.</p>
+<p>“Öyleyse kahvemi yine senden bekleyebilirim.”</p>
+<p>“Memnuniyetle, Bay Merrow.”</p>
+<p>Nağme vakti geçerken tabakları toplamak için kalktım. Pell hemen ayağa kalktı, önümdeki iki tabağı alıp mutfağa götürdü.</p>
+<p>“Onları bırak, ben hallederim.”</p>
+<p>“Yardım edebilirim.”</p>
+<p>“Misafirlerimi bulaşık yıkatmak için çağırmam.”</p>
+<p>“Biliyorum.”</p>
+<p>Buna rağmen ekmek tahtasını da taşıdı. Sonra masadaki kırıntıları avucuna toplayıp mutfaktaki küçük kaba döktü. Ben çay fincanlarını kaldırırken o sandalyeleri yerine itti.</p>
+<p>Kapıda kendisine kalan ekmekten vermeyi teklif ettim. Bir an tereddüt etti, sonra kabul etti.</p>
+<p>Somunun kesilmemiş kısmını kâğıda sarıp uzattım. İki eliyle aldı. Kâğıdı düzgün tutabilmek için bir kenarını içeri kıvırdı.</p>
+<p>“Teşekkür ederim, Bay Merrow.”</p>
+<p>“Yine gel.”</p>
+<p>“Gelirim.”</p>
+<p>Kapıyı kapattıktan sonra mutfağa döndüm.</p>
+<p>İki tabağı yıkamak için leğene koydum. Pell’inki tertemizdi. Ekmek kırıntıları bile kalmamıştı. Getirdiği tuz kavanozu sofranın başında, kapağı kapalı duruyordu.</p>
+<p>Turşu kâsesinde küçük bir salatalık kalmıştı. Çatalın ucuna taktım, ısırdım.</p>
+<p>Ekşiydi.</p><footer class="byline">— Gaspar Merrow (Gastronomi muhabiri)</footer></article><aside class="reading-ending"><div class="eyebrow">Bu sayıdaki tefrika</div><h2><a href="/taslak/b/sayi-008/tefrika/bos-bedenler/8/">Boş Bedenler</a></h2><p>Bölüm 8: Son Tanık</p></aside><div class="reading-return"><a href="/taslak/b/sayi-008/sayi/008/">← Sayı 008</a><a href="#reading-content">Makalenin başına ↑</a></div></main><footer>Doskvol Dedikoduları · Duyduğunuza inanmayın. Duymadıklarınızdan korkun.</footer></div></body></html>
