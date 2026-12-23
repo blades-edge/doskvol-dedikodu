@@ -10,7 +10,7 @@ district: Altıkule
 ---
 Altıkule'de bir sokak lambası yanmış.
 
-Bu haberi ilk duyduğumda pek heyecanlanmadım. Doskvol'de bir şeyin yanması genellikle iyi haber değildir. Fakat lambanın yıllardır sönük olduğu, hatta Çakıncıların kayıtlarında sokakta böyle bir lamba bulunmadığı söylenince gidip bakmaya karar verdim. Kalivet'in 38'inde, Eşref vaktinde oradaydım.
+Bu haberi ilk duyduğumda pek heyecanlanmadım. Doskvol'de bir şeyin yanması genellikle iyi haber değildir. Fakat lambanın yıllardır sönük olduğu, hatta Çakıncıların kayıtlarında sokakta böyle bir lamba bulunmadığı söylenince gidip bakmaya karar verdim. Gaspar birkaç hafta önce bu semtte bir kulenin üst katında yemek yemişti. Ben alt kattan girdim. Kalivet'in 38'inde, Eşref vaktinde oradaydım.
 
 Lamba yanıyordu. Demir direği eğilmiş, camının bir köşesi kararmıştı. Işığı yolun tamamına yetmiyor, karşısındaki eski konağın cephesine vuruyordu. Etrafta başka lambalar vardı ama en yakındakinin ışığı çoktan sönmüştü. Konağın üst katındaki kepenkler kapalıydı. Alt kat pencerelerinden birinde çocuk oturuyordu. Beni görünce tüydü.
 
@@ -30,7 +30,7 @@ Kapı biraz açıldı. “Onu biz yakmadık.”
 
 Karşımdaki adamın omzunda eski bir iş ceketi vardı. Ellerinin üzeri sıyrılmıştı. İçeriden bir kadın seslendi: “Kapıda tutma adamı. Soğuk giriyor.” Adam kenara çekildi. Böylece içeri girdim.
 
-Giriş holünün tavanı yüksekti. Sıvaların bir kısmı dökülmüş, duvarlardaki eski resimlerin yerinde açık renkli dikdörtgenler kalmıştı. Merdiven yukarıya doğru kıvrılıyordu. Basamakların başına kalın bir ip gerilmişti.
+Giriş holünün tavanı yüksekti. Sıvaların bir kısmı dökülmüştü. Duvar kâğıdı yer yer kabarmış, merdivenin karşısındaki büyük aynadan yalnızca çerçevesi kalmıştı. Merdiven yukarıya doğru kıvrılıyordu. Basamakların başına kalın bir ip gerilmişti.
 
 Alt katta bir büyükanne, kızı, damadı ve üç çocuk yaşıyordu. Büyükanne kendisini tanıtmadı. Bana oturmam için bir sandalye gösterdi, ardından damadına kapıyı kapatmasını söyledi.
 
