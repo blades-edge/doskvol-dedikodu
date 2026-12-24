@@ -7,7 +7,11 @@ author:
   - aldo-brogan.json
 section: Dedikodular
 district: Altıkule
+cover: ../../assets/images/lambanin-karsisindaki-ev-ektolitografi.avif
+coverAlt: Üç çocuk eğik sokak lambasının altında duruyor. En küçüğü avuçlarını ışığa açarken karşıdaki konağın alt kat penceresinde iki kadın yamalı bir battaniye kaldırıyor.
+coverCaption: Altıkule’de çocuklar lambanın altında oyalanırken büyükanneyle kızı pencereyi yamalı battaniyeyle örtüyor.
 ---
+
 Altıkule'de bir sokak lambası yanmış.
 
 Bu haberi ilk duyduğumda pek heyecanlanmadım. Doskvol'de bir şeyin yanması genellikle iyi haber değildir. Fakat lambanın yıllardır sönük olduğu, hatta Çakıncıların kayıtlarında sokakta böyle bir lamba bulunmadığı söylenince gidip bakmaya karar verdim. Gaspar birkaç hafta önce bu semtte bir kulenin üst katında yemek yemişti. Ben alt kattan girdim. Kalivet'in 38'inde, Eşref vaktinde oradaydım.
