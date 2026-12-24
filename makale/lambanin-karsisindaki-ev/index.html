@@ -1,0 +1,139 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script data-goatcounter="https://doskvol.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script><script>
+  (() => {
+    const key = "doskvol-appearance";
+    const valid = value => ["day", "night", "device"].includes(value);
+    const media = window.matchMedia("(prefers-color-scheme: dark)");
+    let preference = "device";
+    try {
+      const saved = localStorage.getItem(key);
+      if (valid(saved)) preference = saved;
+    } catch {
+      // Private browsing may deny storage; the current page still works.
+    }
+    const paint = () => {
+      const dark =
+        preference === "night" || (preference === "device" && media.matches);
+      document.documentElement.dataset.theme = dark ? "dark" : "light";
+      document.querySelectorAll("[data-theme-choice]").forEach(button => {
+        button.setAttribute(
+          "aria-pressed",
+          String(button.dataset.themeChoice === preference)
+        );
+      });
+    };
+    paint();
+    document.addEventListener("DOMContentLoaded", paint, { once: true });
+    media.addEventListener("change", paint);
+    document.addEventListener("doskvol:theme", event => {
+      if (!valid(event.detail)) return;
+      preference = event.detail;
+      try {
+        localStorage.setItem(key, preference);
+      } catch {
+        // Private browsing may deny storage; the current page still works.
+      }
+      paint();
+    });
+    window.addEventListener("storage", event => {
+      if (event.key !== key && event.key !== null) return;
+      preference = valid(event.newValue) ? event.newValue : "device";
+      paint();
+    });
+  })();
+</script><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="alternate" type="application/rss+xml" title="Doskvol Dedikoduları" href="/rss.xml"><link rel="canonical" href="https://doskvol.ink/makale/lambanin-karsisindaki-ev/"><meta name="description" content="Altıkule'de yıllardır yanmayan sokak lambası hâlâ yanıyor. Karşısındaki konağın alt katında bir aile yaşıyor. Üst kata çıkmıyorlar."><meta property="og:site_name" content="Doskvol Dedikoduları"><meta property="og:locale" content="tr_TR"><meta property="og:type" content="article"><meta property="og:title" content="Lambanın karşısındaki ev | Doskvol Dedikoduları"><meta property="og:description" content="Altıkule'de yıllardır yanmayan sokak lambası hâlâ yanıyor. Karşısındaki konağın alt katında bir aile yaşıyor. Üst kata çıkmıyorlar."><meta property="og:url" content="https://doskvol.ink/makale/lambanin-karsisindaki-ev/"><meta property="og:image" content="https://doskvol.ink/_astro/lambanin-karsisindaki-ev-ektolitografi.D5yfG1GV_V8SY9.jpeg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content="Üç çocuk eğik sokak lambasının altında duruyor. En küçüğü avuçlarını ışığa açarken karşıdaki konağın alt kat penceresinde iki kadın yamalı bir battaniye kaldırıyor."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Lambanın karşısındaki ev | Doskvol Dedikoduları"><meta name="twitter:description" content="Altıkule'de yıllardır yanmayan sokak lambası hâlâ yanıyor. Karşısındaki konağın alt katında bir aile yaşıyor. Üst kata çıkmıyorlar."><meta name="twitter:image" content="https://doskvol.ink/_astro/lambanin-karsisindaki-ev-ektolitografi.D5yfG1GV_V8SY9.jpeg"><meta name="twitter:image:alt" content="Üç çocuk eğik sokak lambasının altında duruyor. En küçüğü avuçlarını ışığa açarken karşıdaki konağın alt kat penceresinde iki kadın yamalı bir battaniye kaldırıyor."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet"><title>Lambanın karşısındaki ev | Doskvol Dedikoduları</title><link rel="stylesheet" href="/_astro/EditorialHead.C3dyOenA.css"></head><body><a class="reading-skip" href="#reading-content">Makaleye geç</a><div class="paper reading-paper"><script type="module">document.querySelectorAll(`[data-theme-choice]`).forEach(e=>{e.addEventListener(`click`,()=>{document.dispatchEvent(new CustomEvent(`doskvol:theme`,{detail:e.dataset.themeChoice}))})});</script><header class="masthead"><aside class="weather-theme" aria-label="Gazetenin hava durumu ve görünümü"><div class="weather-caption">Doskvol’da hava</div><div class="weather-choices" role="group" aria-label="Görünüm tercihi"><button type="button" data-theme-choice="day" aria-pressed="false" title="Kırık güneş — açık görünüm"><img src="/weather-day.png" alt="" width="56" height="56" loading="eager"><span>Gündüz</span></button><button type="button" data-theme-choice="night" aria-pressed="false" title="Ay ve loş bacıları — koyu görünüm"><img src="/weather-night.png" alt="" width="56" height="56" loading="eager"><span>Gece</span></button><button type="button" data-theme-choice="device" aria-pressed="true" title="Hayaletli hava — cihazın tercihini izle"><img src="/weather-device.png" alt="" width="56" height="56" loading="eager"><span>Cihaz</span></button></div></aside><div class="masthead-title"><div class="eyebrow">Akoros’un bağımsız sesi · Doskvol</div><a class="masthead-name" href="/sayi/008/">Doskvol Dedikoduları</a><div class="tagline">Duyduğunuza inanmayın. Duymadıklarınızdan korkun.</div></div></header><main id="reading-content"><header class="reading-heading"><div class="eyebrow">Dedikodular</div><h1>Lambanın karşısındaki ev</h1><p class="reading-deck">Altıkule&#39;de yıllardır yanmayan sokak lambası hâlâ yanıyor. Karşısındaki konağın alt katında bir aile yaşıyor. Üst kata çıkmıyorlar.</p><div class="reading-meta"><span>Aldo Brogan</span><a href="/takvim/">42 Kalivet 847</a><a href="/sayi/">Sayı 008</a></div></header><figure class="reading-figure"><img src="/_astro/lambanin-karsisindaki-ev-ektolitografi.D5yfG1GV_Z1xfsCC.webp" srcset="/_astro/lambanin-karsisindaki-ev-ektolitografi.D5yfG1GV_Z1f3ykB.webp 480w, /_astro/lambanin-karsisindaki-ev-ektolitografi.D5yfG1GV_Z1bBPFt.webp 960w, /_astro/lambanin-karsisindaki-ev-ektolitografi.D5yfG1GV_ZNRNqe.webp 1440w" alt="Üç çocuk eğik sokak lambasının altında duruyor. En küçüğü avuçlarını ışığa açarken karşıdaki konağın alt kat penceresinde iki kadın yamalı bir battaniye kaldırıyor." sizes="(max-width: 32rem) calc(100vw - 1.5rem), calc(92vw - 1rem)" loading="lazy" decoding="async" width="1536" height="1024" class="editorial-engraving engraving-dark"><figcaption class="caption">Altıkule’de çocuklar lambanın altında oyalanırken büyükanneyle kızı pencereyi yamalı battaniyeyle örtüyor.</figcaption></figure><article class="reading-copy" aria-label="Lambanın karşısındaki ev"><p>Altıkule’de bir sokak lambası yanmış.</p>
+<p>Bu haberi ilk duyduğumda pek heyecanlanmadım. Doskvol’de bir şeyin yanması genellikle iyi haber değildir. Fakat lambanın yıllardır sönük olduğu, hatta Çakıncıların kayıtlarında sokakta böyle bir lamba bulunmadığı söylenince gidip bakmaya karar verdim. Gaspar birkaç hafta önce bu semtte bir kulenin üst katında yemek yemişti. Ben alt kattan girdim. Kalivet’in 38’inde, Eşref vaktinde oradaydım.</p>
+<p>Lamba yanıyordu. Demir direği eğilmiş, camının bir köşesi kararmıştı. Işığı yolun tamamına yetmiyor, karşısındaki eski konağın cephesine vuruyordu. Etrafta başka lambalar vardı ama en yakındakinin ışığı çoktan sönmüştü. Konağın üst katındaki kepenkler kapalıydı. Alt kat pencerelerinden birinde çocuk oturuyordu. Beni görünce tüydü.</p>
+<p>Sokağın iki yanındaki evlerin çoğu eskiden büyük ailelere aitmiş. Şimdi bazıları küçük odalara bölünmüş, bazılarıysa kapılarını çoktan kaybetmişti. Birinin girişinde üç aileye ait çamaşırlar asılıydı. Ötekinin merdivenlerinde ateş yakılmıştı. Lambanın karşısındaki konak bunlardan daha büyük görünüyordu. Ön basamaklarının yarısı çökmüş, kapısındaki süslemelerin çoğu dökülmüştü.</p>
+<p>Kapıyı çaldım. İçeriden önce ayak sesleri, sonra bir adamın sesi geldi.</p>
+<p>“Kim?”</p>
+<p>“Gazeteden Aldo Brogan.”</p>
+<p>“Ne istiyorsunuz?”</p>
+<p>“Sokak lambasını soracağım.”</p>
+<p>Kapı biraz açıldı. “Onu biz yakmadık.”</p>
+<p>Karşımdaki adamın omzunda eski bir iş ceketi vardı. Ellerinin üzeri sıyrılmıştı. İçeriden bir kadın seslendi: “Kapıda tutma adamı. Soğuk giriyor.” Adam kenara çekildi. Böylece içeri girdim.</p>
+<p>Giriş holünün tavanı yüksekti. Sıvaların bir kısmı dökülmüştü. Duvar kâğıdı yer yer kabarmış, merdivenin karşısındaki büyük aynadan yalnızca çerçevesi kalmıştı. Merdiven yukarıya doğru kıvrılıyordu. Basamakların başına kalın bir ip gerilmişti.</p>
+<p>Alt katta bir büyükanne, kızı, damadı ve üç çocuk yaşıyordu. Büyükanne kendisini tanıtmadı. Bana oturmam için bir sandalye gösterdi, ardından damadına kapıyı kapatmasını söyledi.</p>
+<p>“Lamba yüzünden mi geldiniz?”</p>
+<p>“Evet.”</p>
+<p>“Son günlerde herkes onun yüzünden geliyor. Komşular. Yoldan geçenler. Bir de Çakıncı geldi.”</p>
+<p>Ne yaptığını sordum. Direğe bakmış, sonra gitmiş. Kendilerine bir şey sorup sormadığını öğrenmek istedim.</p>
+<p>“Burada ne zamandır oturduğumuzu.”</p>
+<p>“Ne dediniz?”</p>
+<p>“Lambanın ne zaman yakıldığını bilmediğimi.”</p>
+<p>Büyükanne konuşurken kızı pencerenin önündeki bir kumaşı katlıyordu. Damat ayakkabısının açılmış tabanına ip geçiriyordu. Çocuklardan ikisi şöminenin önünde oturmuş tahta parçalarını diziyordu. Üçüncüsü, beni pencereden gören çocuktu.</p>
+<p>“Sen niye kaçtın?” diye sordum.</p>
+<p>“Annem çağırdı.”</p>
+<p>Annesi başını kaldırdı. “Çağırmadım.”</p>
+<p>Çocuk bir süre düşündü. “Yabancı gelince içeri gireriz.”</p>
+<p>Büyükanne ona bakınca çocuk yeniden şöminenin yanına döndü.</p>
+<p>Konağın yalnızca alt katını kullanıyorlardı. Üst kata çıkan merdivenin başındaki ipi gösterip yukarıda ne olduğunu sordum.</p>
+<p>“Hanımın katı,” dedi büyükanne.</p>
+<p>“Hangi hanımın?”</p>
+<p>“Bu evin hanımını tanımam. Eskiden çalıştığım evde üst kata öyle denirdi.”</p>
+<p>Gençliğinde başka bir Altıkule konağında hizmetçilik yapmış. Orada hangi kapının ne zaman açılacağını, hangi odanın ne vakit temizleneceğini öğrenmiş.</p>
+<p>“Yukarı çıkmıyor musunuz?”</p>
+<p>“Hayır.”</p>
+<p>“Neden?”</p>
+<p>“Orası bizim değil.”</p>
+<p>“Alt kat sizin mi?”</p>
+<p>Damat başını kaldırdı. “Biz burada kalıyoruz, ağabey. O kadar.”</p>
+<p>Büyükanne konuşmayı sürdürdü. “Alt katı temiz tutabiliriz. Yukarıya yetecek insanımız yok.”</p>
+<p>Şöminedeki ateşin yanında iki sökülmüş kapı kanadı duruyordu. Birinin menteşeleri hâlâ üzerindeydi. Damat tahtalardan birini kaldırıp ateşe yerleştirdi. Evi böyle mi ısıttıklarını sordum.</p>
+<p>“Bulduğumuz odunla.”</p>
+<p>“Bu kapılar evin mi?”</p>
+<p>“Evet.”</p>
+<p>Büyükanne araya girdi. “Geçen kış üst kattaki kapılardan dördünü yaktık.”</p>
+<p>“Üst kata çıkmıyordunuz hani?”</p>
+<p>“Kapıları merdiven başına kadar indirdik. Sonra yukarı çıkmadık.”</p>
+<p>Damat ateşin önüne çömelmiş, yanan tahtanın yerini düzeltiyordu. Bu kış hangilerini yakacaklarını sordum.</p>
+<p>“Henüz karar vermedik,” dedi damat.</p>
+<p>Büyükanne, damadının sözünü tamamladı. “Önce odun bulmaya çalışacağız.”</p>
+<p>Nağme vakti ilerlerken çocuklar pencereleri dolaşmaya başladı. En küçükleri bir tabureyi sürükleyerek getirdi. Ablası tabureyi tutarken çocuk pencerenin iç kepengini kapattı. Büyükanne sandalyeden kalkmadan yön veriyordu.</p>
+<p>“Önce avlu tarafı.”</p>
+<p>“Ama burası daha yakın,” dedi çocuk.</p>
+<p>“Önce avlu tarafı.”</p>
+<p>Çocuk tabureden indi. “Niye?”</p>
+<p>“Öyle yapıyoruz.”</p>
+<p>Kızı bana dönüp gülümsedi. “Her gece böyle.”</p>
+<p>Sonra katladığı kumaşı bir kenara bırakıp öteki pencereye geçti. Üç çocuğun her biri bir kepenkle uğraşıyordu. En büyüğü en küçüğünün erişemediği mandalı kapattı. Lambaya bakan pencere en sona bırakıldı. Onu niye kapatmadıklarını sordum.</p>
+<p>“Çocuklar bakıyor,” dedi anne.</p>
+<p>En küçük çocuk pencerenin önüne geldi. “Geçen gece biri lambaya taş attı.”</p>
+<p>“Kim?”</p>
+<p>“Bilmiyorum.”</p>
+<p>“İsabet etti mi?”</p>
+<p>“Etmedi.”</p>
+<p>“Sonra?”</p>
+<p>“Kaçtı.”</p>
+<p>Damat başını kaldırmadan konuştu. “Millet geldi, buraya bakmaya başladı. Önceden sokaktan geçen adam kapıya dönüp bakmazdı.”</p>
+<p>Şimdi bakıp bakmadıklarını sordum. “Bir kısmı,” dedi. Kendilerine bir şey söyleyen olup olmadığını sorunca, bir adamın konağın boş olduğunu sandığını, çocukları görünce şaşırdığını anlattı.</p>
+<p>Büyükanne kızına döndü. “O kumaşı katlama,” dedi. “Ayır.”</p>
+<p>Kadın katladığı kumaşı yeniden açtı. Kalın, eski bir battaniyeydi. Köşelerinden birine başka renkte bir parça dikilmişti.</p>
+<p>Salonun öteki ucunda büyük bir koltuk duruyordu. Döşemesi yıpranmıştı ama diğer sandalyelerden daha temiz görünüyordu. Üzerinde kimse oturmuyordu.</p>
+<p>“Bu koltuğu kullanmıyor musunuz?” diye sordum.</p>
+<p>Ortanca çocuk cevap vermek için ağzını açtı. Sonra büyükannesine baktı.</p>
+<p>“Üstü temiz kalsın,” dedi büyükanne.</p>
+<p>“Neden?”</p>
+<p>“Çünkü oturmuyoruz.”</p>
+<p>Çocukların hiçbiri başka bir şey söylemedi.</p>
+<p>Şöminenin yanındaki küçük masada dikilmiş kumaş parçaları vardı. Bazılarının içine düğümler atılmış ipler geçirilmişti. Büyükanne, eski perdelerden ruhkıran muskaları hazırlayıp komşulara sattığını anlattı. Dikişlerin düzgünlüğü dikkatimi çekti. Bunları da eski evde mi öğrendiğini sordum.</p>
+<p>“Dikiş dikmeyi orada öğrendim. Muska yapmayı burada.”</p>
+<p>Kumaşı eline alıp yarım kalmış bir parçanın kenarını düzeltti. Kızına hangi işin ertesi sabaha kalacağını söyledi. Damadına şöminenin yanındaki kapı kanadını ateşe biraz daha yaklaştırmasını tembihledi. Ardından çocuklardan birini su getirmeye gönderdi.</p>
+<p>Kalivet’in 40’ında, Nağme vaktinde yeniden uğradım. Lamba hâlâ yanıyordu. Bu kez kapıyı büyükanne açtı. Beni görünce içeri çağırdı. Birkaç soru daha sormak istediğimi söyledim.</p>
+<p>“Yazdıklarınızı nerede yayımlıyorsunuz?”</p>
+<p>“Doskvol Dedikoduları’nda.”</p>
+<p>“Adımızı yazacak mısınız?”</p>
+<p>“İsterseniz yazmam.”</p>
+<p>“Sokağın adını da yazmayın.”</p>
+<p>“Lambadan zaten haber yapıldı.”</p>
+<p>“Lambayı yazın. Sokağı yazmayın.”</p>
+<p>Bunu kabul ettim.</p>
+<p>İçeride fazla kalmadım. Damat henüz işten dönmemişti. Kızı pencere kenarında dikiş dikiyordu. Çocuklar yine şöminenin yanındaydı.</p>
+<p>Çıkarken üst kata baktım. Merdivenin başındaki ip yerindeydi. Fakat yukarıdaki kepenklerden biri aralıktı. Kapısı sökülmüş odanın karanlığında, dışarıdaki lambadan gelen ince bir ışık çizgisi görünüyordu. Büyükanne de baktı.</p>
+<p>“Orası açık,” dedim.</p>
+<p>“Görüyorum.”</p>
+<p>“Kim açtı?”</p>
+<p>Bir süre yukarıya baktı. “Sabah kapatırız.”</p>
+<p>Başka bir şey sormadım.</p>
+<p>Sokağa çıktığımda çocuklar kapının önüne gelmişti. En küçükleri lambanın altına koştu. Ötekiler de peşinden gitti. Direğin dibinde durup yukarıya baktılar.</p>
+<p>Yolun başına kadar yürüdüm. Dönüp konağa baktığımda büyükanne alt kattaki pencerenin önündeydi. Kızıyla birlikte battaniyeyi kaldırdılar. Bir köşesini pencerenin üstündeki çıkıntıya geçirdiler, öteki köşesini mandala sıkıştırdılar. Lambanın ışığı kumaşın arkasında kaldı.</p>
+<p>Çocuklar hâlâ dışarıdaydı. En küçüğü avuçlarını ışığa doğru açmış, parmaklarının gölgesini taşların üzerinde oynatıyordu.</p><footer class="byline">— Aldo Brogan (Gaip muhabiri)</footer></article><aside class="reading-ending"><div class="eyebrow">Bu sayıdaki tefrika</div><h2><a href="/tefrika/bos-bedenler/8/">Boş Bedenler</a></h2><p>Bölüm 8: Son Tanık</p></aside><div class="reading-return"><a href="/sayi/008/">← Sayı 008</a><a href="#reading-content">Makalenin başına ↑</a></div></main><footer>Doskvol Dedikoduları · Duyduğunuza inanmayın. Duymadıklarınızdan korkun.</footer></div></body></html>
