@@ -53,6 +53,7 @@ jobs:
       actions: read
       deployments: write
       pages: write
+      pull-requests: read
       id-token: write
     environment:
       name: github-pages
@@ -87,7 +88,9 @@ jobs:
             };
             const previewBranch = (branch) => branch && !['main', 'gh-pages'].includes(branch);
             if (context.eventName === 'pull_request_target') {
-              setPreview('remove', 'pr', context.payload.number);
+              const number = context.payload.number;
+              const { data: pr } = await github.rest.pulls.get({ ...context.repo, pull_number: number });
+              if (pr.state === 'closed') setPreview('remove', 'pr', number);
             } else if (context.eventName === 'delete') {
               const branch = context.payload.ref;
               if (previewBranch(branch) && !await branchHead(branch)) setPreview('remove', 'b', branch);
@@ -166,22 +169,29 @@ jobs:
           PREVIEW_REF: ${{ steps.source.outputs.ref }}
           PREVIEW_KIND: ${{ steps.source.outputs.kind }}
         run: node scripts/merge-pages.mjs publication incoming "$MODE" "$PREVIEW_REF" "$PREVIEW_KIND"
-      - name: Save publication tree
+      - name: Prune stale previews
+        if: steps.source.outputs.mode != ''
+        id: prune
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { prunePreviews } = await import(`file://${process.env.GITHUB_WORKSPACE}/scripts/merge-pages.mjs`);
+            const [branches, pullRequests] = await Promise.all([
+              github.paginate(github.rest.repos.listBranches, { ...context.repo, per_page: 100 }),
+              github.paginate(github.rest.pulls.list, { ...context.repo, state: 'open', per_page: 100 }),
+            ]);
+            const removed = prunePreviews('publication', branches.map(branch => branch.name), pullRequests.map(pr => pr.number));
+            if (removed.length) core.info(`Removed stale previews: ${removed.join(', ')}`);
+            core.setOutput('environments', JSON.stringify(removed));
+      - name: Check publication size
         if: steps.source.outputs.mode != ''
         run: |
-          set -euo pipefail
-          cd publication
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          touch .nojekyll
-          git add --all
-          if ! git diff --cached --quiet; then
-            git commit -m 'Pages yayınını güncelle'
+          bytes=$(find publication -name .git -prune -o -type f -printf '%s\n' | awk '{bytes += $1} END {printf "%.0f", bytes}')
+          echo "Publication size: $bytes bytes"
+          if (( bytes > 1000000000 )); then
+            echo "::error::Yayın dosyaları GitHub Pages'in 1 GB sınırını aşıyor."
+            exit 1
           fi
-          # Use the authenticated parent repository for the initial branch too.
-          cd ..
-          git fetch ./publication HEAD
-          git push origin FETCH_HEAD:refs/heads/gh-pages
       - uses: actions/configure-pages@v5
         if: steps.source.outputs.mode != ''
       - uses: actions/upload-pages-artifact@v3
@@ -217,6 +227,22 @@ jobs:
         id: deployment
         with:
           artifact_name: ${{ env.PAGES_ARTIFACT_NAME }}
+      - name: Save publication tree
+        if: steps.source.outputs.mode != ''
+        run: |
+          set -euo pipefail
+          cd publication
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          touch .nojekyll
+          git add --all
+          if ! git diff --cached --quiet; then
+            git commit -m 'Pages yayınını güncelle'
+          fi
+          # Use the authenticated parent repository for the initial branch too.
+          cd ..
+          git fetch ./publication HEAD
+          git push origin FETCH_HEAD:refs/heads/gh-pages
       - name: Update preview deployment status
         if: always() && steps.preview.outputs.id != ''
         uses: actions/github-script@v7
@@ -240,25 +266,28 @@ jobs:
               auto_inactive: false,
             });
       - name: Retire replaced or removed previews
-        if: >-
-          steps.deployment.outcome == 'success' &&
-          (steps.source.outputs.mode == 'preview' || steps.source.outputs.mode == 'remove')
+        if: steps.deployment.outcome == 'success'
         uses: actions/github-script@v7
         env:
           PREVIEW_ENVIRONMENT: ${{ steps.source.outputs.environment }}
           DEPLOYMENT_ID: ${{ steps.preview.outputs.id }}
+          PRUNED_ENVIRONMENTS: ${{ steps.prune.outputs.environments }}
         with:
           script: |
-            const deployments = await github.paginate(github.rest.repos.listDeployments, {
-              ...context.repo,
-              environment: process.env.PREVIEW_ENVIRONMENT,
-            });
-            for (const deployment of deployments) {
-              if (deployment.id === Number(process.env.DEPLOYMENT_ID)) continue;
-              await github.rest.repos.createDeploymentStatus({
+            const environments = new Set(JSON.parse(process.env.PRUNED_ENVIRONMENTS));
+            if (process.env.PREVIEW_ENVIRONMENT) environments.add(process.env.PREVIEW_ENVIRONMENT);
+            for (const environment of environments) {
+              const deployments = await github.paginate(github.rest.repos.listDeployments, {
                 ...context.repo,
-                deployment_id: deployment.id,
-                state: 'inactive',
-                auto_inactive: false,
+                environment,
               });
+              for (const deployment of deployments) {
+                if (String(deployment.id) === process.env.DEPLOYMENT_ID) continue;
+                await github.rest.repos.createDeploymentStatus({
+                  ...context.repo,
+                  deployment_id: deployment.id,
+                  state: 'inactive',
+                  auto_inactive: false,
+                });
+              }
             }
