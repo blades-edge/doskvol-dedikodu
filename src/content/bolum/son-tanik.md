@@ -7,7 +7,10 @@ series: bos-bedenler.json
 episode: 8
 author:
   - dr-a-sorel.json
+shareImage: ../../assets/images/son-tanik-mum-caddesi-koprusu.avif
+shareImageAlt: Elara köprünün taş basamaklarında saklanıyor. Kanal kıyısında arka kapağı açık bir cenaze arabası ve üç kayışlı bir sedye duruyor.
 ---
+
 #### Duman vakti
 
 Corra Linde'nin çizmesinden çıkan kâğıt Voss'taydı. Elara Corven'in adının karşısındaki yeni adresin okunabilen bölümünü defterime geçirmiştim. Yazdıklarımı yeniden inceledim. Son sözcükler açıktı: köprüsünün altı. Öncesinde yalnızca mürekkep lekesi olarak gördüğüm biçimi hatırlamaya çalıştım. Kâğıt lambaya tutulduğunda iki harfin alt kısımlarını seçmiştim.
@@ -39,6 +42,8 @@ Elara'yı köprü ayağının dibinde gördüm.
 Suya inen taş basamakların üçüncüsünde oturuyordu. Dizlerini kendine çekmiş, sırtını duvara dayamıştı. Kömürsırtı'ndaki odasında sandalyeye oturduğu biçimde. Sol kolunu paltosunun içine almıştı.
 
 Adamlar onu henüz görmemişti.
+
+![Elara köprünün taş basamaklarında saklanıyor. Kanal kıyısında arka kapağı açık bir cenaze arabası ve üç kayışlı bir sedye duruyor.](../../assets/images/son-tanik-mum-caddesi-koprusu.avif)
 
 Fener köprü ayağına döndü. Brandaları kaldıran adamlardan biri basamaklara yürüdü.
 
@@ -259,6 +264,8 @@ Ayırt edici işaret: Yok.
 Voss kâğıdı gördü. Elini uzatmadı.
 
 “Bu sizde kalsın,” dedi.
+
+![Sorel üzerinde iki sütun ve bir kemer bulunan kâğıdı fenere tutuyor. Elara ve eli sargılı Voss taş basamaklarda kâğıda bakıyor.](../../assets/images/son-tanik-sukunet-kagidi.avif)
 
 Elara iki adamın yardımıyla basamakları çıktı. Voss onların arkasından yürüdü.
 
