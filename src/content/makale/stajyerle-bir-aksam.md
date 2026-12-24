@@ -6,7 +6,11 @@ description: >
 author:
   - gaspar-merrow.json
 section: Dedikodular
+cover: ../../assets/images/stajyerle-bir-aksam-ektolitografi.avif
+coverAlt: Gaspar ahşap kutunun çarpık kapağını kaldırırken Pell eğilip kutudaki üç küçük mantara bakıyor.
+coverCaption: Pell Ashby, Gaspar Merrow’un mutfakta mantar yetiştirdiği bahçe kutusuna bakıyor.
 ---
+
 Gazetemize yeni gelenlerin pek azı ilk haftalarında kendilerini rahat hisseder. Kimisi Yazı İşleri'nin kapısından içeri girerken şapkasını çıkarır, kimisi elindeki kâğıtları nereye bırakacağını bilemez. Pell Ashby ise sabahları kahve getirir.
 
 Bunu kendisine kimsenin görev olarak verdiğini sanmıyorum. Yalnızca bir sabah elinde fincanlarla çıkageldi, ertesi sabah yine geldi. Benimkini de getirmeye başladı. Bir keresinde masamda bulunmadığım için kahveyi yanına küçük bir tabak koyarak bırakmıştı. Tabağın altında, fincanın ahşap üzerinde iz bırakmaması için katlanmış bir kâğıt vardı.
