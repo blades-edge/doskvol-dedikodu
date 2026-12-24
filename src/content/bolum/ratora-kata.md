@@ -44,7 +44,7 @@ Eldivenli adam giderken kapıda durup tayfaya bir kez daha baktı. Gözü Örs't
 
 ## III. Ratora Kata
 
-Ad Severosçaydı. Gümüş ilk duyduğunda bunun hayatla ilgili bir şey olabileceğini düşündü; kelimelerin kökünde, kulağına tanıdık gelen bir canlılık vardı. Ama düşünmek yetmiyordu. Bilen birinin söylemesi gerekiyordu.
+Ad antik Severosçaydı. Gümüş ilk duyduğunda bunun hayatla ilgili bir şey olabileceğini düşündü; kelimelerin kökünde, kulağına tanıdık gelen bir canlılık vardı. Ama düşünmek yetmiyordu. Bilen birinin söylemesi gerekiyordu.
 
 Yankı, Altıkule'ye gitti. Gözyaşı Kadını'nın Şapeli'nde, mumların hiç tam olarak yanmadığı o soğuk taş odada Peder Yoren onu dinledi. Adı duyunca bir süre konuşmadı. Sonra anlattı; bildiğini değil, duyduğunu. Anlatılanlara göre Ratora Kata, bir ölüyü yeniden diriltme ritüeliydi. Bir ruhun bir bedene yerleşip onu ele geçirmesi değil. Yaşayanların özünü emerek ayakta kalan bir vampirin yarım hayatı da değil. Tam bir dönüş. Ölünün yeniden nefes alması. Peder bunu anlatırken sesini alçaltmadı; ama her cümlenin sonunda, söylediğini geri almak ister gibi bir süre bekledi. İşe yarayıp yaramadığını soran Yankı'ya cevap vermedi. Bunu gören birini tanımıyordu.
 
@@ -90,7 +90,7 @@ Hedefi Elstera Avrathi'ydi: İruvya'nın şehirdeki konsolosu, elli dokuz yaşı
 
 ![Gümüş baloda yüzüklü elini göğsüne kaldırarak konuşuyor. Elstera Avrathi elinde yelpazesiyle ona bakıyor.](../../assets/images/ratora-kata-balo.avif)
 
-Alev Çemberi'nin niyetlerini sordu Gümüş, ama bir tüccarın merakıyla: eski eserlere yatırım yapanlar, nadir parçalar, değerini bilen koleksiyonerler. Elstera bir şeyler anlattı. Kütüphanede çok eski bir ritüel olduğunu, Severosça yazıldığını, dilini henüz kimsenin çözemediğini. Bunu bir sırrı verir gibi değil, bir eksikliği itiraf eder gibi söyledi.
+Alev Çemberi'nin niyetlerini sordu Gümüş, ama bir tüccarın merakıyla: eski eserlere yatırım yapanlar, nadir parçalar, değerini bilen koleksiyonerler. Elstera bir şeyler anlattı. Kütüphanede çok eski bir ritüel olduğunu, antik Severos yazısıyla yazıldığını, dilini henüz kimsenin çözemediğini. Bunu bir sırrı verir gibi değil, bir eksikliği itiraf eder gibi söyledi.
 
 Balodan birlikte ayrıldılar. Kapı kapandı.
 
@@ -234,7 +234,7 @@ Dördüncü katın kapısını iskelet anahtarıyla açtıklarında karşıları
 
 Kütüphane devasaydı. Rafların ucu görünmüyordu; tavana kadar uzanan merdivenler, kilitli camlı dolaplar, masaların üzerinde açık bırakılmış atlaslar. Aşağıdan adamlar geliyordu. Vakit yoktu.
 
-Ayaz rafların arasına daldı. Hızlı arıyordu; eli sırtları, etiketleri, Severosça harfleri tarıyordu. Ve buldu. Ratora Kata. Bir tomar, ip bağlı, kenarları kararmış. Sol eliyle raftan çekip doğrudan sırtındaki çantaya soktu ve çantanın ağzını bağladı. Ama tomarı çekerken rafın kenarındaki gevşek kâğıtlar kaymıştı ve sağ eli, düşmesinler diye, onları kavradı. Bir avuç dolusu. Onlardan biri lanetliydi.
+Ayaz rafların arasına daldı. Hızlı arıyordu; eli sırtları, etiketleri, antik Severosça harfleri tarıyordu. Ve buldu. Ratora Kata. Bir tomar, ip bağlı, kenarları kararmış. Sol eliyle raftan çekip doğrudan sırtındaki çantaya soktu ve çantanın ağzını bağladı. Ama tomarı çekerken rafın kenarındaki gevşek kâğıtlar kaymıştı ve sağ eli, düşmesinler diye, onları kavradı. Bir avuç dolusu. Onlardan biri lanetliydi.
 
 Ayaz'ın sağ eli kapanmıştı. Açmak istedi; parmakları dinlemedi. Bir şey koluna yürüyordu, soğuk, inatçı, bir isim fısıldar gibi. Ayaz dişlerini sıktı ve karşı koydu. Lanet onu almadı. Ama eli kâğıtları bırakmıyordu. Ritüel sırtındaki çantadaydı; ne olduğunu bilmediği kâğıtlar sağ elindeydi ve o el artık ona ait değildi.
 
@@ -264,7 +264,7 @@ Aynı gece tayfanın adı şehirde biraz daha fazla anıldı. Sentraliya Kulüb�
 
 Ritüel bodrumdaki masanın üzerinde duruyordu. Ayaz'ın sağ eli sonunda açılmıştı; ama ancak kâğıtları masaya bıraktığında. Bıraktığı kâğıtların hangisinin lanetli olduğunu kimse bilmiyordu. Hurda hepsini maşayla birer birer bir kutuya koydu ve kutuyu kapattı. Ratora Kata'yı o kutudan uzakta, masanın öbür ucunda bıraktı.
 
-Tomar Severosçaydı. Kimse okuyamıyordu. Alev Çemberi de okuyamamıştı. Arı Kovanı'na teslim edilmesi gerekiyordu; sekiz mangırlık ganimet onu bekliyordu. Ama o gece teslim edilmedi. Yetişmedi.
+Tomar antik Severosçaydı. Kimse okuyamıyordu. Alev Çemberi de okuyamamıştı. Arı Kovanı'na teslim edilmesi gerekiyordu; sekiz mangırlık ganimet onu bekliyordu. Ama o gece teslim edilmedi. Yetişmedi.
 
 Gümüş kiralık odasına döndüğünde camdaki buğu yerindeydi. Garan sandalyesinde oturuyordu. Gümüş kapıyı kapattı ve ceketini çıkarmadan yatağın kenarına oturdu.
 
@@ -273,5 +273,3 @@ Bir süre ikisi de konuşmadı. Sonra Garan başını kaldırdı. İlk gece “N
 Bu kez başka bir şey sordu.
 
 “Ne zaman?”
-
-_Beşinci bölümün sonu._
