@@ -6,8 +6,14 @@ description: >-
 author:
   - amaris-quell.json
 section: Haberler
+cover: ../../assets/images/bodrumda-bir-gece-amarisin-eli.avif
+coverAlt: >-
+  Koyu tezgâhta duran bir el. Elin sırtında ince küf izleri, bir parmak ucunda
+  hafif bir çift çizgi ve sağ alt kenarda ayrı bir koyu leke görülüyor.
+coverCaption: Amaris Quell’in elinin matbaa bodrumunda çekilen deneme pozundan ektolitografi.
 ---
-*Yeni baskı tekniğimiz ve gazetemizin yeni fiyatı üzerine çok mektup aldık. Sorularınızı, bundan böyle gazetemizde yazacak olan doğa tarihçisi Amaris Quell'e ilettik.*
+
+_Yeni baskı tekniğimiz ve gazetemizin yeni fiyatı üzerine çok mektup aldık. Sorularınızı, bundan böyle gazetemizde yazacak olan doğa tarihçisi Amaris Quell'e ilettik._
 
 Ressamımız o kadar hızlı çizmiyor. Resimleri bir küf yapıyor.
 
