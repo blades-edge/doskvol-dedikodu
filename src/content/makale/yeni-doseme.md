@@ -8,7 +8,11 @@ author:
   - vaurin-prichard.json
 section: Haberler
 district: Nizamhane
+cover: ../../assets/images/yeni-doseme-ektolitografi.avif
+coverAlt: Kapı eşiğinden bakıldığında açık renkli yeni taşlar ön planı dolduruyor. Soldaki duvar lambası döşemeyi aydınlatıyor, ressam sağda çalışma masasının yanında oturuyor.
+coverCaption: Nizam Duvarı’ndaki ressam atölyesinin yenilenen döşemesi.
 ---
+
 Kalivet'in 36'sında masamın çekmecesindeki zarfları çıkardım. Strangford dosyasının sayfalarını yeniden saydım. On bir sayfanın hepsi yerindeydi. Sekizinci sayfadaki mühür baskısını kontrol ettim. Ardından Bataklık'tan getirdiğim kırmızı toprak örneğinin bulunduğu zarfı açtım. Kalan parçalar kâğıdın içindeydi.
 
 Zarfları yerlerine koydum. Rıhtım'dan aldığım küçük kilidi çekmeceye taktım. Demir sürgüsü ilk denememde yerine oturmadı. İkinci denemede kapandı.
