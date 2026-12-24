@@ -16,7 +16,7 @@ author:
 
 ## I. Sandalyedeki Adam
 
-Gümüş'ün kiralık odasında iki sandalye vardı. Birinde Gümüş oturuyordu. Ötekinde, Gaddoc İstasyonu'ndaki o koridordan beri, sırtına ince bir tığ gibi saplanan şişin açtığı delikle bir demirdar oturuyordu.
+Gümüş kiralık odasında yatağın kenarına oturmuştu. Karşısındaki sandalyede, Gaddoc İstasyonu'ndaki o koridordan beri, sırtına ince bir tığ gibi saplanan şişin açtığı delikle bir demirdar oturuyordu.
 
 Adı Garan'dı. Gümüş bunu öğrenmişti; Garan'ın kendisinden değil. Garan konuşmuyordu. Bir kez, o ilk gece, “Neden?” diye sormuştu. O günden beri ne bir soru sormuş ne de bir cevap beklemişti. Odanın soğuğu ondan geliyordu. Pencerenin camında, ışık nereden vurursa vursun, onun oturduğu yerin buğusu hiç kalkmıyordu.
 
@@ -38,7 +38,7 @@ Kraliçe, yani Djera Maha, aşağıdakilerle görüşmezdi. Bunu kimse açıkça
 
 Ritüelin adı Ratora Kata'ydı.
 
-Eldivenli adam giderken kapıda durup tayfaya bir kez daha baktı. Gözü Örs'te kaldı. Arı Kovanı tayfanın çoğunu tanıyordu; onu tanımıyordu. Hakkında duydukları, başına iş açmaktan çekinmeyen, konuşarak anlaşılması güç biri olduğuydu. Örs bakışa bakışla karşılık verdi. Brina Welker'di adı; Kömürsırtı'nda, Akoros'lu bir dökümhane işçisi ailesinin kızı. Bu işlere bulaşmadan önce fabrika grevlerinde gözcülük ve korumalık yapmıştı. Ellerindeki sargılar hiçbir zaman tam olarak temiz olmazdı. Adam bir şey demeden çıktı.
+Eldivenli adam giderken kapıda durup tayfaya bir kez daha baktı. Gözü Örs'te kaldı. Arı Kovanı tayfanın çoğunu tanıyordu; onu tanımıyordu. Hakkında duydukları, başına iş açmaktan çekinmeyen, konuşarak anlaşılması güç biri olduğuydu. Örs bakışa bakışla karşılık verdi. Brina Welker'di adı; Kömürsırtı'nda, Akoroslu bir dökümhane işçisi ailesinin kızı. Bu işlere bulaşmadan önce fabrika grevlerinde gözcülük ve korumalık yapmıştı. Ellerindeki sargılar hiçbir zaman tam olarak temiz olmazdı. Adam bir şey demeden çıktı.
 
 “Arılar,” dedi Örs kapı kapandığında. “Bal yapmazlar. Bal satarlar.”
 
@@ -104,7 +104,7 @@ Aynı günlerde Hurda ile Ayaz, Sentraliya Kulübü'nün karşısındaki bir kah
 
 ## VI. Karan
 
-Elstera, Gümüş'ü müzeye en kalabalık saatte götürdü ve herkese tanıştırdı. Bir Meclis üyesinin karısına, bir ressama, salonun bir köşesinde hiç gülmeyen bir yargıca. Her seferinde Gümüş'ü aynı adla, aynı unvanla tanıttı: dün gece balodan aklında kalan adla. Gümüş her ele aynı sıcaklıkla uzandı. Bu yüzlerin bir gün onu yeniden göreceğini, ve gördüklerinde başka bir adı hatırlayacaklarını biliyordu.
+Elstera, Gümüş'ü müzeye en kalabalık saatte götürdü ve onu oradakilerle tanıştırdı. Bir Meclis üyesinin karısına, bir ressama, salonun bir köşesinde hiç gülmeyen bir yargıca. Her seferinde Gümüş'ü aynı adla, aynı unvanla tanıttı: dün gece balodan aklında kalan adla. Gümüş her ele aynı sıcaklıkla uzandı. Bu yüzlerin bir gün onu yeniden göreceğini ve gördüklerinde başka bir adı hatırlayacaklarını biliyordu.
 
 Kapıda görevli adını sordu. Gümüş söyledi. Ve adının sonuna, aynı nefeste, bir başka adı ekledi. Yanında getirdiğini de adıyla geçirmek zorundaydı.
 
@@ -156,13 +156,13 @@ Hurda bir şey daha söylemek için ağzını açtı, sonra kapattı. Çatı pla
 
 Asansör sarsılarak indi. Eksi ikinci kattı. Kapı açıldığında karşılarında uzun, alçak tavanlı bir oda vardı: muhafızların dinlenme odası. On iki kişi. Kimisi kart oynuyor, kimisi bir sıranın üzerinde uyuyordu. Biri başını kaldırdı ve tesisatçılara bakıp yeniden kartlarına döndü.
 
-Odanın arkasında binanın kalbi vardı. Hurda eski tip bir sistem bekliyordu; bildiği, gözü kapalı söküp takabileceği bir şey. Ama bu yeniydi. Bütün binanın güç kaynağı artık buradan yönetiliyordu: elektroplazmanın yürüdüğü kalın borular, pompalar, ve hepsini birbirine bağlayan, Hurda'nın daha önce görmediği bir düzenek. Hurda bir süre baktı. Eldivenini çıkarıp borulardan birine elinin tersiyle dokundu, sıcaklığını, titreşimini dinledi. Basıncın nerede toplandığını, hangi vananın her şeyi birbirine bağladığını bir dakika içinde buldu. Sonra Yankı'ya döndü.
+Odanın arkasında binanın kalbi vardı. Hurda eski tip bir sistem bekliyordu; bildiği, gözü kapalı söküp takabileceği bir şey. Ama bu yeniydi. Bütün binanın güç kaynağı artık buradan yönetiliyordu: elektroplazmanın yürüdüğü kalın borular, pompalar ve hepsini birbirine bağlayan, Hurda'nın daha önce görmediği bir düzenek. Hurda bir süre baktı. Eldivenini çıkarıp borulardan birine elinin tersiyle dokundu, sıcaklığını, titreşimini dinledi. Basıncın nerede toplandığını, hangi vananın her şeyi birbirine bağladığını bir dakika içinde buldu. Sonra Yankı'ya döndü.
 
 Yankı çantasından elektroplazma şişelerini çıkardı. Kısa bir aşırı yük. Fazlası değil. Hurda şişeleri pompaların besleme hattına bağladı ve bir valfi çevirdi. Önce bir uğultu, sonra bir gümbürtü. Borular titredi, pompaların birinden mavi bir ışık sızdı ve söndü. Gümbürtü binanın içinde yukarı doğru tırmandı. Galeride, Gümüş bile duydu.
 
 Muhafızlar ayağa fırladı. Kartlar yere saçıldı, uyuyan sıradan yuvarlandı. “Ne oluyor?” Pompaların arasından ince, mavimsi bir duman yükseliyordu. Biri “Yangın!” diye bağırdı ve köşedeki su kovasını kaptı.
 
-Ayaz bir an içinde anladı. Elektroplazma suyla buluşursa odada kimse sağ kalmazdı; ne muhafızlar, ne tayfa. Adamın üzerine atıldı, kovayı tutan kolunu yakaladı. Kova havada döndü. Suyun çoğu Ayaz'ın göğsüne, yere, adamın kendi çizmelerine boşaldı; ama bir kısmı sıçradı, borulara değdi. Bir çatırtı, bir parıltı, ve havaya acı, metalik bir buhar karıştı. Odadaki herkes soludu. Önce bir karıncalanma, sonra ağızda metalik bir tat, sonra baş dönmesi. Muhafızlar öksürüyor, gözlerini ovuşturuyordu. Tayfa da az da olsa zehirlenmişti. Ayaz dişlerini sıktı. Dayandılar.
+Ayaz bir an içinde anladı. Elektroplazma suyla buluşursa odada kimse sağ kalmazdı; ne muhafızlar ne tayfa. Adamın üzerine atıldı, kovayı tutan kolunu yakaladı. Kova havada döndü. Suyun çoğu Ayaz'ın göğsüne, yere, adamın kendi çizmelerine boşaldı; ama bir kısmı sıçradı, borulara değdi. Bir çatırtı, bir parıltı ve havaya acı, metalik bir buhar karıştı. Odadaki herkes soludu. Önce bir karıncalanma, sonra ağızda metalik bir tat, sonra baş dönmesi. Muhafızlar öksürüyor, gözlerini ovuşturuyordu. Tayfa da az da olsa zehirlenmişti. Ayaz dişlerini sıktı. Dayandılar.
 
 Kovayı kapan adam hâlâ şaşkın, ıslak çizmelerine bakıyordu. Tayfa üzerine yüklendi. “Elektroplazmaya su mu atılır?” dedi Hurda, bütün odanın duyacağı bir sesle. “Böyle şey mi olur?” dedi Yankı. “Bu boruları kim döşemiş?” Örs adamın elindeki boş kovayı alıp yere bıraktı, hiçbir şey söylemeden. Muhafızlar dönüp adama baktı; kimse artık tesisatçılara bakmıyordu.
 
@@ -252,13 +252,13 @@ Sonraki günlerde hepsinin kollarında, kaburgalarında, kalçalarında morlukla
 
 Gümüş onlarla aşağı inmedi. Merdivenlerden, binanın önünden, kargaşanın içinden, müzeyi gezmeye gelmiş bir tüccarın rahatlığıyla çıktı. Kulüp üyeleri koridorlarda koşturuyor, görevliler birbirine bağırıyordu. Gümüş'ün ceketi kusursuzdu. Saçı yerindeydi. Ama yine de göze batıyordu: kargaşanın içinde sakin kalan tek kişi oydu.
 
-Kapıda bir görevli onu durdurdu. Gümüş konuşmaya başladı. Balodan, Elstera'dan, müzenin ne kadar etkileyici olduğundan, ve tuvaletin ne kadar talihsiz bir kaza olduğundan. Konuşmaya devam etti. Görevli dinledi. Ama Gümüş konuşurken bir şeyin içinde gevşediğini hissetti.
+Kapıda bir görevli onu durdurdu. Gümüş konuşmaya başladı. Balodan, Elstera'dan, müzenin ne kadar etkileyici olduğundan ve tuvaletin ne kadar talihsiz bir kaza olduğundan. Konuşmaya devam etti. Görevli dinledi. Ama Gümüş konuşurken bir şeyin içinde gevşediğini hissetti.
 
 Gaddoc İstasyonu'nun koridorunda, bir zamanlar, bir yan bakışa şişle cevap vermişti. Şimdi, bu kapının önünde, bir görevliyi ikna etmek için konuşurken, aklına gelen şiş değildi. Ratora Kata'ydı. Bir ölünün kalkıp yeniden nefes alması. Bunun mümkün olabileceği. Bir ölümü geri alabilecek olmak.
 
 Görevli onu bıraktı. Gümüş sokağa çıktı. Ama o düşünce onunla birlikte çıktı ve bir daha bırakmadı.
 
-Aynı gece tayfanın adı şehirde biraz daha fazla anıldı. Sentraliya Kulübü'nde bir şeyler olmuştu, ve Alev Çemberi'nin herkesin adamı vardı.
+Aynı gece tayfanın adı şehirde biraz daha fazla anıldı. Sentraliya Kulübü'nde bir şeyler olmuştu ve Alev Çemberi'ndeki herkesin adamı vardı.
 
 ## XIV. Söz
 
@@ -266,7 +266,7 @@ Ritüel bodrumdaki masanın üzerinde duruyordu. Ayaz'ın sağ eli sonunda açı
 
 Tomar Severosçaydı. Kimse okuyamıyordu. Alev Çemberi de okuyamamıştı. Arı Kovanı'na teslim edilmesi gerekiyordu; sekiz mangırlık ganimet onu bekliyordu. Ama o gece teslim edilmedi. Yetişmedi.
 
-Gümüş kiralık odasına döndüğünde camdaki buğu yerindeydi. Garan sandalyesinde oturuyordu. Gümüş kapıyı kapattı ve ceketini çıkarmadan öbür sandalyeye oturdu.
+Gümüş kiralık odasına döndüğünde camdaki buğu yerindeydi. Garan sandalyesinde oturuyordu. Gümüş kapıyı kapattı ve ceketini çıkarmadan yatağın kenarına oturdu.
 
 Bir süre ikisi de konuşmadı. Sonra Garan başını kaldırdı. İlk gece “Neden?” diye sormuştu.
 
