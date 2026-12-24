@@ -5,6 +5,9 @@ description: >-
   getirdiği söyleniyor. Gümüş'ün odasındaki hayalet de bunu duymuştur.
 series: doskvol-gunlukleri.json
 episode: 5
+shareImage: ../../assets/images/ratora-kata-mudurun-odasi.avif
+shareImageAlt: >-
+  Örs, sargılı eliyle müdürün bileğini masanın kenarında tutuyor. Yanındaki Hurda kemerindeki küçük şişeye uzanıyor.
 author:
   - altinci-sandalye.json
 ---
@@ -18,6 +21,8 @@ Gümüş'ün kiralık odasında iki sandalye vardı. Birinde Gümüş oturuyordu
 Adı Garan'dı. Gümüş bunu öğrenmişti; Garan'ın kendisinden değil. Garan konuşmuyordu. Bir kez, o ilk gece, “Neden?” diye sormuştu. O günden beri ne bir soru sormuş ne de bir cevap beklemişti. Odanın soğuğu ondan geliyordu. Pencerenin camında, ışık nereden vurursa vursun, onun oturduğu yerin buğusu hiç kalkmıyordu.
 
 Gümüş ona tayfadan söz etti. Yapılacak işlerden, bir demirdarın ölümdiyarında edindiği sabrın burada da işe yarayabileceğinden. Kelimelerini seçerek konuştu, bir müşteriye mal anlatır gibi. Garan dinledi mi, bilinmez. Gözlerini Gümüş'ün yüzünden ayırmadı; ama oradan, kapıya, pencereye ya da başka bir yere bakmaya da hiç ihtiyaç duymuyor gibiydi.
+
+![Gümüş dar odasında yatağın kenarında oturmuş konuşuyor. Buğulu pencerenin önündeki sandalyede demirdar teçhizatlı Garan’ın solgun hayaleti oturuyor.](../../assets/images/ratora-kata-sandalyedeki-adam.avif)
 
 Aynı saatlerde Hurda atölyesindeydi, her zaman olduğu gibi. Tezgâhın üzerinde yarısı sökülmüş bir düzenek, bir köşede kaynamaya bırakılmış, kokusu tavana yapışan bir karışım vardı. Sis'ten günlerdir haber yoktu. Kimse nerede olduğunu bilmiyordu. Bodrumdaki sandalyesi masanın altına itilmiş duruyordu; kimse onu çekip oturmadı.
 
@@ -42,6 +47,8 @@ Eldivenli adam giderken kapıda durup tayfaya bir kez daha baktı. Gözü Örs't
 Ad Severosçaydı. Gümüş ilk duyduğunda bunun hayatla ilgili bir şey olabileceğini düşündü; kelimelerin kökünde, kulağına tanıdık gelen bir canlılık vardı. Ama düşünmek yetmiyordu. Bilen birinin söylemesi gerekiyordu.
 
 Yankı, Altıkule'ye gitti. Gözyaşı Kadını'nın Şapeli'nde, mumların hiç tam olarak yanmadığı o soğuk taş odada Peder Yoren onu dinledi. Adı duyunca bir süre konuşmadı. Sonra anlattı; bildiğini değil, duyduğunu. Anlatılanlara göre Ratora Kata, bir ölüyü yeniden diriltme ritüeliydi. Bir ruhun bir bedene yerleşip onu ele geçirmesi değil. Yaşayanların özünü emerek ayakta kalan bir vampirin yarım hayatı da değil. Tam bir dönüş. Ölünün yeniden nefes alması. Peder bunu anlatırken sesini alçaltmadı; ama her cümlenin sonunda, söylediğini geri almak ister gibi bir süre bekledi. İşe yarayıp yaramadığını soran Yankı'ya cevap vermedi. Bunu gören birini tanımıyordu.
+
+![İşlemeli tören giysisiyle Peder Yoren, taş şapelde Yankı’ya bir şey anlatıyor. Aralarında kısa mumlar yanıyor, Yankı’nın kulağının arkasından kuş tüyleri çıkıyor.](../../assets/images/ratora-kata-gozyasi-kadininin-sapeli.avif)
 
 Gümüş'ün bunu anlatması gereken biri vardı.
 
@@ -80,6 +87,8 @@ Gümüş bu iş için hiç olmadığı kadar hazırlandı. Gecepazarı'nda bir t
 Şehrin önemli adları oradaydı. Meclis üyeleri, konsoloslar, bir kervan tüccarının bütün bir semti satın alabileceği kadar parası olanlar. Gümüş aralarına bir tüccar olarak karıştı. Kimse ona sormadı; o kıyafetle sorulmazdı.
 
 Hedefi Elstera Avrathi'ydi: İruvya'nın şehirdeki konsolosu, elli dokuz yaşında, Yedili'den biri. Gümüş ona doğrudan yaklaşmadı. Önce kadının dinlediği bir konuşmaya katıldı, bir fiyatı düzeltti, bir İruvya limanından söz etti. Ticaretten anlayan birinin rahatlığıyla konuştu; bir yerde centilmen, bir yerde gereğinden bir parmak daha cüretkâr. Elstera önce kaşını kaldırdı, sonra gülümsedi. Gece ilerledikçe Gümüş'le konuşmak için başkalarının yanından ayrıldı.
+
+![Gümüş baloda yüzüklü elini göğsüne kaldırarak konuşuyor. Elstera Avrathi elinde yelpazesiyle ona bakıyor.](../../assets/images/ratora-kata-balo.avif)
 
 Alev Çemberi'nin niyetlerini sordu Gümüş, ama bir tüccarın merakıyla: eski eserlere yatırım yapanlar, nadir parçalar, değerini bilen koleksiyonerler. Elstera bir şeyler anlattı. Kütüphanede çok eski bir ritüel olduğunu, Severosça yazıldığını, dilini henüz kimsenin çözemediğini. Bunu bir sırrı verir gibi değil, bir eksikliği itiraf eder gibi söyledi.
 
@@ -122,6 +131,8 @@ Eşlikçi koridorda bekliyordu. Lambalardan biri titredi. Adam başını kaldır
 Gümüş camı tuvalete attı, kapıyı arkasından çekti ve yürüdü. Koşmadı.
 
 Tuvalet patladı. Su, borulardan, lavabodan, duvarın içinden, tavandaki bir menfezden fışkırdı. Galeriden çığlıklar yükseldi. Gümüş tayfaya işaret vermek için pencereye vardığında aşağıda, servis kapısının önünde, iki tesisatçı çoktan durmuştu. Gerçek tesisatçılar. Kontratları olan, çağrılınca gelen.
+
+![Gümüş müze koridorundan yürüyerek uzaklaşıyor. Arkasındaki kapının altından ve menfezden su fışkırıyor.](../../assets/images/ratora-kata-tesisat.avif)
 
 Örs onlara doğru yürüdü. “Çekilin,” dedi. “Burası bizim mıntıka.”
 
@@ -185,6 +196,8 @@ Müdür sert, katı, dikkatli biriydi. Tesisatçıların yüzüne değil, elleri
 
 Eli masanın kenarındaki düğmeye uzanıyordu. Örs ondan hızlıydı. Elini tuttu. Sıkmadı. Yalnızca orada tuttu.
 
+![Örs, sargılı eliyle müdürün bileğini masanın kenarında tutuyor. Yanındaki Hurda kemerindeki küçük şişeye uzanıyor.](../../assets/images/ratora-kata-mudurun-odasi.avif)
+
 Dışarıda Ayaz ile Yankı merdivenin başına varmıştı. Kimse onları görmedi.
 
 Hurda kemerindeki şişeyi yere çarptı. Sükût İksiri. Oda sessizliğe gömüldü. Hurda ile Örs aynı anda daldılar: Örs müdüre, Hurda eşlikçiye. Kavga kısa sürdü ve hiç ses çıkarmadı. Bir sandalye devrildi, bir mürekkep hokkası halıya döküldü, bir yumruk bir çeneye indi. Müdür son anda belinden bir silah çekti ve ateş etti. Kurşun Hurda'nın kolunu sıyırdı. Patlamanın sesi de sessizliğin içinde kayboldu. Sonra müdür yerdeydi, eşlikçi de. Örs ikisini de kendi kelepçeleriyle masanın ayağına bağladı.
@@ -224,6 +237,8 @@ Kütüphane devasaydı. Rafların ucu görünmüyordu; tavana kadar uzanan merdi
 Ayaz rafların arasına daldı. Hızlı arıyordu; eli sırtları, etiketleri, Severosça harfleri tarıyordu. Ve buldu. Ratora Kata. Bir tomar, ip bağlı, kenarları kararmış. Sol eliyle raftan çekip doğrudan sırtındaki çantaya soktu ve çantanın ağzını bağladı. Ama tomarı çekerken rafın kenarındaki gevşek kâğıtlar kaymıştı ve sağ eli, düşmesinler diye, onları kavradı. Bir avuç dolusu. Onlardan biri lanetliydi.
 
 Ayaz'ın sağ eli kapanmıştı. Açmak istedi; parmakları dinlemedi. Bir şey koluna yürüyordu, soğuk, inatçı, bir isim fısıldar gibi. Ayaz dişlerini sıktı ve karşı koydu. Lanet onu almadı. Ama eli kâğıtları bırakmıyordu. Ritüel sırtındaki çantadaydı; ne olduğunu bilmediği kâğıtlar sağ elindeydi ve o el artık ona ait değildi.
+
+![Ayaz kütüphane raflarının arasında ipli tomarı sol eliyle çantasına koyarken sağ yumruğunda gevşek kâğıtları sıkıyor.](../../assets/images/ratora-kata-kutuphane.avif)
 
 Merdivenin başında üç adam belirdi. Örs onları karşıladı. Üç fırlatma bıçağı attı; biri bir adamın kolunu çizdi, ikisi rafların tahtasına saplandı. Adamlar üzerine çullandı. Biri bıçağını Örs'ün bacağına indirmek üzereyken Örs son anda yana kaçtı. Hurda da daldı. Örs yaralandı ama ağır değil.
 
