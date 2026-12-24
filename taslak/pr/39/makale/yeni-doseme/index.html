@@ -1,0 +1,149 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script>
+  (() => {
+    const key = "doskvol-appearance";
+    const valid = value => ["day", "night", "device"].includes(value);
+    const media = window.matchMedia("(prefers-color-scheme: dark)");
+    let preference = "device";
+    try {
+      const saved = localStorage.getItem(key);
+      if (valid(saved)) preference = saved;
+    } catch {
+      // Private browsing may deny storage; the current page still works.
+    }
+    const paint = () => {
+      const dark =
+        preference === "night" || (preference === "device" && media.matches);
+      document.documentElement.dataset.theme = dark ? "dark" : "light";
+      document.querySelectorAll("[data-theme-choice]").forEach(button => {
+        button.setAttribute(
+          "aria-pressed",
+          String(button.dataset.themeChoice === preference)
+        );
+      });
+    };
+    paint();
+    document.addEventListener("DOMContentLoaded", paint, { once: true });
+    media.addEventListener("change", paint);
+    document.addEventListener("doskvol:theme", event => {
+      if (!valid(event.detail)) return;
+      preference = event.detail;
+      try {
+        localStorage.setItem(key, preference);
+      } catch {
+        // Private browsing may deny storage; the current page still works.
+      }
+      paint();
+    });
+    window.addEventListener("storage", event => {
+      if (event.key !== key && event.key !== null) return;
+      preference = valid(event.newValue) ? event.newValue : "device";
+      paint();
+    });
+  })();
+</script><link rel="icon" type="image/svg+xml" href="/taslak/pr/39/favicon.svg"><meta name="robots" content="noindex, nofollow"><link rel="alternate" type="application/rss+xml" title="Doskvol Dedikoduları" href="/taslak/pr/39/rss.xml"><link rel="canonical" href="https://doskvol.ink/taslak/pr/39/makale/yeni-doseme/"><meta name="description" content="Nizam Duvarı'ndaki kazı alanında panolar kalktı. Çöken atölyenin sahibi döndüğünde döşemesini yenilenmiş buldu. Komşu atölyedeki heykeltıraş ise çöküntünün ertesi sabahı süpürdüklerini saklamıştı."><meta property="og:site_name" content="Doskvol Dedikoduları"><meta property="og:locale" content="tr_TR"><meta property="og:type" content="article"><meta property="og:title" content="Yeni döşeme | Doskvol Dedikoduları"><meta property="og:description" content="Nizam Duvarı'ndaki kazı alanında panolar kalktı. Çöken atölyenin sahibi döndüğünde döşemesini yenilenmiş buldu. Komşu atölyedeki heykeltıraş ise çöküntünün ertesi sabahı süpürdüklerini saklamıştı."><meta property="og:url" content="https://doskvol.ink/taslak/pr/39/makale/yeni-doseme/"><meta property="og:image" content="https://doskvol.ink/taslak/pr/39/_astro/yeni-doseme-ektolitografi.DLj3nzrL_Psmrs.jpeg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content="Kapı eşiğinden bakıldığında açık renkli yeni taşlar ön planı dolduruyor. Soldaki duvar lambası döşemeyi aydınlatıyor, ressam sağda çalışma masasının yanında oturuyor."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Yeni döşeme | Doskvol Dedikoduları"><meta name="twitter:description" content="Nizam Duvarı'ndaki kazı alanında panolar kalktı. Çöken atölyenin sahibi döndüğünde döşemesini yenilenmiş buldu. Komşu atölyedeki heykeltıraş ise çöküntünün ertesi sabahı süpürdüklerini saklamıştı."><meta name="twitter:image" content="https://doskvol.ink/taslak/pr/39/_astro/yeni-doseme-ektolitografi.DLj3nzrL_Psmrs.jpeg"><meta name="twitter:image:alt" content="Kapı eşiğinden bakıldığında açık renkli yeni taşlar ön planı dolduruyor. Soldaki duvar lambası döşemeyi aydınlatıyor, ressam sağda çalışma masasının yanında oturuyor."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet"><title>Yeni döşeme | Doskvol Dedikoduları</title><link rel="stylesheet" href="/taslak/pr/39/_astro/EditorialHead.C3dyOenA.css"></head><body><a class="reading-skip" href="#reading-content">Makaleye geç</a><div class="paper reading-paper"><script type="module">document.querySelectorAll(`[data-theme-choice]`).forEach(e=>{e.addEventListener(`click`,()=>{document.dispatchEvent(new CustomEvent(`doskvol:theme`,{detail:e.dataset.themeChoice}))})});</script><header class="masthead"><aside class="weather-theme" aria-label="Gazetenin hava durumu ve görünümü"><div class="weather-caption">Doskvol’da hava</div><div class="weather-choices" role="group" aria-label="Görünüm tercihi"><button type="button" data-theme-choice="day" aria-pressed="false" title="Kırık güneş — açık görünüm"><img src="/taslak/pr/39/weather-day.png" alt="" width="56" height="56" loading="eager"><span>Gündüz</span></button><button type="button" data-theme-choice="night" aria-pressed="false" title="Ay ve loş bacıları — koyu görünüm"><img src="/taslak/pr/39/weather-night.png" alt="" width="56" height="56" loading="eager"><span>Gece</span></button><button type="button" data-theme-choice="device" aria-pressed="true" title="Hayaletli hava — cihazın tercihini izle"><img src="/taslak/pr/39/weather-device.png" alt="" width="56" height="56" loading="eager"><span>Cihaz</span></button></div></aside><div class="masthead-title"><div class="eyebrow">Akoros’un bağımsız sesi · Doskvol</div><a class="masthead-name" href="/taslak/pr/39/sayi/008/">Doskvol Dedikoduları</a><div class="tagline">Duyduğunuza inanmayın. Duymadıklarınızdan korkun.</div></div></header><main id="reading-content"><header class="reading-heading"><div class="eyebrow">Haberler</div><h1>Yeni döşeme</h1><p class="reading-deck">Nizam Duvarı&#39;ndaki kazı alanında panolar kalktı. Çöken atölyenin sahibi döndüğünde döşemesini yenilenmiş buldu. Komşu atölyedeki heykeltıraş ise çöküntünün ertesi sabahı süpürdüklerini saklamıştı.</p><div class="reading-meta"><span>Vaurin Prichard</span><a href="/taslak/pr/39/takvim/">42 Kalivet 847</a><a href="/taslak/pr/39/sayi/">Sayı 008</a></div></header><figure class="reading-figure"><img src="/taslak/pr/39/_astro/yeni-doseme-ektolitografi.DLj3nzrL_Z1CV0aj.webp" srcset="/taslak/pr/39/_astro/yeni-doseme-ektolitografi.DLj3nzrL_1wQU1M.webp 480w, /taslak/pr/39/_astro/yeni-doseme-ektolitografi.DLj3nzrL_1AiCFU.webp 960w, /taslak/pr/39/_astro/yeni-doseme-ektolitografi.DLj3nzrL_ZTykWU.webp 1440w" alt="Kapı eşiğinden bakıldığında açık renkli yeni taşlar ön planı dolduruyor. Soldaki duvar lambası döşemeyi aydınlatıyor, ressam sağda çalışma masasının yanında oturuyor." sizes="(max-width: 32rem) calc(100vw - 1.5rem), calc(92vw - 1rem)" loading="lazy" decoding="async" width="1536" height="1024" class="editorial-engraving engraving-dark"><figcaption class="caption">Nizam Duvarı’ndaki ressam atölyesinin yenilenen döşemesi.</figcaption></figure><article class="reading-copy" aria-label="Yeni döşeme"><p>Kalivet’in 36’sında masamın çekmecesindeki zarfları çıkardım. Strangford dosyasının sayfalarını yeniden saydım. On bir sayfanın hepsi yerindeydi. Sekizinci sayfadaki mühür baskısını kontrol ettim. Ardından Bataklık’tan getirdiğim kırmızı toprak örneğinin bulunduğu zarfı açtım. Kalan parçalar kâğıdın içindeydi.</p>
+<p>Zarfları yerlerine koydum. Rıhtım’dan aldığım küçük kilidi çekmeceye taktım. Demir sürgüsü ilk denememde yerine oturmadı. İkinci denemede kapandı.</p>
+<p>Kalivet’in 37’sinde Nizam Duvarı’na gittim.</p>
+<p>Kazı alanının çevresindeki panolar kaldırılmıştı. Daha önce geçişi tutan süvariler de ortalıkta görünmüyordu. Kaldırım yeniden kullanılabiliyordu. Duvarın dibindeki atölyelere girip çıkanlar, mal taşıyan işçiler ve birkaç meraklı dışında kimse beklemiyordu.</p>
+<p>İlk haberimi hazırlarken konuştuğum memur, panolar kalktığında çevrede yeni binalar görürsem şaşırmamam gerektiğini söylemişti. Yeni bir bina yoktu. Fakat çöken atölyenin kapısı açıktı.</p>
+<p>İçeride, üzerinde boya lekeleri bulunan bir çalışma önlüğü giymiş adam duruyordu. Bir elinde bez, öteki elinde boş bir çerçeve vardı. Çerçevenin köşesindeki gevşek bir takozu yerine oturtmaya çalışıyordu.</p>
+<p>Kendimi tanıttım.</p>
+<p>“Gazeteden mi geldiniz?”</p>
+<p>“Evet.”</p>
+<p>“Demek sizsiniz.”</p>
+<p>Çerçeveyi masaya bıraktı. Atölyenin sahibi olduğunu söyledi. Nizam Duvarı boyunca uzanan çalışma yerlerinden birinde yıllardır resim yapıyormuş. Döşemenin çöktüğü sırada, kendisini himaye eden aristokratın sergisi için şehir dışındaymış. Sergi bitmeden dönmesine izin verilmemiş.</p>
+<p>“Geldiğimde kapı kapalıydı,” dedi. “Kendi anahtarım da açmadı.”</p>
+<p>Kapının üzerindeki kilidi gösterdi. Eskisinin yerine daha iri, koyu renkli bir kilit takılmıştı. Adam anahtarını cebinden çıkardı.</p>
+<p>“Bunu verdiler.”</p>
+<p>“Kimin verdiğini biliyor musunuz?”</p>
+<p>“Vakıf’tan bir usta. Kapıyı açtı, içeriyi gösterdi. Anahtarı bana bıraktı.”</p>
+<p>“Adını söyledi mi?”</p>
+<p>“Sanırım söyledi. Aklımda kalmadı.”</p>
+<p>Ressamla birlikte atölyenin içine girdim. Pencerelerden gelen sönük ışık, duvar kenarlarına dayanmış tuvallerin üzerine düşüyordu. Bazıları bezle örtülmüş, bazıları çerçevelerinden çıkarılmıştı. Masanın üzerinde boya kapları, kurumuş fırçalar ve yarısı tamamlanmış bir şehir manzarası vardı. Resimde dar bir kanalın iki yanındaki evler görülüyordu. Gökyüzü henüz boyanmamıştı.</p>
+<p>Ressam, tuvalin önünden geçerken kenarını eliyle düzeltti.</p>
+<p>“Bunu bitirecektim,” dedi. “Şimdi önce eşyaların yerini bulmam gerekiyor.”</p>
+<p>Odanın ortasına baktım. Döşeme yeniydi. Açık renkli taşlar düzgün sıralar hâlinde yerleştirilmişti. Aralarındaki harç henüz kirlenmemişti. Duvar diplerinde eski taşların koyu rengiyle yeni döşemenin açık yüzeyi arasındaki fark belirgindi.</p>
+<p>Ressam çalışma masasının yanındaki tabureye oturdu.</p>
+<p>“Ben döndüğümde böyleydi.”</p>
+<p>Çöküntüyle ortaya çıkarılan odayı sorunca kaşlarını kaldırdı.</p>
+<p>“Gazetenizde okudum.”</p>
+<p>“Görmediniz mi?”</p>
+<p>“Gelseydim görebilecek miydim?”</p>
+<p>Cevap vermedim. Atölyesinin altında bir boşluk bulunduğunu yalnızca okuduklarından biliyordu.</p>
+<p>“Benim eşyalarım da buradaydı,” dedi. “Duvarın dibine üst üste yığmışlar.”</p>
+<p>Bir tuvalin kenarını gösterdi. Çerçevesi çatlamıştı.</p>
+<p>“Şunu altta bırakmasalar kırılmazdı.”</p>
+<p>Yeni döşemeyi kimin yaptırdığını sordum.</p>
+<p>“Vakıf’tan gelen ustaya sordum.”</p>
+<p>“Ne dedi?”</p>
+<p>“İşinin bitmiş olduğunu.”</p>
+<p>“Masrafı kimin karşıladığını öğrendiniz mi?”</p>
+<p>“Hayır. Bana fatura da göndermediler.”</p>
+<p>Ayağa kalktı. Odanın ortasına yürüdü, ayağının altındaki taşlara baktı.</p>
+<p>“Döşemem eskisinden iyi.”</p>
+<p>Eğilip taşların birleştiği çizgiyi parmağıyla yokladı.</p>
+<p>“Resim yaparken yere dökülen boyayı çıkarmak da kolay olacak. Eski taşların arasına girince uğraştırırdı.”</p>
+<p>Ben de eğildim. İki taşın arasındaki harçta birkaç küçük kırmızı tane vardı. Ressama gösterdim. Bir bez getirip temizleyebileceğini söyledi.</p>
+<p>“Önce birazını almak istiyorum.”</p>
+<p>“Neden?”</p>
+<p>“İnceleteceğim.”</p>
+<p>“Boyaysa benden değildir,” dedi. “Bu rengi en son geçen yıl kullandım.”</p>
+<p>Küçük bir kâğıt açtım. İnce bir metal uçla derzdeki taneleri topladım. Taşların yüzeyini kazımamaya dikkat ettim. Birkaç tanesi kâğıda düştü, bazıları harcın içinde kaldı. Bu tozun döşemenin altından mı geldiğini, yoksa kazı sırasında gidip gelen arabalarla mı taşındığını ayırt edemiyordum.</p>
+<p>Ressam işim bitince getirdiği bezle taşları sildi.</p>
+<p>“Bunun ne olduğunu öğrenirseniz bana da söyleyin,” dedi.</p>
+<p>“Neden?”</p>
+<p>“Yeni döşememi bozacak bir şeyse temizletirim.”</p>
+<p>Kapıdan ayrılırken kendisini bir süre daha izledim. Önce çerçevesi çatlamış tuvali duvardan aldı. Ardından çalışma masasını yeni döşemenin üzerinde kaydırdı. Masa kolayca kaydı.</p>
+<p>Kalivet’in 39’unda genç heykeltıraşa uğradım.</p>
+<p>Kendisini daha önce eserlerini sakladığı kömür deposunda ziyaret etmiştim. O gün beyaz mermer büstlerinin kulaklarında, saç kıvrımlarında kırmızı toz bulunuyordu. Kıvrımlardan aldığım örnekleri üniversitede inceletmiştim.</p>
+<p>Bu kez kadın başının kulağı temizdi. Heykeltıraş, büstü bana göstermek için örtüsünü kaldırdı. Mermerin içindeki ince oyuklarda artık kırmızı leke görünmüyordu.</p>
+<p>“Çıkardınız,” dedim.</p>
+<p>“Bir kısmı çok uğraştırdı.”</p>
+<p>Küçük fırçasını gösterdi. Kılları yana açılmıştı.</p>
+<p>“Yenisini almam gerek.”</p>
+<p>Kadın başını dikkatle yerine koydu. Ardından başka bir heykelin üzerindeki örtüyü düzeltmeye başladı.</p>
+<p>“Geçen gelişinizde tozdan söz etmiştiniz,” dedim. “Atölyenizden başka bir şey sakladınız mı?”</p>
+<p>“Ne gibi?”</p>
+<p>“Oradan taşınmış kırıntılar. Taş parçaları. Toprak.”</p>
+<p>Bir süre düşündü. Sonra kapının yanına gidip küçük tahta sandığını çıkardı. Onu ilk aradığım gün de elinde görmüştüm.</p>
+<p>Sandığın kapağını kaldırdı. İçinde birkaç kırık alet ucu, küçük mermer parçaları ve ince bir toz tabakası bulunuyordu. Köşelerde daha koyu renkli kırıntılar birikmişti. Bazılarının arasında kırmızı parçacıklar seçiliyordu.</p>
+<p>“Bunlar ne?” diye sordum.</p>
+<p>“Topladıklarım.”</p>
+<p>“Nereden?”</p>
+<p>“Atölyeden.”</p>
+<p>“Ne zaman?”</p>
+<p>“Döşeme çöktükten sonraki sabah.”</p>
+<p>Sandığı masanın üzerine koydu.</p>
+<p>“Ertesi sabah süpürdüm. Panolardan önce. Sonra zaten içeri giremedik.”</p>
+<p>Sandığın içindekileri ayırıp ayırmadığını sordum. Ayırmamıştı. Çöküntüden sonra yerde ne bulduysa sandığa doldurmuştu.</p>
+<p>“Niye atmadınız?”</p>
+<p>“Mermer tozu ucuz değil.”</p>
+<p>Sandığın kapağındaki bir çatlağı gösterdi.</p>
+<p>“Bunu da tamir edecektim. Ona da sıra gelmedi.”</p>
+<p>İçindeki kırıntılara yeniden baktım.</p>
+<p>“Bir kısmını inceletebilir miyim?”</p>
+<p>“Ne kadarını?”</p>
+<p>“İncelemeye yetecek kadar.”</p>
+<p>“Yarısını alın.”</p>
+<p>Sandığın dibindeki tozları küçük bir kâğıt üzerine dikkatle döktü. Daha iri mermer parçalarını ayırdı, kırık alet uçlarını geri koydu. Toprağın bir kısmı ince tozla karışmıştı. Onları ayırmaya çalışmadık. Kâğıdı katlayıp ayrı bir kaba yerleştirdim.</p>
+<p>“Bunları gerçekten atölyenizden, ertesi sabah topladınız mı?” diye sordum.</p>
+<p>Heykeltıraş yüzüme baktı.</p>
+<p>“Kaç kez soracaksınız?”</p>
+<p>“Bunu yazacağım.”</p>
+<p>“Öyleyse doğru yazın. Ertesi sabah.”</p>
+<p>Sandığın kapağını kapattı.</p>
+<p>“Bir de kadın başının temizlendiğini yazabilirsiniz.”</p>
+<p>“Yazarım.”</p>
+<p>Büstün bulunduğu rafa döndü. Kadının saçlarını oyduğu bölümde elini gezdirmeden önce parmaklarını önlüğüne sildi.</p>
+<p>Kalivet’in 40’ında yeni örneği üniversiteye götürdüm.</p>
+<p>Çakıncı Kulesi’ndeki asistan Mirela Oster, getirdiğim kabı masasına koydu.</p>
+<p>“Nereden aldınız?”</p>
+<p>Bir önceki ziyaretimde gördüğü heykellerden ve genç heykeltıraşın sakladığı sandıktan söz ettim. Örneğin ne zaman toplandığını özellikle belirttim.</p>
+<p>“Panolardan önce mi?”</p>
+<p>“Evet.”</p>
+<p>Kabın kapağını açtı. İçindekilere baktı. Sonra boş bir cam kap çıkardı.</p>
+<p>“Bununla ne yapacaksınız?” diye sordum.</p>
+<p>“Öncekilerle birlikte inceleyeceğim.”</p>
+<p>Yeni kabın üzerine tarihi yazdı. Ardından küçük bir kâğıda örneğin nereden alındığını ve heykeltıraşın verdiği zamanı not etti. Kabı ötekilerin yanına koydu.</p>
+<p>Kalivet’in 41’inde notlarımı temize çektim. Nizam Duvarı’ndaki yeni döşemeye, ressamın anlattıklarına ve heykeltıraşın sandığına ilişkin kâğıtları sıraya koydum. Sandıktan örnek alınırken yazdığım tarihi bir kez daha kontrol ettim.</p>
+<p>Kâğıtları çekmeceye yerleştirdim. Çekmeceyi kapatıp kilidi çevirdim.</p>
+<p>Anahtarı yeleğimin cebine koydum.</p><footer class="byline">— Vaurin Prichard (Nizamhane Muhabiri)</footer></article><aside class="reading-ending"><div class="eyebrow">Bu sayıdaki tefrika</div><h2><a href="/taslak/pr/39/tefrika/bos-bedenler/8/">Boş Bedenler</a></h2><p>Bölüm 8: Son Tanık</p></aside><div class="reading-return"><a href="/taslak/pr/39/sayi/008/">← Sayı 008</a><a href="#reading-content">Makalenin başına ↑</a></div></main><footer>Doskvol Dedikoduları · Duyduğunuza inanmayın. Duymadıklarınızdan korkun.</footer></div></body></html>

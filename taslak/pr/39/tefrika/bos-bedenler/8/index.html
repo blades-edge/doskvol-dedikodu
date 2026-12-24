@@ -1,0 +1,175 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script>
+  (() => {
+    const key = "doskvol-appearance";
+    const valid = value => ["day", "night", "device"].includes(value);
+    const media = window.matchMedia("(prefers-color-scheme: dark)");
+    let preference = "device";
+    try {
+      const saved = localStorage.getItem(key);
+      if (valid(saved)) preference = saved;
+    } catch {
+      // Private browsing may deny storage; the current page still works.
+    }
+    const paint = () => {
+      const dark =
+        preference === "night" || (preference === "device" && media.matches);
+      document.documentElement.dataset.theme = dark ? "dark" : "light";
+      document.querySelectorAll("[data-theme-choice]").forEach(button => {
+        button.setAttribute(
+          "aria-pressed",
+          String(button.dataset.themeChoice === preference)
+        );
+      });
+    };
+    paint();
+    document.addEventListener("DOMContentLoaded", paint, { once: true });
+    media.addEventListener("change", paint);
+    document.addEventListener("doskvol:theme", event => {
+      if (!valid(event.detail)) return;
+      preference = event.detail;
+      try {
+        localStorage.setItem(key, preference);
+      } catch {
+        // Private browsing may deny storage; the current page still works.
+      }
+      paint();
+    });
+    window.addEventListener("storage", event => {
+      if (event.key !== key && event.key !== null) return;
+      preference = valid(event.newValue) ? event.newValue : "device";
+      paint();
+    });
+  })();
+</script><link rel="icon" type="image/svg+xml" href="/taslak/pr/39/favicon.svg"><meta name="robots" content="noindex, nofollow"><link rel="alternate" type="application/rss+xml" title="Doskvol Dedikoduları" href="/taslak/pr/39/rss.xml"><link rel="canonical" href="https://doskvol.ink/taslak/pr/39/tefrika/bos-bedenler/8/"><meta name="description" content="Bir köprünün altında, canlı bir kadın için hazırlanmış bir cenaze arabası bekliyordu. Kadın bana bir kâğıt verdi. Beni ilk kez yazanların kâğıdıydı."><meta property="og:site_name" content="Doskvol Dedikoduları"><meta property="og:locale" content="tr_TR"><meta property="og:type" content="article"><meta property="og:title" content="Son Tanık | Doskvol Dedikoduları"><meta property="og:description" content="Bir köprünün altında, canlı bir kadın için hazırlanmış bir cenaze arabası bekliyordu. Kadın bana bir kâğıt verdi. Beni ilk kez yazanların kâğıdıydı."><meta property="og:url" content="https://doskvol.ink/taslak/pr/39/tefrika/bos-bedenler/8/"><meta property="og:image" content="https://doskvol.ink/taslak/pr/39/_astro/son-tanik-mum-caddesi-koprusu.D-EDJyJ0_1qnmeq.jpeg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content="Elara köprünün taş basamaklarında saklanıyor. Kanal kıyısında arka kapağı açık bir cenaze arabası ve üç kayışlı bir sedye duruyor."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Son Tanık | Doskvol Dedikoduları"><meta name="twitter:description" content="Bir köprünün altında, canlı bir kadın için hazırlanmış bir cenaze arabası bekliyordu. Kadın bana bir kâğıt verdi. Beni ilk kez yazanların kâğıdıydı."><meta name="twitter:image" content="https://doskvol.ink/taslak/pr/39/_astro/son-tanik-mum-caddesi-koprusu.D-EDJyJ0_1qnmeq.jpeg"><meta name="twitter:image:alt" content="Elara köprünün taş basamaklarında saklanıyor. Kanal kıyısında arka kapağı açık bir cenaze arabası ve üç kayışlı bir sedye duruyor."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet"><title>Son Tanık | Doskvol Dedikoduları</title><link rel="stylesheet" href="/taslak/pr/39/_astro/EditorialHead.C3dyOenA.css"></head><body><a class="reading-skip" href="#reading-content">Makaleye geç</a><div class="paper reading-paper"><script type="module">document.querySelectorAll(`[data-theme-choice]`).forEach(e=>{e.addEventListener(`click`,()=>{document.dispatchEvent(new CustomEvent(`doskvol:theme`,{detail:e.dataset.themeChoice}))})});</script><header class="masthead"><aside class="weather-theme" aria-label="Gazetenin hava durumu ve görünümü"><div class="weather-caption">Doskvol’da hava</div><div class="weather-choices" role="group" aria-label="Görünüm tercihi"><button type="button" data-theme-choice="day" aria-pressed="false" title="Kırık güneş — açık görünüm"><img src="/taslak/pr/39/weather-day.png" alt="" width="56" height="56" loading="eager"><span>Gündüz</span></button><button type="button" data-theme-choice="night" aria-pressed="false" title="Ay ve loş bacıları — koyu görünüm"><img src="/taslak/pr/39/weather-night.png" alt="" width="56" height="56" loading="eager"><span>Gece</span></button><button type="button" data-theme-choice="device" aria-pressed="true" title="Hayaletli hava — cihazın tercihini izle"><img src="/taslak/pr/39/weather-device.png" alt="" width="56" height="56" loading="eager"><span>Cihaz</span></button></div></aside><div class="masthead-title"><div class="eyebrow">Akoros’un bağımsız sesi · Doskvol</div><a class="masthead-name" href="/taslak/pr/39/sayi/008/">Doskvol Dedikoduları</a><div class="tagline">Duyduğunuza inanmayın. Duymadıklarınızdan korkun.</div></div></header><main id="reading-content"><header class="reading-heading"><div class="eyebrow">Boş Bedenler · Bölüm 8</div><h1>Son Tanık</h1><p class="reading-deck">Bir köprünün altında, canlı bir kadın için hazırlanmış bir cenaze arabası bekliyordu. Kadın bana bir kâğıt verdi. Beni ilk kez yazanların kâğıdıydı.</p><div class="reading-meta"><span>Dr. A. Sorel</span><a href="/taslak/pr/39/takvim/">42 Kalivet 847</a><a href="/taslak/pr/39/sayi/">Sayı 008</a></div></header><article class="reading-copy" aria-label="Son Tanık"><h4 id="duman-vakti">Duman vakti</h4>
+<p>Corra Linde’nin çizmesinden çıkan kâğıt Voss’taydı. Elara Corven’in adının karşısındaki yeni adresin okunabilen bölümünü defterime geçirmiştim. Yazdıklarımı yeniden inceledim. Son sözcükler açıktı: köprüsünün altı. Öncesinde yalnızca mürekkep lekesi olarak gördüğüm biçimi hatırlamaya çalıştım. Kâğıt lambaya tutulduğunda iki harfin alt kısımlarını seçmiştim.</p>
+<p>…um.</p>
+<p>Doskvol’de bu sonla biten bir köprü adı biliyordum. Mum Caddesi Köprüsü. Başka bir olasılığı dışlayamazdım, ancak gece boyunca bütün köprüleri arayacak zamanım yoktu.</p>
+<p>Defterimi kapattım. Sükûnet Şifahanesi’nin yedinci yatağına ait taburcu kartı sayfaların arasındaydı. Cerrahi çantamı aldım. Kemik manivelasının ucunda, çekmeceyi kırarken sıkışan ahşap kıymığı duruyordu. Üçüncü kez gördüm. Temizlemedim.</p>
+<p>Voss’a haber göndermedim.</p>
+<h4 id="duman-vaktini-buçuk-geçe">Duman vaktini buçuk geçe</h4>
+<p>Mum Caddesi Köprüsü’nün üzerinde tek bir gaz lambası yanıyordu. Kanalın yüzeyi sisle örtülmüştü. Kıyıdaki taşlar ıslaktı; suyun ve sönmüş kömürün kokusu birbirine karışıyordu. Köprünün altında brandalardan yapılmış birkaç barınak, sandıklar ve külle dolmuş bir ateş çukuru vardı.</p>
+<p>Kanalın kıyısında bir cenaze arabası bekliyordu. Atın soluğu sisin içinde görünüyordu. Arka kapak açıktı, ancak içeride ceset yoktu.</p>
+<p>İki adam barınakların brandalarını sırayla kaldırıyordu. İçlerinden biri, arabanın yanında duran sedyeyi aldı. Sedyede üç deri kayış vardı. Kayışların uçları açıktı ve tokaları demir çerçeveye vuruyordu. Canlı bir insanı hareket edemez hâlde taşımaya elverişliydi; bir cenazenin nakli için gerekli değildi.</p>
+<p>Arabanın arkasındaki sandıkta saman arasına yerleştirilmiş altı cam şişe saydım. Ağızları metal kapaklarla kapatılmıştı. Ruh şişelerine benziyorlardı. İçlerinde ne olduğunu göremiyordum.</p>
+<p>Arabanın yanında küçük bir kömür mangalı yanıyordu. Kömürlerin arasına ucu yuvarlak bir demir yerleştirilmişti. Metalin kızaran bölümü daireseldi. Bulunduğum yerden çapını belirleyemedim.</p>
+<p>Arabanın öbür yanında fener taşıyan bir adam duruyordu. Paltosunun yakası kalkıktı. Işık gövdesini ve ellerini aydınlatıyor, yüzüne ulaşmıyordu. Brandaları kaldıran adamlar her seferinde ona bakıyor, fenerin hafif hareketinden sonra diğer barınağa geçiyordu.</p>
+<p>Elara’yı köprü ayağının dibinde gördüm.</p>
+<p>Suya inen taş basamakların üçüncüsünde oturuyordu. Dizlerini kendine çekmiş, sırtını duvara dayamıştı. Kömürsırtı’ndaki odasında sandalyeye oturduğu biçimde. Sol kolunu paltosunun içine almıştı.</p>
+<p>Adamlar onu henüz görmemişti.</p>
+<p><img class="engraving-dark" alt="Elara köprünün taş basamaklarında saklanıyor. Kanal kıyısında arka kapağı açık bir cenaze arabası ve üç kayışlı bir sedye duruyor." loading="lazy" decoding="async" width="1774" height="887" src="/taslak/pr/39/_astro/son-tanik-mum-caddesi-koprusu.D-EDJyJ0_1JvpiR.webp"></p>
+<p>Fener köprü ayağına döndü. Brandaları kaldıran adamlardan biri basamaklara yürüdü.</p>
+<h4 id="duman-vaktine-sülüs-kala">Duman vaktine sülüs kala</h4>
+<p>Köprünün lambasının altına yürüdüm. Gizlenmedim. Cerrahi çantamı görünür biçimde taşıyor, paltomun yakasını açık tutuyordum.</p>
+<p><q>“Bu kadın benim hastam,”</q> dedim.</p>
+<p>Sedyeyi taşıyan adam durdu. Diğeri brandadan elini çekti. <q>“Sen de kimsin?”</q></p>
+<p class="dialogue">“Dr. Adrian Sorel. Billurtaş’ta hekimim. Kadını muayene edeceğim.”</p>
+<p>Adam önce çantama, ardından ayakkabılarıma baktı. Paltomun kumaşını da inceledi. Birbirlerine seslenmeden, arabanın yanındaki feneri taşıyan adama döndüler.</p>
+<p><q>“Hekime dokunmayın.”</q> Ses alçaktı. Adamın yüzünü yine göremedim.</p>
+<p>Sedyeyi taşıyan kişi başıyla onayladı ve Elara’ya yöneldi. Diğeri brandanın önünden ayrılarak bana yer açtı.</p>
+<p><q>“Buraya getirin,”</q> dedim.</p>
+<p>Elara’yı basamaklardan kaldırdılar. Ayağa kalkarken sol kolunu gövdesine bastırdı. Adamlar onu lambanın altına getirdiğinde bileğini tutmak için izin istedim. Deride yüzeysel bir sıyrık vardı. Belirgin kanama yoktu.</p>
+<p class="dialogue">“Başınızı çarptınız mı?”</p>
+<p>Elara başını iki yana salladı. Gözleri sedyeyi taşıyan adamdaydı.</p>
+<p class="dialogue">“Başınız dönüyor mu?”</p>
+<p class="dialogue dialogue-even">“Biraz.”</p>
+<p>Bileğini bıraktım. Adam sedyeyi yaklaştırdı.</p>
+<p><q>“Muayene bitmedi,”</q> dedim.</p>
+<p class="dialogue">“Üzerinde yaparsın.”</p>
+<p>Kayışlardan birini kaldırarak sedyenin kenarına uzattı.</p>
+<p class="dialogue">“Kadını nereye götürüyorsunuz?”</p>
+<p class="dialogue dialogue-even">“Götürmemiz gereken yere.”</p>
+<p>Elara geri çekildi. Adam omzundan tutup sedyeye doğru çevirdi. Onun kolunu yakaladım.</p>
+<p class="dialogue">“Bu koşullarda nakledilmesine izin vermiyorum.”</p>
+<p>Adam elime baktı. Parmaklarını omzumun üzerine koyarak beni uzaklaştırdı. Direndiğimde taş korkuluğa doğru itti. Sağ omzum korkuluğun kenarına çarptı.</p>
+<p>Fener yerinden kıpırdamadı.</p>
+<p><q>“Dediğimi duydunuz,”</q> dedim.</p>
+<p>Adam yeniden Elara’ya döndü. Mesleğimi söylemek, kendisine verilen görevi değiştirmemişti. Yalnızca beni yolundan nasıl çekeceğini değiştirmişti.</p>
+<p>Köprünün üzerinden keskin bir düdük sesi duyuldu.</p>
+<p>Adam başını kaldırdı. Karşı kıyıdan ikinci bir düdük geldi. Merdivenlerden üç kişi indi; ikisinin üzerinde koyu palto, üçüncünün elinde kısa bir sopa vardı. Köprünün diğer ucunda iki kişi daha belirdi.</p>
+<p>İlk gelen, Elara’yı tutan adamın kolunu yakaladı. Adam direndi. Birlikte yere düştüler. Sopalı kişi diğerinin dizine vurdu. Sedyenin bir ayağı korkuluğa çarptı, kayışları taşa sürtündü ve bütün çerçeve suya devrildi.</p>
+<p>Fener arabanın içine çekildi.</p>
+<p>At hareket etti. Arka tekerlek mangala çarptı. Kızgın demir kanala düştüğünde kısa bir tıslama duyuldu. Cenaze arabası köprünün altındaki dar yoldan uzaklaştı. Adamların hiçbiri arabanın önüne geçmedi.</p>
+<p>Elara, köprü ayağının yanında çömelmişti. Yanına gittim.</p>
+<p>Voss merdivenlerden iniyordu. Elindeki sargı paltosunun kolundan görünüyordu.</p>
+<p><q>“Haber göndermeyeceğinizi biliyordum,”</q> dedi.</p>
+<p class="dialogue">“Beni hâlâ izletiyorsunuz.”</p>
+<p class="dialogue dialogue-even">“Size söylemiştim.”</p>
+<p>Adamlarına kısa talimatlar verdi. Yerdeki iki kişi kaldırıldı. Birinin burnu kanıyordu. Diğerinin sol eli kapanmıyordu.</p>
+<h4 id="birinci-saate-sülüs-kala">Birinci saate sülüs kala</h4>
+<p>Elara’nın bileklerini yeniden inceledim. Sol bileğinde yüzeysel bir sıyrık ve hafif şişlik vardı. Hareketleri korunmuştu. Sağ bileği sağlamdı.</p>
+<p>Bileğinde yeni bir yanık yoktu.</p>
+<p>Nabzı hızlıydı. Parmak uçları soğuktu. Bilinci açıktı ve sorularıma uygun cevaplar veriyordu. Yarayı temizlerken elini geri çekmedi. Köprünün üstündeki lambayı izliyordu. Voss yanımızdaki basamağa çömeldi.</p>
+<p><q>“Corra nerede?”</q> diye sordu.</p>
+<p>Voss bana baktı. İkimiz de konuşmadık.</p>
+<p class="dialogue">“Öldü mü?”</p>
+<p>Voss dizinin üzerindeki elini kaldırdı, sonra indirdi. Elara başını çevirdi.</p>
+<p><q>“Ona yerimi söylemiştim,”</q> dedi. <q>“Birine götüreceğini söyledi.”</q></p>
+<p><q>“Kime?”</q> diye sordum.</p>
+<p class="dialogue">“Bilmiyorum.”</p>
+<p>Bana baktı. Soruyu yeniden sormadım.</p>
+<p>Voss, <q>“Bu adamları tanıyor musunuz?”</q> dedi.</p>
+<p>Elara cenaze arabasının gittiği yola baktı.</p>
+<p class="dialogue">“Bizi o taşırdı.”</p>
+<p class="dialogue dialogue-even">“Kim?”</p>
+<p class="dialogue">“Önce kayışları açıyor. Sonra çocuğu kaldırıyor. Nereye götürdüğünü söylemiyor.”</p>
+<p>Son cümleyi şimdiki zamanda kurmuştu.</p>
+<p><q>“Elara,”</q> dedi Voss, <q>“az önce gördüğünüz adamdan söz ediyorsunuz, değil mi?”</q></p>
+<p class="dialogue">“Arabayı tanıdım. O sesi de.”</p>
+<p class="dialogue dialogue-even">“Adı?”</p>
+<p class="dialogue">“Kest.”</p>
+<p class="dialogue dialogue-even">“Tam adı?”</p>
+<p class="dialogue">“Oren Kest. Şifahanede taşıyıcıydı. Hasta olanları götürürdü. Bazen geri getirirdi.”</p>
+<p class="dialogue dialogue-even">“Yüzünü gördünüz mü?”</p>
+<p class="dialogue">“Hayır. Görmem gerekmiyor.”</p>
+<p>Voss’un sargılı eli basamağın üzerinde duruyordu. Parmaklarından biri hafifçe kıvrıldı. Başka bir şey söylemedi.</p>
+<p><q>“Ilyra Fen’in yanında bir anahtar vardı,”</q> dedim. <q>“Nereden almıştı?”</q></p>
+<p>Elara soruyu duyunca bir süre ellerine baktı.</p>
+<p class="dialogue">“Eski eşyaları ayırıyorduk. Ilyra, taburcu kâğıtlarının bulunduğu paketin içinden küçük bir anahtar çıkardı. Pirinçti. Dişleri birbirine benzemiyordu.”</p>
+<p class="dialogue dialogue-even">“Nerede bulmuştunuz bu paketi?”</p>
+<p class="dialogue">“Eski şifahaneden çıkarılan eşyaların arasında. Bir kısmı yıllarca başka yerlerde tutulmuş.”</p>
+<p class="dialogue dialogue-even">“Paketi kim getirdi?”</p>
+<p class="dialogue">“Corra.”</p>
+<p class="dialogue dialogue-even">“Corra anahtarı biliyor muydu?”</p>
+<p class="dialogue">“Hayır. Ilyra ona gösterdi.”</p>
+<p class="dialogue dialogue-even">“Sonra?”</p>
+<p class="dialogue">“Ilyra anahtarı aldı. Bizden ayrılırken hâlâ yanındaydı.”</p>
+<p class="dialogue dialogue-even">“Ne işe yaradığını söyledi mi?”</p>
+<p class="dialogue">“Bir dolabın anahtarı olduğunu biliyordu. Hangi dolap olduğunu söylemedi.”</p>
+<p class="dialogue dialogue-even">“Niçin yanında taşıyordu?”</p>
+<p class="dialogue">“Doğru kişiye ait olduğunu söyledi.”</p>
+<p class="dialogue dialogue-even">“Kim olduğunu biliyor musunuz?”</p>
+<p>Başını iki yana salladı.</p>
+<p>Muayenehanemdeki kırılmış çekmeceyi düşündüm. Kilidin biçimi çizimle uyumluydu. Ancak anahtarın gerçekten o çekmeceyi açtığını hâlâ doğrulayamamıştım.</p>
+<p>Voss söze girdi.</p>
+<p class="dialogue">“Şifahaneden başka neler aldınız?”</p>
+<p class="dialogue dialogue-even">“Kâğıtlar. Kimin geldiğini, kimin götürüldüğünü gösterenler. Bazılarının üzerinde aile adları vardı.”</p>
+<p class="dialogue">“Ne yapacaktınız?”</p>
+<p class="dialogue dialogue-even">“Bazılarımız para istiyordu. Bazılarımız adlarımızı.”</p>
+<p class="dialogue">“Corra hangisini istiyordu?”</p>
+<p>Elara cevap vermedi. Sıyrılan bileğini paltosunun içine çekti.</p>
+<p><q>“Bunların hepsi sizde miydi?”</q> diye sordum.</p>
+<p class="dialogue">“Hayır. Birbirimize verdik. Aynı yerde tutmadık.”</p>
+<p class="dialogue dialogue-even">“Size verilenleri nereye koydunuz?”</p>
+<p>Elara paltosunun iç astarına baktı.</p>
+<p class="dialogue">“Bende kalanları yanımda taşıdım. Evden çıkarken aldım. Başka türlü götüremezdim.”</p>
+<p>Voss Elara’ya baktı. Soruyu sürdürmedi.</p>
+<h4 id="birinci-saat">Birinci saat</h4>
+<p>Voss adamlarından ikisine Elara’yı güvenli bir yere götürmelerini söyledi. Yolun açık olup olmadığını kontrol ettirdi. Köprünün üzerindeki gaz lambası söndürülmüştü. Gökyüzü koyu griden biraz açılmıştı; sis hâlâ kanalın yüzeyinde duruyordu.</p>
+<p>Elara kalkmadan önce paltosunun iç astarından katlanmış bir kâğıt çıkardı. Parmaklarıyla düzeltti ve bana uzattı.</p>
+<p>Açtım. Voss’un adamlarından birinin fenerine tuttum.</p>
+<p>Kâğıdın içinde iki ince sütun, üzerlerinde dar bir kemer ve kemerin altında küçük, boş bir alan vardı. Altında büyük harflerle SÜKÛNET yazıyordu.</p>
+<p>Çekmecede bulduğum taburcu kartıyla aynı tür kâğıttı. Kenarları yıpranmıştı.</p>
+<p>No. 7</p>
+<p>Koğuş: Doğu</p>
+<p>Ad:</p>
+<p>Getiren:</p>
+<p>Ayırt edici işaret: Yok.</p>
+<p>İlk iki satırın karşılığı kesilmişti. Kesiklerin düzensizliği kartın alt kenarını hatırlatıyordu.</p>
+<p>Voss kâğıdı gördü. Elini uzatmadı.</p>
+<p><q>“Bu sizde kalsın,”</q> dedi.</p>
+<p><img class="engraving-dark" alt="Sorel üzerinde iki sütun ve bir kemer bulunan kâğıdı fenere tutuyor. Elara ve eli sargılı Voss taş basamaklarda kâğıda bakıyor." loading="lazy" decoding="async" width="1774" height="887" src="/taslak/pr/39/_astro/son-tanik-sukunet-kagidi.CTT0roHX_qIsUS.webp"></p>
+<p>Elara iki adamın yardımıyla basamakları çıktı. Voss onların arkasından yürüdü.</p>
+<p>Kâğıdı yeniden okudum.</p>
+<p>Ayırt edici işaret: Yok.</p>
+<p>Kâğıdı tutan elimin bileği yukarı dönüktü.</p>
+<p>Sekizinci bölümün sonu. Dr. Sorel’in vaka defteri bir sonraki sayıda devam edecek.</p><footer class="byline">— Dr. A. Sorel</footer></article><nav class="reading-ending reading-chapters" aria-label="Tefrika bölümleri"><div><span class="eyebrow">Önceki bölüm</span><p><a href="/taslak/pr/39/tefrika/bos-bedenler/7/">Bölüm 7: Derinin Altında</a></p></div><div><span class="eyebrow">Sonraki bölüm</span><p>Sonraki bölüm henüz yayımlanmadı.</p></div></nav><div class="reading-return"><a href="/taslak/pr/39/sayi/008/">← Sayı 008</a><a href="#reading-content">Makalenin başına ↑</a></div></main><footer>Doskvol Dedikoduları · Duyduğunuza inanmayın. Duymadıklarınızdan korkun.</footer></div></body></html>
