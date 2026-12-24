@@ -8,15 +8,10 @@ episode: 5
 author:
   - altinci-sandalye.json
 ---
-**DOSKVOL GÜNLÜKLERİ**
 
-**Beşinci Bölüm: Ratora Kata**
+> _“Kapıdan adınla geçersin. Yanında getirdiğini de adınla geçirirsin.”_
 
-*Doskvol Günlükleri — Kargaayağı'nın Beş Haydudu*
-
-> *“Kapıdan adınla geçersin. Yanında getirdiğini de adınla geçirirsin.”*
-
-### I. Sandalyedeki Adam
+## I. Sandalyedeki Adam
 
 Gümüş'ün kiralık odasında iki sandalye vardı. Birinde Gümüş oturuyordu. Ötekinde, Gaddoc İstasyonu'ndaki o koridordan beri, sırtına ince bir tığ gibi saplanan şişin açtığı delikle bir demirdar oturuyordu.
 
@@ -26,7 +21,7 @@ Gümüş ona tayfadan söz etti. Yapılacak işlerden, bir demirdarın ölümdiy
 
 Aynı saatlerde Hurda atölyesindeydi, her zaman olduğu gibi. Tezgâhın üzerinde yarısı sökülmüş bir düzenek, bir köşede kaynamaya bırakılmış, kokusu tavana yapışan bir karışım vardı. Sis'ten günlerdir haber yoktu. Kimse nerede olduğunu bilmiyordu. Bodrumdaki sandalyesi masanın altına itilmiş duruyordu; kimse onu çekip oturmadı.
 
-### II. Arının Haberi
+## II. Arının Haberi
 
 Kör Nokta'nın adı bir süredir şehirde dolaşıyordu. Önceleri “ehil” derlerdi; işini bilen, sözünü tutan, gürültü çıkarmayan bir tayfa. Son işlerden sonra bu kelimenin yanına bir başkası eklenmişti. Kargaayağı'nın meyhanelerinde, Rıhtım'ın iskele başlarında, Gecepazarı'nın tezgâh aralarında artık “şanslı” da deniyordu. İkincisinin birincisinden daha tehlikeli bir ün olduğunu tayfadan bilmeyen yoktu.
 
@@ -42,7 +37,7 @@ Eldivenli adam giderken kapıda durup tayfaya bir kez daha baktı. Gözü Örs't
 
 “Arılar,” dedi Örs kapı kapandığında. “Bal yapmazlar. Bal satarlar.”
 
-### III. Ratora Kata
+## III. Ratora Kata
 
 Ad Severosçaydı. Gümüş ilk duyduğunda bunun hayatla ilgili bir şey olabileceğini düşündü; kelimelerin kökünde, kulağına tanıdık gelen bir canlılık vardı. Ama düşünmek yetmiyordu. Bilen birinin söylemesi gerekiyordu.
 
@@ -60,7 +55,7 @@ Garan ona baktı. Gümüş, o ilk geceden bu yana ilk kez, hayaletin yüzünde b
 
 Başka bir şey söylemedi. Gümüş de sormadı.
 
-### IV. Kan Taciri
+## IV. Kan Taciri
 
 Hurda'nın tanıdıkları arasında Jul en az sorulan, en çok bilinendi. Rıhtım'ın arkasında, azmarân avcılarının işleme tesislerinin atık borularının kanala döküldüğü bir sokakta, tabelası olmayan bir dükkânı vardı. Azmarân kanının bu tesislerden sızan artıklarını satıyordu: simyacılara, Hurda gibi atölye sahiplerine ve kimsenin adını sormadığı alıcılara.
 
@@ -78,7 +73,7 @@ Jul omuz silkti. “Ben kan satarım. Ne için aldıklarını sormam.” Sonra e
 
 Dönüşte Hurda başka bir kapıya daha uğradı. Sendikanın tesisatçılarından ikisini, kontratlı oldukları binaların listesinin üzerinde, bir meyhane masasında buldu. Listede Sentraliya Kulübü de vardı. Anlaşma basitti: Kulüpte bir arıza çıkacaktı. Onlar çağrıldığında dışarıda tayfayla buluşacak, yerlerini onlara bırakacaklardı. Ücretlerini yine alacaklardı. Tayfa da ileride onlara bir iş paslayacaktı. Hurda konuştu, konuştu. İş emrinin nasıl yazılacağını, kimin hangi kapıdan gireceğini, kapıdaki görevliye ne söyleneceğini sırayla anlattı; sonunda iş emrinin altına kendi el yazısıyla bir madde ekletti: bütün tesisatın kontrolü. Adamlar bunun neden gerektiğini sormadı. İkna olmuşlardı. Örs onları tanıyordu. Grev günlerinden. Onlar da Örs'ü tanıyordu.
 
-### V. Balo
+## V. Balo
 
 Gümüş bu iş için hiç olmadığı kadar hazırlandı. Gecepazarı'nda bir terziye kumaşı kendi seçtiği, kesimine kendisinin karar verdiği kıyafetler diktirdi. Yüzükler aldı. Saçını bir berbere kestirdi, sonra bir başkasına düzelttirdi. Harcadığı para, bir mangırdı. Bir mangır az para değildi. Ama Vilayet Evi'ndeki baloya ancak böyle girilebilirdi.
 
@@ -98,7 +93,7 @@ Gümüş son düğmeyi ilikledi. “Çok merak ediyorum,” dedi.
 
 Aynı günlerde Hurda ile Ayaz, Sentraliya Kulübü'nün karşısındaki bir kahvenin penceresinden müzeye girip çıkanları izliyordu. Kırağı masanın altında uyuyordu. Kapıda bekleyen görevlinin her gelenden bir şey istediğini gördüler, ama ne olduğunu duyamadılar. Ayaz ertesi gün kapının önünden iki kez geçti. Üçüncüsünde, içeri giren yaşlı bir adamın görevliye kendi adını, unvanıyla birlikte söylediğini duydu. Kapının koruma efsunlarının parolası, girenin kendi adıydı. Akşamları hangi pencerelerin hangi sırayla yandığını da izlediler: müze ikinci kattaydı; aynı katın arka tarafında, müze kapandıktan sonra da ışığı sönmeyen tek bir oda vardı. Ayaz orayı idare diye not etti.
 
-### VI. Karan
+## VI. Karan
 
 Elstera, Gümüş'ü müzeye en kalabalık saatte götürdü ve herkese tanıştırdı. Bir Meclis üyesinin karısına, bir ressama, salonun bir köşesinde hiç gülmeyen bir yargıca. Her seferinde Gümüş'ü aynı adla, aynı unvanla tanıttı: dün gece balodan aklında kalan adla. Gümüş her ele aynı sıcaklıkla uzandı. Bu yüzlerin bir gün onu yeniden göreceğini, ve gördüklerinde başka bir adı hatırlayacaklarını biliyordu.
 
@@ -114,7 +109,7 @@ Müzeyi bir görevli gezdiriyordu, yanlarında iki kulüp üyesi daha vardı. G�
 
 Gümüş eserlerin önünde durdu. Bir kâsenin sırrını övdü, bir haritanın kenar süslemelerinin hangi yüzyıla ait olabileceğini tahmin etti. Galerinin elektroplazmik lambalarından söz etti; ışığın eski yağlıboyalarda renkleri nasıl değiştirdiğinden. Görevli onu memnuniyetle dinledi. Eşlikçi dinlemedi; o hâlâ ellere bakıyordu.
 
-### VII. Tesisat
+## VII. Tesisat
 
 “Affedersiniz,” dedi Gümüş. “Tuvalet nerede?”
 
@@ -138,7 +133,7 @@ Hurda da araya girdi; o da aynı sendikadandı. Örs adamların kontratları old
 
 Gittiler.
 
-### VIII. Eksi İki
+## VIII. Eksi İki
 
 Dört kişi servis kapısından girdi: Hurda, Örs, Ayaz ve Yankı. Tesisatçı tulumları sırtlarında, alet çantaları ellerinde. Kırağı Ayaz'ın dizinin dibindeydi. Kapıdaki görevli köpeğe baktı. “Borularda fare olur,” dedi Örs. Görevli bir şey demedi.
 
@@ -162,7 +157,7 @@ Kovayı kapan adam hâlâ şaşkın, ıslak çizmelerine bakıyordu. Tayfa üzer
 
 Sonra sıra onları aşağı indiren görevliye geldi. Hurda ona döndü. “Sen burayı çok iyi biliyorsun, değil mi?” dedi. “Bak, biz yukarıyı dedik. Ana kontrol yukarıda dedik. Sen bizi buraya getirdin.” Görevli bir şey söylemek için ağzını açtı. Ayaz hâlâ damlayan gömleğini gösterdi. Yankı borulara, dumana, öksüren muhafızlara baktı. Görevlinin yüzü kızardı.
 
-### IX. Üçüncü Kat
+## IX. Üçüncü Kat
 
 Gümbürtüden sonra müze sessizleşti. Galeriler boşalmış, görevliler aşağıya, sele, alarma koşmuştu. Gümüş yalnız kaldı. Bu fırsatı kaçırmadı.
 
@@ -178,7 +173,7 @@ Gümüş gözlerini kapattı ve odanın ötesine, duvarların arkasına, binanı
 
 Bileğindeki bileklik ısındı. İnce, işlemeli, gümüş bir zincir. Zengin bir arkadaşının hediyesiydi. Ya da Gümüş öyle anlatırdı. Kimin verdiğini, ne zaman verdiğini, bileğine nasıl geldiğini sorsalar belki başka bir şey anlatırdı. Ama şimdi ısınıyor ve boğazındaki ellerden birini, bir parmak kadar, geri itiyordu.
 
-### X. Müdürün Odası
+## X. Müdürün Odası
 
 Görevli utanmıştı. Tuvalet sele dönmüşken tesisatçıları güç odasına indirmiş, az kalsın bir odayı havaya uçurtacakmış; en azından tesisatçılar öyle anlatıyordu. Kendi başına karar vermek istemedi. Onları yukarı çıkardı; ama önce müdüre sormak için.
 
@@ -196,7 +191,7 @@ Hurda kemerindeki şişeyi yere çarptı. Sükût İksiri. Oda sessizliğe göm�
 
 İkisinin de boynunda birer kolye vardı. İnce zincirler, ucunda pirinçten küçük birer muska. Hurda birini aldı, Örs ötekini. Takar takmaz koridorun havası değişti; efsunların ağırlığı omuzlarından kalktı. Odayı kolaçan ettiler. Bir çekmecenin dibinde, kadife bir kesenin içinde binanın iskelet anahtarını buldular. Hurda koridordaki servis kapılarını tanıyordu artık; hangisinin nereye açıldığını, tesisat şemasından biliyordu.
 
-### XI. Runeler
+## XI. Runeler
 
 Ayaz ile Yankı yukarı çıkan yolu buldu. Boş merdivenler, boş koridorlar. Herkes aşağıda, selle ve gümbürtüyle meşguldü. Ama üçüncü kata vardıklarında nefesleri kesildi.
 
@@ -214,7 +209,7 @@ Dördüncü katın girişine vardıklarında dördü bir aradaydı: Gümüş, Ay
 
 Bir kat daha çıktılar. Beşinci katın girişinde Gümüş durdu. Saçları diken diken olmuştu. Kapının ötesinde bir şey vardı; üçüncü kattaki eller onun yanında bir çocuğun okşaması gibi kalırdı. Bunu kimse söylemedi. Ama Gümüş o kapıdan geçerse geri dönemeyeceğine inandı. Geri çekildi. Kimse ilerlemedi.
 
-### XII. Kütüphane
+## XII. Kütüphane
 
 Hurda ile Örs, iskelet anahtarıyla servis kapılarından geçip tuvaletin oraya geldiler. Arkalarından bir hengâme duyuluyordu: birileri tesisatçıları arıyordu. Müdürü bulmuşlardı.
 
@@ -238,7 +233,7 @@ Merdivenin başında üç adam belirdi. Örs onları karşıladı. Üç fırlatm
 
 Sonraki günlerde hepsinin kollarında, kaburgalarında, kalçalarında morluklar oldu. Kimse Örs'e bundan söz etmedi.
 
-### XIII. Müzeden Çıkan Adam
+## XIII. Müzeden Çıkan Adam
 
 Gümüş onlarla aşağı inmedi. Merdivenlerden, binanın önünden, kargaşanın içinden, müzeyi gezmeye gelmiş bir tüccarın rahatlığıyla çıktı. Kulüp üyeleri koridorlarda koşturuyor, görevliler birbirine bağırıyordu. Gümüş'ün ceketi kusursuzdu. Saçı yerindeydi. Ama yine de göze batıyordu: kargaşanın içinde sakin kalan tek kişi oydu.
 
@@ -250,7 +245,7 @@ Görevli onu bıraktı. Gümüş sokağa çıktı. Ama o düşünce onunla birli
 
 Aynı gece tayfanın adı şehirde biraz daha fazla anıldı. Sentraliya Kulübü'nde bir şeyler olmuştu, ve Alev Çemberi'nin herkesin adamı vardı.
 
-### XIV. Söz
+## XIV. Söz
 
 Ritüel bodrumdaki masanın üzerinde duruyordu. Ayaz'ın sağ eli sonunda açılmıştı; ama ancak kâğıtları masaya bıraktığında. Bıraktığı kâğıtların hangisinin lanetli olduğunu kimse bilmiyordu. Hurda hepsini maşayla birer birer bir kutuya koydu ve kutuyu kapattı. Ratora Kata'yı o kutudan uzakta, masanın öbür ucunda bıraktı.
 
@@ -264,4 +259,4 @@ Bu kez başka bir şey sordu.
 
 “Ne zaman?”
 
-*Beşinci bölümün sonu.*
+_Beşinci bölümün sonu._

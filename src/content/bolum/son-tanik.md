@@ -8,7 +8,7 @@ episode: 8
 author:
   - dr-a-sorel.json
 ---
-Duman vakti
+#### Duman vakti
 
 Corra Linde'nin çizmesinden çıkan kâğıt Voss'taydı. Elara Corven'in adının karşısındaki yeni adresin okunabilen bölümünü defterime geçirmiştim. Yazdıklarımı yeniden inceledim. Son sözcükler açıktı: köprüsünün altı. Öncesinde yalnızca mürekkep lekesi olarak gördüğüm biçimi hatırlamaya çalıştım. Kâğıt lambaya tutulduğunda iki harfin alt kısımlarını seçmiştim.
 
@@ -20,7 +20,7 @@ Defterimi kapattım. Sükûnet Şifahanesi'nin yedinci yatağına ait taburcu ka
 
 Voss'a haber göndermedim.
 
-Duman vaktini buçuk geçe
+#### Duman vaktini buçuk geçe
 
 Mum Caddesi Köprüsü'nün üzerinde tek bir gaz lambası yanıyordu. Kanalın yüzeyi sisle örtülmüştü. Kıyıdaki taşlar ıslaktı; suyun ve sönmüş kömürün kokusu birbirine karışıyordu. Köprünün altında brandalardan yapılmış birkaç barınak, sandıklar ve külle dolmuş bir ateş çukuru vardı.
 
@@ -42,7 +42,7 @@ Adamlar onu henüz görmemişti.
 
 Fener köprü ayağına döndü. Brandaları kaldıran adamlardan biri basamaklara yürüdü.
 
-Duman vaktine sülüs kala
+#### Duman vaktine sülüs kala
 
 Köprünün lambasının altına yürüdüm. Gizlenmedim. Cerrahi çantamı görünür biçimde taşıyor, paltomun yakasını açık tutuyordum.
 
@@ -116,7 +116,7 @@ Voss merdivenlerden iniyordu. Elindeki sargı paltosunun kolundan görünüyordu
 
 Adamlarına kısa talimatlar verdi. Yerdeki iki kişi kaldırıldı. Birinin burnu kanıyordu. Diğerinin sol eli kapanmıyordu.
 
-Birinci saate sülüs kala
+#### Birinci saate sülüs kala
 
 Elara'nın bileklerini yeniden inceledim. Sol bileğinde yüzeysel bir sıyrık ve hafif şişlik vardı. Hareketleri korunmuştu. Sağ bileği sağlamdı.
 
@@ -232,7 +232,7 @@ Elara paltosunun iç astarına baktı.
 
 Voss Elara'ya baktı. Soruyu sürdürmedi.
 
-Birinci saat
+#### Birinci saat
 
 Voss adamlarından ikisine Elara'yı güvenli bir yere götürmelerini söyledi. Yolun açık olup olmadığını kontrol ettirdi. Köprünün üzerindeki gaz lambası söndürülmüştü. Gökyüzü koyu griden biraz açılmıştı; sis hâlâ kanalın yüzeyinde duruyordu.
 
